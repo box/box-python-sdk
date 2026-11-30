@@ -1420,7 +1420,7 @@ See the endpoint docs at
 
 ```python
 client.shuttle.create_shuttle_report_v2026_r0(
-    resource_id, CreateShuttleReportV2026R0Format.CSV, ["summary"]
+    resource_id, CreateShuttleReportV2026R0Format.CSV, ["transfer_overview"]
 )
 ```
 
