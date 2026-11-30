@@ -1386,7 +1386,7 @@ See the endpoint docs at
 <!-- sample post_shuttle_reports_v2026.0 -->
 
 ```python
-client.shuttle.create_shuttle_report_v2026_r0(resource_id, CreateShuttleReportV2026R0Format.CSV, ['summary'])
+client.shuttle.create_shuttle_report_v2026_r0(resource_id, CreateShuttleReportV2026R0Format.CSV, ['transfer_overview'])
 ```
 
 ### Arguments
