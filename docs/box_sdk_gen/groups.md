@@ -39,8 +39,11 @@ client.groups.get_groups()
 
 This function returns a value of type `Groups`.
 
-Returns a collection of group objects. If there are no groups, an
-empty collection will be returned.
+Returns a collection of group objects. The collection is empty
+if the enterprise has no groups or if the user doesn't have admin
+permissions, even if the user is a member of groups. To list a
+user's groups, use
+[List user's groups](https://developer.box.com/reference/get-users-id-memberships).
 
 ## Create group
 
