@@ -2,6 +2,20 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [4.22.0](https://github.com/box/box-python-sdk/compare/v4.21.0...v4.22.0) (2026-12-02)
+
+
+### ⚠ BREAKING CHANGES
+
+* **boxsdkgen:** Rename search parameter to `deleter_user_ids` (box/box-openapi#631) (#1690)
+
+### New Features and Enhancements:
+
+* **boxsdkgen:** add AI sessions API support to the Python SDK (box/box-openapi[#630](https://github.com/box/box-python-sdk/issues/630)) ([#1687](https://github.com/box/box-python-sdk/issues/1687)) ([9c34cee](https://github.com/box/box-python-sdk/commit/9c34ceede3ebdf66ce1d087461819b6d4211c988))
+
+
+* **boxsdkgen:** Rename search parameter to `deleter_user_ids` (box/box-openapi[#631](https://github.com/box/box-python-sdk/issues/631)) ([#1690](https://github.com/box/box-python-sdk/issues/1690)) ([480b060](https://github.com/box/box-python-sdk/commit/480b06053eadc1d6ad7c00ef3eb404c3772f0256))
+
 ## [4.21.0](https://github.com/box/box-python-sdk/compare/v4.20.0...v4.21.0) (2026-11-18)
 
 
