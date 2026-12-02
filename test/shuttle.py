@@ -176,7 +176,7 @@ def testShuttleReportsWithNonExistentIdV2026R0():
         client.shuttle.get_shuttle_reports_v2026_r0(resource_id)
     with pytest.raises(Exception):
         client.shuttle.create_shuttle_report_v2026_r0(
-            resource_id, CreateShuttleReportV2026R0Format.CSV, ['summary']
+            resource_id, CreateShuttleReportV2026R0Format.CSV, ['transfer_overview']
         )
     with pytest.raises(Exception):
         client.shuttle.get_shuttle_report_by_id_v2026_r0(resource_id)
