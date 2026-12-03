@@ -18,9 +18,6 @@ accept the invitation and is added to the enterprise automatically after
 is a free user whose email domain matches one of the enterprise's
 domains. Availability depends on the enterprise's plan.
 
-This method requires the "Manage An Enterprise" scope enabled for
-the application, which can be enabled within the developer console.
-
 This operation is performed by calling function `create_invite`.
 
 See the endpoint docs at
