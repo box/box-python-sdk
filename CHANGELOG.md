@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [10.21.0](https://github.com/box/box-python-sdk/compare/v10.20.0...v10.21.0) (2026-12-03)
+
+
+### New Features and Enhancements
+
+* add AI sessions API manager and documentation (box/box-openapi[#630](https://github.com/box/box-python-sdk/issues/630)) ([#1685](https://github.com/box/box-python-sdk/issues/1685)) ([f57b187](https://github.com/box/box-python-sdk/commit/f57b18745af59f38be64f0607cc1579faffacc8f))
+
 ## [10.20.0](https://github.com/box/box-python-sdk/compare/v10.19.0...v10.20.0) (2026-11-18)
 
 
