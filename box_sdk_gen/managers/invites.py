@@ -109,12 +109,6 @@ class InvitesManager:
 
                 domains. Availability depends on the enterprise's plan.
 
-
-                This method requires the "Manage An Enterprise" scope enabled for
-
-
-                the application, which can be enabled within the developer console.
-
                 :param enterprise: The enterprise to invite the user to.
                 :type enterprise: CreateInviteEnterprise
                 :param actionable_by: The user to invite.
