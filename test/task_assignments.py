@@ -30,9 +30,7 @@ from box_sdk_gen.managers.task_assignments import CreateTaskAssignmentAssignTo
 
 from box_sdk_gen.schemas.task_assignments import TaskAssignments
 
-from box_sdk_gen.managers.task_assignments import (
-    UpdateTaskAssignmentByIdResolutionState,
-)
+from box_sdk_gen.managers.task_assignments import UpdateTaskAssignmentByIdResolutionState
 
 from test.commons import upload_new_file
 

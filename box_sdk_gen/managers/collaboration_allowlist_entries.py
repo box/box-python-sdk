@@ -12,15 +12,11 @@ from box_sdk_gen.serialization.json import serialize
 
 from box_sdk_gen.networking.fetch_options import ResponseFormat
 
-from box_sdk_gen.schemas.collaboration_allowlist_entries import (
-    CollaborationAllowlistEntries,
-)
+from box_sdk_gen.schemas.collaboration_allowlist_entries import CollaborationAllowlistEntries
 
 from box_sdk_gen.schemas.client_error import ClientError
 
-from box_sdk_gen.schemas.collaboration_allowlist_entry import (
-    CollaborationAllowlistEntry,
-)
+from box_sdk_gen.schemas.collaboration_allowlist_entry import CollaborationAllowlistEntry
 
 from box_sdk_gen.box.errors import BoxSDKError
 
@@ -91,12 +87,10 @@ class CollaborationAllowlistEntriesManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/collaboration_whitelist_entries',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/collaboration_whitelist_entries',
+                ]),
                 method='GET',
                 params=query_params_map,
                 headers=headers_map,
@@ -132,12 +126,10 @@ class CollaborationAllowlistEntriesManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/collaboration_whitelist_entries',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/collaboration_whitelist_entries',
+                ]),
                 method='POST',
                 headers=headers_map,
                 data=serialize(request_body),
@@ -171,13 +163,11 @@ class CollaborationAllowlistEntriesManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/collaboration_whitelist_entries/',
-                        to_string(collaboration_whitelist_entry_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/collaboration_whitelist_entries/',
+                    to_string(collaboration_whitelist_entry_id),
+                ]),
                 method='GET',
                 headers=headers_map,
                 response_format=ResponseFormat.JSON,
@@ -209,13 +199,11 @@ class CollaborationAllowlistEntriesManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/collaboration_whitelist_entries/',
-                        to_string(collaboration_whitelist_entry_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/collaboration_whitelist_entries/',
+                    to_string(collaboration_whitelist_entry_id),
+                ]),
                 method='DELETE',
                 headers=headers_map,
                 response_format=ResponseFormat.NO_CONTENT,

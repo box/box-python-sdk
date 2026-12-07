@@ -2,21 +2,13 @@ from box_sdk_gen.internal.utils import to_string
 
 from box_sdk_gen.schemas.shield_information_barrier import ShieldInformationBarrier
 
-from box_sdk_gen.schemas.shield_information_barrier_reports import (
-    ShieldInformationBarrierReports,
-)
+from box_sdk_gen.schemas.shield_information_barrier_reports import ShieldInformationBarrierReports
 
-from box_sdk_gen.schemas.shield_information_barrier_report import (
-    ShieldInformationBarrierReport,
-)
+from box_sdk_gen.schemas.shield_information_barrier_report import ShieldInformationBarrierReport
 
-from box_sdk_gen.schemas.shield_information_barrier_base import (
-    ShieldInformationBarrierBase,
-)
+from box_sdk_gen.schemas.shield_information_barrier_base import ShieldInformationBarrierBase
 
-from box_sdk_gen.schemas.shield_information_barrier_base import (
-    ShieldInformationBarrierBaseTypeField,
-)
+from box_sdk_gen.schemas.shield_information_barrier_base import ShieldInformationBarrierBaseTypeField
 
 from box_sdk_gen.internal.utils import get_env_var
 

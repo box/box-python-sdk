@@ -4,21 +4,15 @@ from typing import Optional
 
 from box_sdk_gen.internal.base_object import BaseObject
 
-from box_sdk_gen.schemas.v2025_r0.hub_collaboration_user_v2025_r0 import (
-    HubCollaborationUserV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.hub_collaboration_user_v2025_r0 import HubCollaborationUserV2025R0
 
 from box_sdk_gen.schemas.v2025_r0.group_mini_v2025_r0 import GroupMiniV2025R0
 
 from box_sdk_gen.schemas.v2025_r0.hub_base_v2025_r0 import HubBaseV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.hub_access_grantee_v2025_r0 import (
-    HubAccessGranteeV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.hub_access_grantee_v2025_r0 import HubAccessGranteeV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.terms_of_service_base_v2025_r0 import (
-    TermsOfServiceBaseV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.terms_of_service_base_v2025_r0 import TermsOfServiceBaseV2025R0
 
 from box_sdk_gen.box.errors import BoxSDKError
 

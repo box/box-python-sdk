@@ -2,9 +2,7 @@ from typing import Optional
 
 from box_sdk_gen.internal.base_object import BaseObject
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_target_subject_input_v2026_r0 import (
-    ShuttleTargetSubjectInputV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_target_subject_input_v2026_r0 import ShuttleTargetSubjectInputV2026R0
 
 from box_sdk_gen.box.errors import BoxSDKError
 

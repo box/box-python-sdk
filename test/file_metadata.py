@@ -12,13 +12,9 @@ from box_sdk_gen.schemas.metadata_template import MetadataTemplate
 
 from box_sdk_gen.managers.metadata_templates import CreateMetadataTemplateFields
 
-from box_sdk_gen.managers.metadata_templates import (
-    CreateMetadataTemplateFieldsTypeField,
-)
+from box_sdk_gen.managers.metadata_templates import CreateMetadataTemplateFieldsTypeField
 
-from box_sdk_gen.managers.metadata_templates import (
-    CreateMetadataTemplateFieldsOptionsField,
-)
+from box_sdk_gen.managers.metadata_templates import CreateMetadataTemplateFieldsOptionsField
 
 from box_sdk_gen.schemas.metadata_full import MetadataFull
 

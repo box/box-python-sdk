@@ -4,45 +4,25 @@ from box_sdk_gen.client import BoxClient
 
 from box_sdk_gen.schemas.shield_information_barrier import ShieldInformationBarrier
 
-from box_sdk_gen.schemas.shield_information_barrier_segment import (
-    ShieldInformationBarrierSegment,
-)
+from box_sdk_gen.schemas.shield_information_barrier_segment import ShieldInformationBarrierSegment
 
-from box_sdk_gen.schemas.shield_information_barrier_base import (
-    ShieldInformationBarrierBase,
-)
+from box_sdk_gen.schemas.shield_information_barrier_base import ShieldInformationBarrierBase
 
-from box_sdk_gen.schemas.shield_information_barrier_base import (
-    ShieldInformationBarrierBaseTypeField,
-)
+from box_sdk_gen.schemas.shield_information_barrier_base import ShieldInformationBarrierBaseTypeField
 
-from box_sdk_gen.schemas.shield_information_barrier_segment_restriction import (
-    ShieldInformationBarrierSegmentRestriction,
-)
+from box_sdk_gen.schemas.shield_information_barrier_segment_restriction import ShieldInformationBarrierSegmentRestriction
 
-from box_sdk_gen.managers.shield_information_barrier_segment_restrictions import (
-    CreateShieldInformationBarrierSegmentRestrictionType,
-)
+from box_sdk_gen.managers.shield_information_barrier_segment_restrictions import CreateShieldInformationBarrierSegmentRestrictionType
 
-from box_sdk_gen.managers.shield_information_barrier_segment_restrictions import (
-    CreateShieldInformationBarrierSegmentRestrictionShieldInformationBarrierSegment,
-)
+from box_sdk_gen.managers.shield_information_barrier_segment_restrictions import CreateShieldInformationBarrierSegmentRestrictionShieldInformationBarrierSegment
 
-from box_sdk_gen.managers.shield_information_barrier_segment_restrictions import (
-    CreateShieldInformationBarrierSegmentRestrictionShieldInformationBarrierSegmentTypeField,
-)
+from box_sdk_gen.managers.shield_information_barrier_segment_restrictions import CreateShieldInformationBarrierSegmentRestrictionShieldInformationBarrierSegmentTypeField
 
-from box_sdk_gen.managers.shield_information_barrier_segment_restrictions import (
-    CreateShieldInformationBarrierSegmentRestrictionRestrictedSegment,
-)
+from box_sdk_gen.managers.shield_information_barrier_segment_restrictions import CreateShieldInformationBarrierSegmentRestrictionRestrictedSegment
 
-from box_sdk_gen.managers.shield_information_barrier_segment_restrictions import (
-    CreateShieldInformationBarrierSegmentRestrictionRestrictedSegmentTypeField,
-)
+from box_sdk_gen.managers.shield_information_barrier_segment_restrictions import CreateShieldInformationBarrierSegmentRestrictionRestrictedSegmentTypeField
 
-from box_sdk_gen.schemas.shield_information_barrier_segment_restrictions import (
-    ShieldInformationBarrierSegmentRestrictions,
-)
+from box_sdk_gen.schemas.shield_information_barrier_segment_restrictions import ShieldInformationBarrierSegmentRestrictions
 
 from box_sdk_gen.internal.utils import get_env_var
 

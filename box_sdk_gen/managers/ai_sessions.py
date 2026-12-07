@@ -16,9 +16,7 @@ from box_sdk_gen.schemas.v2026_r0.ai_sessions_v2026_r0 import AiSessionsV2026R0
 
 from box_sdk_gen.schemas.v2026_r0.client_error_v2026_r0 import ClientErrorV2026R0
 
-from box_sdk_gen.parameters.v2026_r0.box_version_header_v2026_r0 import (
-    BoxVersionHeaderV2026R0,
-)
+from box_sdk_gen.parameters.v2026_r0.box_version_header_v2026_r0 import BoxVersionHeaderV2026R0
 
 from box_sdk_gen.box.errors import BoxSDKError
 
@@ -134,16 +132,14 @@ class AiSessionsManager:
         """
         if extra_headers is None:
             extra_headers = {}
-        query_params_map: Dict[str, str] = prepare_params(
-            {
-                'source': to_string(source),
-                'marker': to_string(marker),
-                'sort': to_string(sort),
-                'direction': to_string(direction),
-                'limit': to_string(limit),
-                'client_ids': to_string(client_ids),
-            }
-        )
+        query_params_map: Dict[str, str] = prepare_params({
+            'source': to_string(source),
+            'marker': to_string(marker),
+            'sort': to_string(sort),
+            'direction': to_string(direction),
+            'limit': to_string(limit),
+            'client_ids': to_string(client_ids),
+        })
         headers_map: Dict[str, str] = prepare_params(
             {'box-version': to_string(box_version), **extra_headers}
         )
@@ -205,13 +201,11 @@ class AiSessionsManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/ai_sessions/',
-                        to_string(ai_session_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/ai_sessions/',
+                    to_string(ai_session_id),
+                ]),
                 method='DELETE',
                 headers=headers_map,
                 response_format=ResponseFormat.NO_CONTENT,

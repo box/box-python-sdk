@@ -6,9 +6,7 @@ from box_sdk_gen.schemas.integration_mapping_base import IntegrationMappingBaseT
 
 from box_sdk_gen.schemas.integration_mapping_base import IntegrationMappingBase
 
-from box_sdk_gen.schemas.integration_mapping_partner_item_teams import (
-    IntegrationMappingPartnerItemTeams,
-)
+from box_sdk_gen.schemas.integration_mapping_partner_item_teams import IntegrationMappingPartnerItemTeams
 
 from box_sdk_gen.schemas.folder_reference import FolderReference
 

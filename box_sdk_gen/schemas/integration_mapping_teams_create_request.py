@@ -1,8 +1,6 @@
 from box_sdk_gen.internal.base_object import BaseObject
 
-from box_sdk_gen.schemas.integration_mapping_partner_item_teams_create_request import (
-    IntegrationMappingPartnerItemTeamsCreateRequest,
-)
+from box_sdk_gen.schemas.integration_mapping_partner_item_teams_create_request import IntegrationMappingPartnerItemTeamsCreateRequest
 
 from box_sdk_gen.schemas.folder_reference import FolderReference
 

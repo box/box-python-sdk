@@ -12,17 +12,11 @@ from box_sdk_gen.schemas.ai_llm_endpoint_params import AiLlmEndpointParams
 
 from box_sdk_gen.schemas.ai_agent_basic_text_tool_base import AiAgentBasicTextToolBase
 
-from box_sdk_gen.schemas.ai_agent_basic_text_tool_text_gen import (
-    AiAgentBasicTextToolTextGen,
-)
+from box_sdk_gen.schemas.ai_agent_basic_text_tool_text_gen import AiAgentBasicTextToolTextGen
 
-from box_sdk_gen.schemas.ai_agent_long_text_tool_text_gen import (
-    AiAgentLongTextToolTextGenEmbeddingsField,
-)
+from box_sdk_gen.schemas.ai_agent_long_text_tool_text_gen import AiAgentLongTextToolTextGenEmbeddingsField
 
-from box_sdk_gen.schemas.ai_agent_long_text_tool_text_gen import (
-    AiAgentLongTextToolTextGen,
-)
+from box_sdk_gen.schemas.ai_agent_long_text_tool_text_gen import AiAgentLongTextToolTextGen
 
 from box_sdk_gen.schemas.ai_agent_basic_gen_tool import AiAgentBasicGenTool
 

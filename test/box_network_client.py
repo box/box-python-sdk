@@ -1626,12 +1626,10 @@ def test_multipart_stream_matches_urllib3_encoding():
     content = bytes(range(256)) * 1000
     stream = BytesIO(b"skipped" + content)
     stream.seek(len(b"skipped"))
-    multipart_stream = MultipartStream(
-        [
-            ("attributes", None, '{"name": "f\u00e9.bin"}', None),
-            ("file", "f\u00e9.bin", stream, "application/octet-stream"),
-        ]
-    )
+    multipart_stream = MultipartStream([
+        ("attributes", None, '{"name": "f\u00e9.bin"}', None),
+        ("file", "f\u00e9.bin", stream, "application/octet-stream"),
+    ])
 
     expected, _ = encode_multipart_formdata(
         [

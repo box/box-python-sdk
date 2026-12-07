@@ -2,9 +2,7 @@ from typing import List
 
 from box_sdk_gen.internal.base_object import BaseObject
 
-from box_sdk_gen.schemas.v2025_r0.external_user_deletion_result_v2025_r0 import (
-    ExternalUserDeletionResultV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.external_user_deletion_result_v2025_r0 import ExternalUserDeletionResultV2025R0
 
 from box_sdk_gen.box.errors import BoxSDKError
 

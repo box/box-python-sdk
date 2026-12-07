@@ -8,13 +8,9 @@ from box_sdk_gen.schemas.metadata_template import MetadataTemplate
 
 from box_sdk_gen.managers.metadata_templates import CreateMetadataTemplateFields
 
-from box_sdk_gen.managers.metadata_templates import (
-    CreateMetadataTemplateFieldsTypeField,
-)
+from box_sdk_gen.managers.metadata_templates import CreateMetadataTemplateFieldsTypeField
 
-from box_sdk_gen.managers.metadata_templates import (
-    CreateMetadataTemplateFieldsOptionsField,
-)
+from box_sdk_gen.managers.metadata_templates import CreateMetadataTemplateFieldsOptionsField
 
 from box_sdk_gen.schemas.files import Files
 
@@ -50,19 +46,13 @@ from box_sdk_gen.internal.utils import delay_in_seconds
 
 from test.commons import get_default_client
 
-from box_sdk_gen.schemas.metadata_field_filter_date_range import (
-    MetadataFieldFilterDateRange,
-)
+from box_sdk_gen.schemas.metadata_field_filter_date_range import MetadataFieldFilterDateRange
 
-from box_sdk_gen.schemas.metadata_field_filter_float_range import (
-    MetadataFieldFilterFloatRange,
-)
+from box_sdk_gen.schemas.metadata_field_filter_float_range import MetadataFieldFilterFloatRange
 
 from box_sdk_gen.schemas.search_results import SearchResults
 
-from box_sdk_gen.schemas.search_results_with_shared_links import (
-    SearchResultsWithSharedLinks,
-)
+from box_sdk_gen.schemas.search_results_with_shared_links import SearchResultsWithSharedLinks
 
 client: BoxClient = get_default_client()
 

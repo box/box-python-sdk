@@ -6,33 +6,21 @@ from box_sdk_gen.internal.base_object import BaseObject
 
 from typing import List
 
-from box_sdk_gen.schemas.sign_request_create_signer import (
-    SignRequestCreateSignerRoleField,
-)
+from box_sdk_gen.schemas.sign_request_create_signer import SignRequestCreateSignerRoleField
 
-from box_sdk_gen.schemas.sign_request_signer_verification_method_login import (
-    SignRequestSignerVerificationMethodLogin,
-)
+from box_sdk_gen.schemas.sign_request_signer_verification_method_login import SignRequestSignerVerificationMethodLogin
 
-from box_sdk_gen.schemas.sign_request_signer_verification_method_phone_sms import (
-    SignRequestSignerVerificationMethodPhoneSms,
-)
+from box_sdk_gen.schemas.sign_request_signer_verification_method_phone_sms import SignRequestSignerVerificationMethodPhoneSms
 
-from box_sdk_gen.schemas.sign_request_signer_verification_method_cac_piv import (
-    SignRequestSignerVerificationMethodCacPiv,
-)
+from box_sdk_gen.schemas.sign_request_signer_verification_method_cac_piv import SignRequestSignerVerificationMethodCacPiv
 
-from box_sdk_gen.schemas.sign_request_signer_verification_method import (
-    SignRequestSignerVerificationMethod,
-)
+from box_sdk_gen.schemas.sign_request_signer_verification_method import SignRequestSignerVerificationMethod
 
 from box_sdk_gen.schemas.sign_request_create_signer import SignRequestCreateSigner
 
 from box_sdk_gen.schemas.sign_request_signer_input import SignRequestSignerInput
 
-from box_sdk_gen.schemas.sign_request_signer_attachment import (
-    SignRequestSignerAttachment,
-)
+from box_sdk_gen.schemas.sign_request_signer_attachment import SignRequestSignerAttachment
 
 from box_sdk_gen.box.errors import BoxSDKError
 

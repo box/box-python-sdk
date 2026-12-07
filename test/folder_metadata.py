@@ -12,13 +12,9 @@ from box_sdk_gen.schemas.metadata_template import MetadataTemplate
 
 from box_sdk_gen.managers.metadata_templates import CreateMetadataTemplateFields
 
-from box_sdk_gen.managers.metadata_templates import (
-    CreateMetadataTemplateFieldsTypeField,
-)
+from box_sdk_gen.managers.metadata_templates import CreateMetadataTemplateFieldsTypeField
 
-from box_sdk_gen.managers.metadata_templates import (
-    CreateMetadataTemplateFieldsOptionsField,
-)
+from box_sdk_gen.managers.metadata_templates import CreateMetadataTemplateFieldsOptionsField
 
 from box_sdk_gen.schemas.metadata_full import MetadataFull
 
@@ -28,9 +24,7 @@ from box_sdk_gen.managers.folder_metadata import UpdateFolderMetadataByIdScope
 
 from box_sdk_gen.managers.folder_metadata import UpdateFolderMetadataByIdRequestBody
 
-from box_sdk_gen.managers.folder_metadata import (
-    UpdateFolderMetadataByIdRequestBodyOpField,
-)
+from box_sdk_gen.managers.folder_metadata import UpdateFolderMetadataByIdRequestBodyOpField
 
 from box_sdk_gen.managers.folder_metadata import DeleteFolderMetadataByIdScope
 

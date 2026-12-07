@@ -94,12 +94,10 @@ class MetadataTaxonomiesManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/metadata_taxonomies',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/metadata_taxonomies',
+                ]),
                 method='POST',
                 headers=headers_map,
                 data=serialize(request_body),
@@ -142,13 +140,11 @@ class MetadataTaxonomiesManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/metadata_taxonomies/',
-                        to_string(namespace),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/metadata_taxonomies/',
+                    to_string(namespace),
+                ]),
                 method='GET',
                 params=query_params_map,
                 headers=headers_map,
@@ -182,15 +178,13 @@ class MetadataTaxonomiesManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/metadata_taxonomies/',
-                        to_string(namespace),
-                        '/',
-                        to_string(taxonomy_key),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/metadata_taxonomies/',
+                    to_string(namespace),
+                    '/',
+                    to_string(taxonomy_key),
+                ]),
                 method='GET',
                 headers=headers_map,
                 response_format=ResponseFormat.JSON,
@@ -227,15 +221,13 @@ class MetadataTaxonomiesManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/metadata_taxonomies/',
-                        to_string(namespace),
-                        '/',
-                        to_string(taxonomy_key),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/metadata_taxonomies/',
+                    to_string(namespace),
+                    '/',
+                    to_string(taxonomy_key),
+                ]),
                 method='PATCH',
                 headers=headers_map,
                 data=serialize(request_body),
@@ -273,15 +265,13 @@ class MetadataTaxonomiesManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/metadata_taxonomies/',
-                        to_string(namespace),
-                        '/',
-                        to_string(taxonomy_key),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/metadata_taxonomies/',
+                    to_string(namespace),
+                    '/',
+                    to_string(taxonomy_key),
+                ]),
                 method='DELETE',
                 headers=headers_map,
                 response_format=ResponseFormat.NO_CONTENT,
@@ -317,16 +307,14 @@ class MetadataTaxonomiesManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/metadata_taxonomies/',
-                        to_string(namespace),
-                        '/',
-                        to_string(taxonomy_key),
-                        '/levels',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/metadata_taxonomies/',
+                    to_string(namespace),
+                    '/',
+                    to_string(taxonomy_key),
+                    '/levels',
+                ]),
                 method='POST',
                 headers=headers_map,
                 data=serialize(request_body),
@@ -372,17 +360,15 @@ class MetadataTaxonomiesManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/metadata_taxonomies/',
-                        to_string(namespace),
-                        '/',
-                        to_string(taxonomy_key),
-                        '/levels/',
-                        to_string(level_index),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/metadata_taxonomies/',
+                    to_string(namespace),
+                    '/',
+                    to_string(taxonomy_key),
+                    '/levels/',
+                    to_string(level_index),
+                ]),
                 method='PATCH',
                 headers=headers_map,
                 data=serialize(request_body),
@@ -427,16 +413,14 @@ class MetadataTaxonomiesManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/metadata_taxonomies/',
-                        to_string(namespace),
-                        '/',
-                        to_string(taxonomy_key),
-                        '/levels:append',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/metadata_taxonomies/',
+                    to_string(namespace),
+                    '/',
+                    to_string(taxonomy_key),
+                    '/levels:append',
+                ]),
                 method='POST',
                 headers=headers_map,
                 data=serialize(request_body),
@@ -471,16 +455,14 @@ class MetadataTaxonomiesManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/metadata_taxonomies/',
-                        to_string(namespace),
-                        '/',
-                        to_string(taxonomy_key),
-                        '/levels:trim',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/metadata_taxonomies/',
+                    to_string(namespace),
+                    '/',
+                    to_string(taxonomy_key),
+                    '/levels:trim',
+                ]),
                 method='POST',
                 headers=headers_map,
                 response_format=ResponseFormat.JSON,
@@ -544,30 +526,26 @@ class MetadataTaxonomiesManager:
         """
         if extra_headers is None:
             extra_headers = {}
-        query_params_map: Dict[str, str] = prepare_params(
-            {
-                'level': to_string(level),
-                'parent': to_string(parent),
-                'ancestor': to_string(ancestor),
-                'query': to_string(query),
-                'include-total-result-count': to_string(include_total_result_count),
-                'marker': to_string(marker),
-                'limit': to_string(limit),
-            }
-        )
+        query_params_map: Dict[str, str] = prepare_params({
+            'level': to_string(level),
+            'parent': to_string(parent),
+            'ancestor': to_string(ancestor),
+            'query': to_string(query),
+            'include-total-result-count': to_string(include_total_result_count),
+            'marker': to_string(marker),
+            'limit': to_string(limit),
+        })
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/metadata_taxonomies/',
-                        to_string(namespace),
-                        '/',
-                        to_string(taxonomy_key),
-                        '/nodes',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/metadata_taxonomies/',
+                    to_string(namespace),
+                    '/',
+                    to_string(taxonomy_key),
+                    '/nodes',
+                ]),
                 method='GET',
                 params=query_params_map,
                 headers=headers_map,
@@ -616,16 +594,14 @@ class MetadataTaxonomiesManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/metadata_taxonomies/',
-                        to_string(namespace),
-                        '/',
-                        to_string(taxonomy_key),
-                        '/nodes',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/metadata_taxonomies/',
+                    to_string(namespace),
+                    '/',
+                    to_string(taxonomy_key),
+                    '/nodes',
+                ]),
                 method='POST',
                 headers=headers_map,
                 data=serialize(request_body),
@@ -664,17 +640,15 @@ class MetadataTaxonomiesManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/metadata_taxonomies/',
-                        to_string(namespace),
-                        '/',
-                        to_string(taxonomy_key),
-                        '/nodes/',
-                        to_string(node_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/metadata_taxonomies/',
+                    to_string(namespace),
+                    '/',
+                    to_string(taxonomy_key),
+                    '/nodes/',
+                    to_string(node_id),
+                ]),
                 method='GET',
                 headers=headers_map,
                 response_format=ResponseFormat.JSON,
@@ -715,17 +689,15 @@ class MetadataTaxonomiesManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/metadata_taxonomies/',
-                        to_string(namespace),
-                        '/',
-                        to_string(taxonomy_key),
-                        '/nodes/',
-                        to_string(node_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/metadata_taxonomies/',
+                    to_string(namespace),
+                    '/',
+                    to_string(taxonomy_key),
+                    '/nodes/',
+                    to_string(node_id),
+                ]),
                 method='PATCH',
                 headers=headers_map,
                 data=serialize(request_body),
@@ -770,17 +742,15 @@ class MetadataTaxonomiesManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/metadata_taxonomies/',
-                        to_string(namespace),
-                        '/',
-                        to_string(taxonomy_key),
-                        '/nodes/',
-                        to_string(node_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/metadata_taxonomies/',
+                    to_string(namespace),
+                    '/',
+                    to_string(taxonomy_key),
+                    '/nodes/',
+                    to_string(node_id),
+                ]),
                 method='DELETE',
                 headers=headers_map,
                 response_format=ResponseFormat.NO_CONTENT,
@@ -856,33 +826,29 @@ class MetadataTaxonomiesManager:
         """
         if extra_headers is None:
             extra_headers = {}
-        query_params_map: Dict[str, str] = prepare_params(
-            {
-                'level': to_string(level),
-                'parent': to_string(parent),
-                'ancestor': to_string(ancestor),
-                'query': to_string(query),
-                'include-total-result-count': to_string(include_total_result_count),
-                'only-selectable-options': to_string(only_selectable_options),
-                'marker': to_string(marker),
-                'limit': to_string(limit),
-            }
-        )
+        query_params_map: Dict[str, str] = prepare_params({
+            'level': to_string(level),
+            'parent': to_string(parent),
+            'ancestor': to_string(ancestor),
+            'query': to_string(query),
+            'include-total-result-count': to_string(include_total_result_count),
+            'only-selectable-options': to_string(only_selectable_options),
+            'marker': to_string(marker),
+            'limit': to_string(limit),
+        })
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/metadata_templates/',
-                        to_string(namespace),
-                        '/',
-                        to_string(template_key),
-                        '/fields/',
-                        to_string(field_key),
-                        '/options',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/metadata_templates/',
+                    to_string(namespace),
+                    '/',
+                    to_string(template_key),
+                    '/fields/',
+                    to_string(field_key),
+                    '/options',
+                ]),
                 method='GET',
                 params=query_params_map,
                 headers=headers_map,

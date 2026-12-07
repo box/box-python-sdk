@@ -515,12 +515,10 @@ class ClassificationsManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/metadata_templates/enterprise/securityClassification-6VMVochwUWo/schema',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/metadata_templates/enterprise/securityClassification-6VMVochwUWo/schema',
+                ]),
                 method='GET',
                 headers=headers_map,
                 response_format=ResponseFormat.JSON,
@@ -560,12 +558,10 @@ class ClassificationsManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/metadata_templates/enterprise/securityClassification-6VMVochwUWo/schema#add',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/metadata_templates/enterprise/securityClassification-6VMVochwUWo/schema#add',
+                ]),
                 method='PUT',
                 headers=headers_map,
                 data=serialize(request_body),
@@ -607,12 +603,10 @@ class ClassificationsManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/metadata_templates/enterprise/securityClassification-6VMVochwUWo/schema#update',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/metadata_templates/enterprise/securityClassification-6VMVochwUWo/schema#update',
+                ]),
                 method='PUT',
                 headers=headers_map,
                 data=serialize(request_body),
@@ -689,12 +683,10 @@ class ClassificationsManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/metadata_templates/schema#classifications',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/metadata_templates/schema#classifications',
+                ]),
                 method='POST',
                 headers=headers_map,
                 data=serialize(request_body),

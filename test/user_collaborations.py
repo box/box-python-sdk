@@ -18,9 +18,7 @@ from box_sdk_gen.managers.user_collaborations import CreateCollaborationItemType
 
 from box_sdk_gen.managers.user_collaborations import CreateCollaborationAccessibleBy
 
-from box_sdk_gen.managers.user_collaborations import (
-    CreateCollaborationAccessibleByTypeField,
-)
+from box_sdk_gen.managers.user_collaborations import CreateCollaborationAccessibleByTypeField
 
 from box_sdk_gen.managers.user_collaborations import CreateCollaborationRole
 

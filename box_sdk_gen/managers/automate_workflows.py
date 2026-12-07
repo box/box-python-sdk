@@ -12,19 +12,13 @@ from box_sdk_gen.serialization.json import serialize
 
 from box_sdk_gen.networking.fetch_options import ResponseFormat
 
-from box_sdk_gen.schemas.v2026_r0.automate_workflows_v2026_r0 import (
-    AutomateWorkflowsV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.automate_workflows_v2026_r0 import AutomateWorkflowsV2026R0
 
 from box_sdk_gen.schemas.v2026_r0.client_error_v2026_r0 import ClientErrorV2026R0
 
-from box_sdk_gen.parameters.v2026_r0.box_version_header_v2026_r0 import (
-    BoxVersionHeaderV2026R0,
-)
+from box_sdk_gen.parameters.v2026_r0.box_version_header_v2026_r0 import BoxVersionHeaderV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.automate_workflow_start_request_v2026_r0 import (
-    AutomateWorkflowStartRequestV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.automate_workflow_start_request_v2026_r0 import AutomateWorkflowStartRequestV2026R0
 
 from box_sdk_gen.box.errors import BoxSDKError
 
@@ -96,13 +90,11 @@ class AutomateWorkflowsManager:
         """
         if extra_headers is None:
             extra_headers = {}
-        query_params_map: Dict[str, str] = prepare_params(
-            {
-                'folder_id': to_string(folder_id),
-                'limit': to_string(limit),
-                'marker': to_string(marker),
-            }
-        )
+        query_params_map: Dict[str, str] = prepare_params({
+            'folder_id': to_string(folder_id),
+            'limit': to_string(limit),
+            'marker': to_string(marker),
+        })
         headers_map: Dict[str, str] = prepare_params(
             {'box-version': to_string(box_version), **extra_headers}
         )
@@ -155,14 +147,12 @@ class AutomateWorkflowsManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/automate_workflows/',
-                        to_string(workflow_id),
-                        '/start',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/automate_workflows/',
+                    to_string(workflow_id),
+                    '/start',
+                ]),
                 method='POST',
                 headers=headers_map,
                 data=serialize(request_body),

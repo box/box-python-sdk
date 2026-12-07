@@ -77,12 +77,10 @@ def testMakeRequestJsonCRUD():
     update_folder_response: FetchResponse = client.make_request(
         FetchOptions(
             method='put',
-            url=''.join(
-                [
-                    'https://api.box.com/2.0/folders/',
-                    get_sd_value_by_key(created_folder, 'id'),
-                ]
-            ),
+            url=''.join([
+                'https://api.box.com/2.0/folders/',
+                get_sd_value_by_key(created_folder, 'id'),
+            ]),
             data=json_to_serialized_data(request_body_put),
         )
     )
@@ -94,12 +92,10 @@ def testMakeRequestJsonCRUD():
     )
     get_folder_response: FetchResponse = client.make_request(
         FetchOptions(
-            url=''.join(
-                [
-                    'https://api.box.com/2.0/folders/',
-                    get_sd_value_by_key(created_folder, 'id'),
-                ]
-            ),
+            url=''.join([
+                'https://api.box.com/2.0/folders/',
+                get_sd_value_by_key(created_folder, 'id'),
+            ]),
             method='GET',
         )
     )
@@ -111,12 +107,10 @@ def testMakeRequestJsonCRUD():
     )
     delete_folder_response: FetchResponse = client.make_request(
         FetchOptions(
-            url=''.join(
-                [
-                    'https://api.box.com/2.0/folders/',
-                    get_sd_value_by_key(received_folder, 'id'),
-                ]
-            ),
+            url=''.join([
+                'https://api.box.com/2.0/folders/',
+                get_sd_value_by_key(received_folder, 'id'),
+            ]),
             method='DELETE',
         )
     )

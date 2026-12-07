@@ -2,9 +2,7 @@ from enum import Enum
 
 from typing import Optional
 
-from box_sdk_gen.schemas.v2025_r0.hub_document_block_v2025_r0 import (
-    HubDocumentBlockV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.hub_document_block_v2025_r0 import HubDocumentBlockV2025R0
 
 from box_sdk_gen.box.errors import BoxSDKError
 

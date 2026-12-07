@@ -97,29 +97,23 @@ class BoxOAuth(Authentication):
         """
         if options is None:
             options = GetAuthorizeUrlOptions()
-        params_map: Dict[str, str] = prepare_params(
-            {
-                'client_id': (
-                    options.client_id
-                    if not options.client_id == None
-                    else self.config.client_id
-                ),
-                'response_type': (
-                    options.response_type
-                    if not options.response_type == None
-                    else 'code'
-                ),
-                'redirect_uri': options.redirect_uri,
-                'state': options.state,
-                'scope': options.scope,
-            }
-        )
-        return ''.join(
-            [
-                'https://account.box.com/api/oauth2/authorize?',
-                sd_to_url_params(serialize(params_map)),
-            ]
-        )
+        params_map: Dict[str, str] = prepare_params({
+            'client_id': (
+                options.client_id
+                if not options.client_id == None
+                else self.config.client_id
+            ),
+            'response_type': (
+                options.response_type if not options.response_type == None else 'code'
+            ),
+            'redirect_uri': options.redirect_uri,
+            'state': options.state,
+            'scope': options.scope,
+        })
+        return ''.join([
+            'https://account.box.com/api/oauth2/authorize?',
+            sd_to_url_params(serialize(params_map)),
+        ])
 
     def get_tokens_authorization_code_grant(
         self,

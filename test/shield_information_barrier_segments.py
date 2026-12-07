@@ -6,21 +6,13 @@ from box_sdk_gen.client import BoxClient
 
 from box_sdk_gen.schemas.shield_information_barrier import ShieldInformationBarrier
 
-from box_sdk_gen.schemas.shield_information_barrier_segment import (
-    ShieldInformationBarrierSegment,
-)
+from box_sdk_gen.schemas.shield_information_barrier_segment import ShieldInformationBarrierSegment
 
-from box_sdk_gen.schemas.shield_information_barrier_base import (
-    ShieldInformationBarrierBase,
-)
+from box_sdk_gen.schemas.shield_information_barrier_base import ShieldInformationBarrierBase
 
-from box_sdk_gen.schemas.shield_information_barrier_base import (
-    ShieldInformationBarrierBaseTypeField,
-)
+from box_sdk_gen.schemas.shield_information_barrier_base import ShieldInformationBarrierBaseTypeField
 
-from box_sdk_gen.schemas.shield_information_barrier_segments import (
-    ShieldInformationBarrierSegments,
-)
+from box_sdk_gen.schemas.shield_information_barrier_segments import ShieldInformationBarrierSegments
 
 from box_sdk_gen.internal.utils import get_env_var
 
