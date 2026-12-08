@@ -563,8 +563,8 @@ class FilesManager:
         There are some restrictions to the file name. Names containing
         non-printable ASCII characters, forward and backward slashes
         (`/`, `\`), and protected names like `.` and `..` are
-        automatically sanitized by removing the non-allowed
-        characters., defaults to None
+        automatically sanitized. For example, a forward slash is
+        replaced with an underscore (`_`)., defaults to None
                 :type name: Optional[str], optional
                 :param version: An optional ID of the specific file version to copy., defaults to None
                 :type version: Optional[str], optional

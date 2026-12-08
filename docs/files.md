@@ -161,7 +161,7 @@ client.files.copy_file(file_origin.id, CopyFileParent(id="0"), name=copied_file_
 - file_id `str`
   - The unique identifier that represents a file. The ID for any file can be determined by visiting a file in the web application and copying the ID from the URL. For example, for the URL `https://*.app.box.com/files/123` the `file_id` is `123`. Example: "12345"
 - name `Optional[str]`
-  - An optional new name for the copied file. There are some restrictions to the file name. Names containing non-printable ASCII characters, forward and backward slashes (`/`, `\`), and protected names like `.` and `..` are automatically sanitized by removing the non-allowed characters.
+  - An optional new name for the copied file. There are some restrictions to the file name. Names containing non-printable ASCII characters, forward and backward slashes (`/`, `\`), and protected names like `.` and `..` are automatically sanitized. For example, a forward slash is replaced with an underscore (`_`).
 - version `Optional[str]`
   - An optional ID of the specific file version to copy.
 - parent `CopyFileParent`
