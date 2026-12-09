@@ -98,14 +98,12 @@ class SignRequestsManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/sign_requests/',
-                        to_string(sign_request_id),
-                        '/cancel',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/sign_requests/',
+                    to_string(sign_request_id),
+                    '/cancel',
+                ]),
                 method='POST',
                 headers=headers_map,
                 data=serialize(request_body) if not request_body == None else None,
@@ -136,14 +134,12 @@ class SignRequestsManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/sign_requests/',
-                        to_string(sign_request_id),
-                        '/resend',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/sign_requests/',
+                    to_string(sign_request_id),
+                    '/resend',
+                ]),
                 method='POST',
                 headers=headers_map,
                 response_format=ResponseFormat.NO_CONTENT,
@@ -172,13 +168,11 @@ class SignRequestsManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/sign_requests/',
-                        to_string(sign_request_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/sign_requests/',
+                    to_string(sign_request_id),
+                ]),
                 method='GET',
                 headers=headers_map,
                 response_format=ResponseFormat.JSON,
@@ -222,14 +216,12 @@ class SignRequestsManager:
         """
         if extra_headers is None:
             extra_headers = {}
-        query_params_map: Dict[str, str] = prepare_params(
-            {
-                'marker': to_string(marker),
-                'limit': to_string(limit),
-                'senders': to_string(senders),
-                'shared_requests': to_string(shared_requests),
-            }
-        )
+        query_params_map: Dict[str, str] = prepare_params({
+            'marker': to_string(marker),
+            'limit': to_string(limit),
+            'senders': to_string(senders),
+            'shared_requests': to_string(shared_requests),
+        })
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(

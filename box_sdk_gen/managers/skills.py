@@ -195,14 +195,12 @@ class SkillsManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/files/',
-                        to_string(file_id),
-                        '/metadata/global/boxSkillsCards',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/files/',
+                    to_string(file_id),
+                    '/metadata/global/boxSkillsCards',
+                ]),
                 method='GET',
                 headers=headers_map,
                 response_format=ResponseFormat.JSON,
@@ -241,14 +239,12 @@ class SkillsManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/files/',
-                        to_string(file_id),
-                        '/metadata/global/boxSkillsCards',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/files/',
+                    to_string(file_id),
+                    '/metadata/global/boxSkillsCards',
+                ]),
                 method='POST',
                 headers=headers_map,
                 data=serialize(request_body),
@@ -288,14 +284,12 @@ class SkillsManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/files/',
-                        to_string(file_id),
-                        '/metadata/global/boxSkillsCards',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/files/',
+                    to_string(file_id),
+                    '/metadata/global/boxSkillsCards',
+                ]),
                 method='PUT',
                 headers=headers_map,
                 data=serialize(request_body),
@@ -329,14 +323,12 @@ class SkillsManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/files/',
-                        to_string(file_id),
-                        '/metadata/global/boxSkillsCards',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/files/',
+                    to_string(file_id),
+                    '/metadata/global/boxSkillsCards',
+                ]),
                 method='DELETE',
                 headers=headers_map,
                 response_format=ResponseFormat.NO_CONTENT,
@@ -395,13 +387,11 @@ class SkillsManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/skill_invocations/',
-                        to_string(skill_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/skill_invocations/',
+                    to_string(skill_id),
+                ]),
                 method='PUT',
                 headers=headers_map,
                 data=serialize(request_body),

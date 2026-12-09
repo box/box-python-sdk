@@ -6,19 +6,13 @@ from box_sdk_gen.schemas.file_full import FileFull
 
 from box_sdk_gen.schemas.folder_full import FolderFull
 
-from box_sdk_gen.schemas.v2026_r0.document_split_create_response_v2026_r0 import (
-    DocumentSplitCreateResponseV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.document_split_create_response_v2026_r0 import DocumentSplitCreateResponseV2026R0
 
 from box_sdk_gen.managers.document_split import CreateDocumentSplitV2026R0InputSource
 
-from box_sdk_gen.schemas.v2026_r0.document_split_create_request_manual_v2026_r0 import (
-    DocumentSplitCreateRequestManualV2026R0SplitTypeField,
-)
+from box_sdk_gen.schemas.v2026_r0.document_split_create_request_manual_v2026_r0 import DocumentSplitCreateRequestManualV2026R0SplitTypeField
 
-from box_sdk_gen.schemas.v2026_r0.document_split_page_range_v2026_r0 import (
-    DocumentSplitPageRangeV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.document_split_page_range_v2026_r0 import DocumentSplitPageRangeV2026R0
 
 from box_sdk_gen.schemas.v2026_r0.document_split_v2026_r0 import DocumentSplitV2026R0
 
@@ -32,9 +26,7 @@ from test.commons import upload_new_file
 
 from test.commons import create_new_folder
 
-from box_sdk_gen.schemas.v2026_r0.document_split_create_request_manual_v2026_r0 import (
-    DocumentSplitCreateRequestManualV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.document_split_create_request_manual_v2026_r0 import DocumentSplitCreateRequestManualV2026R0
 
 client: BoxClient = get_default_client()
 

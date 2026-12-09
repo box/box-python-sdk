@@ -10,43 +10,27 @@ from box_sdk_gen.serialization.json import serialize
 
 from box_sdk_gen.networking.fetch_options import ResponseFormat
 
-from box_sdk_gen.schemas.v2025_r0.shield_list_content_country_v2025_r0 import (
-    ShieldListContentCountryV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.shield_list_content_country_v2025_r0 import ShieldListContentCountryV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.shield_list_content_domain_v2025_r0 import (
-    ShieldListContentDomainV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.shield_list_content_domain_v2025_r0 import ShieldListContentDomainV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.shield_list_content_email_v2025_r0 import (
-    ShieldListContentEmailV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.shield_list_content_email_v2025_r0 import ShieldListContentEmailV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.shield_list_content_ip_v2025_r0 import (
-    ShieldListContentIpV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.shield_list_content_ip_v2025_r0 import ShieldListContentIpV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.shield_list_content_request_v2025_r0 import (
-    ShieldListContentRequestV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.shield_list_content_request_v2025_r0 import ShieldListContentRequestV2025R0
 
 from box_sdk_gen.schemas.v2025_r0.shield_lists_v2025_r0 import ShieldListsV2025R0
 
-from box_sdk_gen.parameters.v2025_r0.box_version_header_v2025_r0 import (
-    BoxVersionHeaderV2025R0,
-)
+from box_sdk_gen.parameters.v2025_r0.box_version_header_v2025_r0 import BoxVersionHeaderV2025R0
 
 from box_sdk_gen.schemas.v2025_r0.shield_list_v2025_r0 import ShieldListV2025R0
 
 from box_sdk_gen.schemas.v2025_r0.client_error_v2025_r0 import ClientErrorV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.shield_lists_create_v2025_r0 import (
-    ShieldListsCreateV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.shield_lists_create_v2025_r0 import ShieldListsCreateV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.shield_lists_update_v2025_r0 import (
-    ShieldListsUpdateV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.shield_lists_update_v2025_r0 import ShieldListsUpdateV2025R0
 
 from box_sdk_gen.box.errors import BoxSDKError
 
@@ -185,13 +169,11 @@ class ShieldListsManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/shield_lists/',
-                        to_string(shield_list_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/shield_lists/',
+                    to_string(shield_list_id),
+                ]),
                 method='GET',
                 headers=headers_map,
                 response_format=ResponseFormat.JSON,
@@ -227,13 +209,11 @@ class ShieldListsManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/shield_lists/',
-                        to_string(shield_list_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/shield_lists/',
+                    to_string(shield_list_id),
+                ]),
                 method='DELETE',
                 headers=headers_map,
                 response_format=ResponseFormat.NO_CONTENT,
@@ -281,13 +261,11 @@ class ShieldListsManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/shield_lists/',
-                        to_string(shield_list_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/shield_lists/',
+                    to_string(shield_list_id),
+                ]),
                 method='PUT',
                 headers=headers_map,
                 data=serialize(request_body),

@@ -12,25 +12,17 @@ from box_sdk_gen.serialization.json import serialize
 
 from box_sdk_gen.networking.fetch_options import ResponseFormat
 
-from box_sdk_gen.schemas.v2025_r0.hub_item_operation_v2025_r0 import (
-    HubItemOperationV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.hub_item_operation_v2025_r0 import HubItemOperationV2025R0
 
 from box_sdk_gen.schemas.v2025_r0.hub_items_v2025_r0 import HubItemsV2025R0
 
 from box_sdk_gen.schemas.v2025_r0.client_error_v2025_r0 import ClientErrorV2025R0
 
-from box_sdk_gen.parameters.v2025_r0.box_version_header_v2025_r0 import (
-    BoxVersionHeaderV2025R0,
-)
+from box_sdk_gen.parameters.v2025_r0.box_version_header_v2025_r0 import BoxVersionHeaderV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.hub_items_manage_response_v2025_r0 import (
-    HubItemsManageResponseV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.hub_items_manage_response_v2025_r0 import HubItemsManageResponseV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.hub_items_manage_request_v2025_r0 import (
-    HubItemsManageRequestV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.hub_items_manage_request_v2025_r0 import HubItemsManageRequestV2025R0
 
 from box_sdk_gen.box.errors import BoxSDKError
 
@@ -105,14 +97,12 @@ class HubItemsManager:
         """
         if extra_headers is None:
             extra_headers = {}
-        query_params_map: Dict[str, str] = prepare_params(
-            {
-                'hub_id': to_string(hub_id),
-                'parent_id': to_string(parent_id),
-                'marker': to_string(marker),
-                'limit': to_string(limit),
-            }
-        )
+        query_params_map: Dict[str, str] = prepare_params({
+            'hub_id': to_string(hub_id),
+            'parent_id': to_string(parent_id),
+            'marker': to_string(marker),
+            'limit': to_string(limit),
+        })
         headers_map: Dict[str, str] = prepare_params(
             {'box-version': to_string(box_version), **extra_headers}
         )
@@ -165,14 +155,12 @@ class HubItemsManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/hubs/',
-                        to_string(hub_id),
-                        '/manage_items',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/hubs/',
+                    to_string(hub_id),
+                    '/manage_items',
+                ]),
                 method='POST',
                 headers=headers_map,
                 data=serialize(request_body),

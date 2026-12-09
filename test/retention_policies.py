@@ -2,9 +2,7 @@ from box_sdk_gen.schemas.retention_policy import RetentionPolicy
 
 from box_sdk_gen.managers.retention_policies import CreateRetentionPolicyPolicyType
 
-from box_sdk_gen.managers.retention_policies import (
-    CreateRetentionPolicyDispositionAction,
-)
+from box_sdk_gen.managers.retention_policies import CreateRetentionPolicyDispositionAction
 
 from box_sdk_gen.managers.retention_policies import CreateRetentionPolicyRetentionType
 

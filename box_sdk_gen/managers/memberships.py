@@ -127,14 +127,12 @@ class MembershipsManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/users/',
-                        to_string(user_id),
-                        '/memberships',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/users/',
+                    to_string(user_id),
+                    '/memberships',
+                ]),
                 method='GET',
                 params=query_params_map,
                 headers=headers_map,
@@ -183,14 +181,12 @@ class MembershipsManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/groups/',
-                        to_string(group_id),
-                        '/memberships',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/groups/',
+                    to_string(group_id),
+                    '/memberships',
+                ]),
                 method='GET',
                 params=query_params_map,
                 headers=headers_map,
@@ -310,13 +306,11 @@ class MembershipsManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/group_memberships/',
-                        to_string(group_membership_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/group_memberships/',
+                    to_string(group_membership_id),
+                ]),
                 method='GET',
                 params=query_params_map,
                 headers=headers_map,
@@ -383,13 +377,11 @@ class MembershipsManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/group_memberships/',
-                        to_string(group_membership_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/group_memberships/',
+                    to_string(group_membership_id),
+                ]),
                 method='PUT',
                 params=query_params_map,
                 headers=headers_map,
@@ -427,13 +419,11 @@ class MembershipsManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/group_memberships/',
-                        to_string(group_membership_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/group_memberships/',
+                    to_string(group_membership_id),
+                ]),
                 method='DELETE',
                 headers=headers_map,
                 response_format=ResponseFormat.NO_CONTENT,

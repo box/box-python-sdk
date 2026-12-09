@@ -10,13 +10,9 @@ from box_sdk_gen.schemas.file_full import FileFull
 
 from box_sdk_gen.schemas.legal_hold_policy_assignment import LegalHoldPolicyAssignment
 
-from box_sdk_gen.managers.legal_hold_policy_assignments import (
-    CreateLegalHoldPolicyAssignmentAssignTo,
-)
+from box_sdk_gen.managers.legal_hold_policy_assignments import CreateLegalHoldPolicyAssignmentAssignTo
 
-from box_sdk_gen.managers.legal_hold_policy_assignments import (
-    CreateLegalHoldPolicyAssignmentAssignToTypeField,
-)
+from box_sdk_gen.managers.legal_hold_policy_assignments import CreateLegalHoldPolicyAssignmentAssignToTypeField
 
 from box_sdk_gen.schemas.legal_hold_policy_assignments import LegalHoldPolicyAssignments
 

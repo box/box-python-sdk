@@ -10,15 +10,11 @@ from box_sdk_gen.managers.user_collaborations import CreateCollaborationItemType
 
 from box_sdk_gen.managers.user_collaborations import CreateCollaborationAccessibleBy
 
-from box_sdk_gen.managers.user_collaborations import (
-    CreateCollaborationAccessibleByTypeField,
-)
+from box_sdk_gen.managers.user_collaborations import CreateCollaborationAccessibleByTypeField
 
 from box_sdk_gen.managers.user_collaborations import CreateCollaborationRole
 
-from box_sdk_gen.schemas.v2025_r0.external_users_submit_delete_job_response_v2025_r0 import (
-    ExternalUsersSubmitDeleteJobResponseV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.external_users_submit_delete_job_response_v2025_r0 import ExternalUsersSubmitDeleteJobResponseV2025R0
 
 from box_sdk_gen.schemas.v2025_r0.user_reference_v2025_r0 import UserReferenceV2025R0
 

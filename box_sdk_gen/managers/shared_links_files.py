@@ -22,9 +22,7 @@ from box_sdk_gen.schemas.shared_link_otp_writable_none import SharedLinkOtpWrita
 
 from box_sdk_gen.schemas.shared_link_otp_writable_open import SharedLinkOtpWritableOpen
 
-from box_sdk_gen.schemas.shared_link_otp_writable_allowlist import (
-    SharedLinkOtpWritableAllowlist,
-)
+from box_sdk_gen.schemas.shared_link_otp_writable_allowlist import SharedLinkOtpWritableAllowlist
 
 from box_sdk_gen.networking.fetch_options import ResponseFormat
 
@@ -316,13 +314,11 @@ class SharedLinksFilesManager:
         if extra_headers is None:
             extra_headers = {}
         query_params_map: Dict[str, str] = prepare_params({'fields': to_string(fields)})
-        headers_map: Dict[str, str] = prepare_params(
-            {
-                'if-none-match': to_string(if_none_match),
-                'boxapi': to_string(boxapi),
-                **extra_headers,
-            }
-        )
+        headers_map: Dict[str, str] = prepare_params({
+            'if-none-match': to_string(if_none_match),
+            'boxapi': to_string(boxapi),
+            **extra_headers,
+        })
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
                 url=''.join(
@@ -368,14 +364,12 @@ class SharedLinksFilesManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/files/',
-                        to_string(file_id),
-                        '#get_shared_link',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/files/',
+                    to_string(file_id),
+                    '#get_shared_link',
+                ]),
                 method='GET',
                 params=query_params_map,
                 headers=headers_map,
@@ -422,14 +416,12 @@ class SharedLinksFilesManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/files/',
-                        to_string(file_id),
-                        '#add_shared_link',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/files/',
+                    to_string(file_id),
+                    '#add_shared_link',
+                ]),
                 method='PUT',
                 params=query_params_map,
                 headers=headers_map,
@@ -476,14 +468,12 @@ class SharedLinksFilesManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/files/',
-                        to_string(file_id),
-                        '#update_shared_link',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/files/',
+                    to_string(file_id),
+                    '#update_shared_link',
+                ]),
                 method='PUT',
                 params=query_params_map,
                 headers=headers_map,
@@ -533,14 +523,12 @@ class SharedLinksFilesManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/files/',
-                        to_string(file_id),
-                        '#remove_shared_link',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/files/',
+                    to_string(file_id),
+                    '#remove_shared_link',
+                ]),
                 method='PUT',
                 params=query_params_map,
                 headers=headers_map,

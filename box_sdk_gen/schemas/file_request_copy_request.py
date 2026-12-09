@@ -4,9 +4,7 @@ from typing import Optional
 
 from box_sdk_gen.internal.base_object import BaseObject
 
-from box_sdk_gen.schemas.file_request_update_request import (
-    FileRequestUpdateRequestStatusField,
-)
+from box_sdk_gen.schemas.file_request_update_request import FileRequestUpdateRequestStatusField
 
 from box_sdk_gen.internal.utils import DateTime
 

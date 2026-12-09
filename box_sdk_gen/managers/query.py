@@ -12,39 +12,27 @@ from box_sdk_gen.serialization.json import serialize
 
 from box_sdk_gen.serialization.json import deserialize
 
-from box_sdk_gen.schemas.v2026_r0.query_ancestor_reference_v2026_r0 import (
-    QueryAncestorReferenceV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.query_ancestor_reference_v2026_r0 import QueryAncestorReferenceV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.query_insights_group_by_v2026_r0 import (
-    QueryInsightsGroupByV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.query_insights_group_by_v2026_r0 import QueryInsightsGroupByV2026R0
 
 from box_sdk_gen.schemas.v2026_r0.query_order_by_v2026_r0 import QueryOrderByV2026R0
 
 from box_sdk_gen.networking.fetch_options import ResponseFormat
 
-from box_sdk_gen.schemas.v2026_r0.query_insights_metric_definition_v2026_r0 import (
-    QueryInsightsMetricDefinitionV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.query_insights_metric_definition_v2026_r0 import QueryInsightsMetricDefinitionV2026R0
 
 from box_sdk_gen.schemas.v2026_r0.query_results_v2026_r0 import QueryResultsV2026R0
 
 from box_sdk_gen.schemas.v2026_r0.client_error_v2026_r0 import ClientErrorV2026R0
 
-from box_sdk_gen.parameters.v2026_r0.box_version_header_v2026_r0 import (
-    BoxVersionHeaderV2026R0,
-)
+from box_sdk_gen.parameters.v2026_r0.box_version_header_v2026_r0 import BoxVersionHeaderV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.query_request_body_v2026_r0 import (
-    QueryRequestBodyV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.query_request_body_v2026_r0 import QueryRequestBodyV2026R0
 
 from box_sdk_gen.schemas.v2026_r0.query_insights_v2026_r0 import QueryInsightsV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.query_insights_request_body_v2026_r0 import (
-    QueryInsightsRequestBodyV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.query_insights_request_body_v2026_r0 import QueryInsightsRequestBodyV2026R0
 
 from box_sdk_gen.box.errors import BoxSDKError
 

@@ -12,15 +12,11 @@ from box_sdk_gen.serialization.json import serialize
 
 from box_sdk_gen.networking.fetch_options import ResponseFormat
 
-from box_sdk_gen.schemas.collaboration_allowlist_exempt_targets import (
-    CollaborationAllowlistExemptTargets,
-)
+from box_sdk_gen.schemas.collaboration_allowlist_exempt_targets import CollaborationAllowlistExemptTargets
 
 from box_sdk_gen.schemas.client_error import ClientError
 
-from box_sdk_gen.schemas.collaboration_allowlist_exempt_target import (
-    CollaborationAllowlistExemptTarget,
-)
+from box_sdk_gen.schemas.collaboration_allowlist_exempt_target import CollaborationAllowlistExemptTarget
 
 from box_sdk_gen.box.errors import BoxSDKError
 
@@ -95,12 +91,10 @@ class CollaborationAllowlistExemptTargetsManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/collaboration_whitelist_exempt_targets',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/collaboration_whitelist_exempt_targets',
+                ]),
                 method='GET',
                 params=query_params_map,
                 headers=headers_map,
@@ -133,12 +127,10 @@ class CollaborationAllowlistExemptTargetsManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/collaboration_whitelist_exempt_targets',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/collaboration_whitelist_exempt_targets',
+                ]),
                 method='POST',
                 headers=headers_map,
                 data=serialize(request_body),
@@ -172,13 +164,11 @@ class CollaborationAllowlistExemptTargetsManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/collaboration_whitelist_exempt_targets/',
-                        to_string(collaboration_whitelist_exempt_target_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/collaboration_whitelist_exempt_targets/',
+                    to_string(collaboration_whitelist_exempt_target_id),
+                ]),
                 method='GET',
                 headers=headers_map,
                 response_format=ResponseFormat.JSON,
@@ -210,13 +200,11 @@ class CollaborationAllowlistExemptTargetsManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/collaboration_whitelist_exempt_targets/',
-                        to_string(collaboration_whitelist_exempt_target_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/collaboration_whitelist_exempt_targets/',
+                    to_string(collaboration_whitelist_exempt_target_id),
+                ]),
                 method='DELETE',
                 headers=headers_map,
                 response_format=ResponseFormat.NO_CONTENT,

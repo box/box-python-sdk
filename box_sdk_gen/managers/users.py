@@ -192,18 +192,16 @@ class UsersManager:
         """
         if extra_headers is None:
             extra_headers = {}
-        query_params_map: Dict[str, str] = prepare_params(
-            {
-                'filter_term': to_string(filter_term),
-                'user_type': to_string(user_type),
-                'external_app_user_id': to_string(external_app_user_id),
-                'fields': to_string(fields),
-                'offset': to_string(offset),
-                'limit': to_string(limit),
-                'usemarker': to_string(usemarker),
-                'marker': to_string(marker),
-            }
-        )
+        query_params_map: Dict[str, str] = prepare_params({
+            'filter_term': to_string(filter_term),
+            'user_type': to_string(user_type),
+            'external_app_user_id': to_string(external_app_user_id),
+            'fields': to_string(fields),
+            'offset': to_string(offset),
+            'limit': to_string(limit),
+            'usemarker': to_string(usemarker),
+            'marker': to_string(marker),
+        })
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
@@ -461,13 +459,11 @@ class UsersManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/users/',
-                        to_string(user_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/users/',
+                    to_string(user_id),
+                ]),
                 method='GET',
                 params=query_params_map,
                 headers=headers_map,
@@ -621,9 +617,7 @@ class UsersManager:
             'is_exempt_from_device_limits': is_exempt_from_device_limits,
             'is_exempt_from_login_verification': is_exempt_from_login_verification,
             'is_password_reset_required': is_password_reset_required,
-            'is_collaborated_content_available_when_owner_inactive': (
-                is_collaborated_content_available_when_owner_inactive
-            ),
+            'is_collaborated_content_available_when_owner_inactive': is_collaborated_content_available_when_owner_inactive,
             'status': status,
             'space_amount': space_amount,
             'notification_email': notification_email,
@@ -633,13 +627,11 @@ class UsersManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/users/',
-                        to_string(user_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/users/',
+                    to_string(user_id),
+                ]),
                 method='PUT',
                 params=query_params_map,
                 headers=headers_map,
@@ -711,13 +703,11 @@ class UsersManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/users/',
-                        to_string(user_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/users/',
+                    to_string(user_id),
+                ]),
                 method='DELETE',
                 params=query_params_map,
                 headers=headers_map,

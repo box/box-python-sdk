@@ -2,29 +2,19 @@ from box_sdk_gen.internal.utils import to_string
 
 from box_sdk_gen.client import BoxClient
 
-from box_sdk_gen.schemas.v2025_r0.enterprise_configuration_v2025_r0 import (
-    EnterpriseConfigurationV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.enterprise_configuration_v2025_r0 import EnterpriseConfigurationV2025R0
 
 from box_sdk_gen.internal.utils import get_env_var
 
 from test.commons import get_default_client_with_user_subject
 
-from box_sdk_gen.schemas.v2025_r0.enterprise_configuration_user_settings_v2025_r0 import (
-    EnterpriseConfigurationUserSettingsV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.enterprise_configuration_user_settings_v2025_r0 import EnterpriseConfigurationUserSettingsV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.enterprise_configuration_content_and_sharing_v2025_r0 import (
-    EnterpriseConfigurationContentAndSharingV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.enterprise_configuration_content_and_sharing_v2025_r0 import EnterpriseConfigurationContentAndSharingV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.enterprise_configuration_security_v2025_r0 import (
-    EnterpriseConfigurationSecurityV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.enterprise_configuration_security_v2025_r0 import EnterpriseConfigurationSecurityV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.enterprise_configuration_shield_v2025_r0 import (
-    EnterpriseConfigurationShieldV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.enterprise_configuration_shield_v2025_r0 import EnterpriseConfigurationShieldV2025R0
 
 admin_client: BoxClient = get_default_client_with_user_subject(get_env_var('USER_ID'))
 

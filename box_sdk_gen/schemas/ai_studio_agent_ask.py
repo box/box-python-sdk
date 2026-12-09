@@ -8,13 +8,9 @@ from box_sdk_gen.internal.base_object import BaseObject
 
 from box_sdk_gen.schemas.ai_studio_agent_long_text_tool import AiStudioAgentLongTextTool
 
-from box_sdk_gen.schemas.ai_studio_agent_basic_text_tool import (
-    AiStudioAgentBasicTextTool,
-)
+from box_sdk_gen.schemas.ai_studio_agent_basic_text_tool import AiStudioAgentBasicTextTool
 
-from box_sdk_gen.schemas.ai_studio_agent_spreadsheet_tool import (
-    AiStudioAgentSpreadsheetTool,
-)
+from box_sdk_gen.schemas.ai_studio_agent_spreadsheet_tool import AiStudioAgentSpreadsheetTool
 
 from box_sdk_gen.box.errors import BoxSDKError
 

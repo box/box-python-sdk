@@ -18,169 +18,97 @@ from box_sdk_gen.internal.null_value import NullValue
 
 from typing import Union
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_job_permission_conflict_strategy_v2026_r0 import (
-    ShuttleJobPermissionConflictStrategyV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_job_permission_conflict_strategy_v2026_r0 import ShuttleJobPermissionConflictStrategyV2026R0
 
 from box_sdk_gen.networking.fetch_options import ResponseFormat
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_job_schedule_trigger_by_time_v2026_r0 import (
-    ShuttleJobScheduleTriggerByTimeV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_job_schedule_trigger_by_time_v2026_r0 import ShuttleJobScheduleTriggerByTimeV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_job_schedule_trigger_by_job_v2026_r0 import (
-    ShuttleJobScheduleTriggerByJobV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_job_schedule_trigger_by_job_v2026_r0 import ShuttleJobScheduleTriggerByJobV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_job_schedule_trigger_v2026_r0 import (
-    ShuttleJobScheduleTriggerV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_job_schedule_trigger_v2026_r0 import ShuttleJobScheduleTriggerV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_path_mapping_account_location_input_v2026_r0 import (
-    ShuttlePathMappingAccountLocationInputV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_path_mapping_account_location_input_v2026_r0 import ShuttlePathMappingAccountLocationInputV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_path_mapping_shared_space_location_input_v2026_r0 import (
-    ShuttlePathMappingSharedSpaceLocationInputV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_path_mapping_shared_space_location_input_v2026_r0 import ShuttlePathMappingSharedSpaceLocationInputV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_path_mapping_location_input_v2026_r0 import (
-    ShuttlePathMappingLocationInputV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_path_mapping_location_input_v2026_r0 import ShuttlePathMappingLocationInputV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_path_mapping_account_location_target_input_v2026_r0 import (
-    ShuttlePathMappingAccountLocationTargetInputV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_path_mapping_account_location_target_input_v2026_r0 import ShuttlePathMappingAccountLocationTargetInputV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_path_mapping_shared_space_location_target_input_v2026_r0 import (
-    ShuttlePathMappingSharedSpaceLocationTargetInputV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_path_mapping_shared_space_location_target_input_v2026_r0 import ShuttlePathMappingSharedSpaceLocationTargetInputV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_path_mapping_target_location_input_v2026_r0 import (
-    ShuttlePathMappingTargetLocationInputV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_path_mapping_target_location_input_v2026_r0 import ShuttlePathMappingTargetLocationInputV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_target_subject_input_v2026_r0 import (
-    ShuttleTargetSubjectInputV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_target_subject_input_v2026_r0 import ShuttleTargetSubjectInputV2026R0
 
 from box_sdk_gen.schemas.v2026_r0.shuttle_systems_v2026_r0 import ShuttleSystemsV2026R0
 
 from box_sdk_gen.schemas.v2026_r0.client_error_v2026_r0 import ClientErrorV2026R0
 
-from box_sdk_gen.parameters.v2026_r0.box_version_header_v2026_r0 import (
-    BoxVersionHeaderV2026R0,
-)
+from box_sdk_gen.parameters.v2026_r0.box_version_header_v2026_r0 import BoxVersionHeaderV2026R0
 
 from box_sdk_gen.schemas.v2026_r0.shuttle_system_v2026_r0 import ShuttleSystemV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_system_create_request_v2026_r0 import (
-    ShuttleSystemCreateRequestV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_system_create_request_v2026_r0 import ShuttleSystemCreateRequestV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_system_update_request_v2026_r0 import (
-    ShuttleSystemUpdateRequestV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_system_update_request_v2026_r0 import ShuttleSystemUpdateRequestV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_agent_credentials_v2026_r0 import (
-    ShuttleAgentCredentialsV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_agent_credentials_v2026_r0 import ShuttleAgentCredentialsV2026R0
 
 from box_sdk_gen.schemas.v2026_r0.shuttle_jobs_v2026_r0 import ShuttleJobsV2026R0
 
 from box_sdk_gen.schemas.v2026_r0.shuttle_job_v2026_r0 import ShuttleJobV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_job_create_request_v2026_r0 import (
-    ShuttleJobCreateRequestV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_job_create_request_v2026_r0 import ShuttleJobCreateRequestV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_job_update_request_v2026_r0 import (
-    ShuttleJobUpdateRequestV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_job_update_request_v2026_r0 import ShuttleJobUpdateRequestV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_job_start_request_v2026_r0 import (
-    ShuttleJobStartRequestV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_job_start_request_v2026_r0 import ShuttleJobStartRequestV2026R0
 
 from box_sdk_gen.schemas.v2026_r0.shuttle_runs_v2026_r0 import ShuttleRunsV2026R0
 
 from box_sdk_gen.schemas.v2026_r0.shuttle_run_v2026_r0 import ShuttleRunV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_job_schedules_v2026_r0 import (
-    ShuttleJobSchedulesV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_job_schedules_v2026_r0 import ShuttleJobSchedulesV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_job_schedule_v2026_r0 import (
-    ShuttleJobScheduleV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_job_schedule_v2026_r0 import ShuttleJobScheduleV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_job_schedule_create_request_v2026_r0 import (
-    ShuttleJobScheduleCreateRequestV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_job_schedule_create_request_v2026_r0 import ShuttleJobScheduleCreateRequestV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_job_schedule_update_request_v2026_r0 import (
-    ShuttleJobScheduleUpdateRequestV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_job_schedule_update_request_v2026_r0 import ShuttleJobScheduleUpdateRequestV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_path_mappings_v2026_r0 import (
-    ShuttlePathMappingsV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_path_mappings_v2026_r0 import ShuttlePathMappingsV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_path_mapping_v2026_r0 import (
-    ShuttlePathMappingV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_path_mapping_v2026_r0 import ShuttlePathMappingV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_path_mapping_create_request_v2026_r0 import (
-    ShuttlePathMappingCreateRequestV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_path_mapping_create_request_v2026_r0 import ShuttlePathMappingCreateRequestV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_path_mapping_update_request_v2026_r0 import (
-    ShuttlePathMappingUpdateRequestV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_path_mapping_update_request_v2026_r0 import ShuttlePathMappingUpdateRequestV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_path_mapping_import_create_request_v2026_r0 import (
-    ShuttlePathMappingImportCreateRequestV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_path_mapping_import_create_request_v2026_r0 import ShuttlePathMappingImportCreateRequestV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_subject_mapping_import_create_request_v2026_r0 import (
-    ShuttleSubjectMappingImportCreateRequestV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_subject_mapping_import_create_request_v2026_r0 import ShuttleSubjectMappingImportCreateRequestV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_subject_mappings_v2026_r0 import (
-    ShuttleSubjectMappingsV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_subject_mappings_v2026_r0 import ShuttleSubjectMappingsV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_subject_mapping_v2026_r0 import (
-    ShuttleSubjectMappingV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_subject_mapping_v2026_r0 import ShuttleSubjectMappingV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_subject_mapping_create_request_v2026_r0 import (
-    ShuttleSubjectMappingCreateRequestV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_subject_mapping_create_request_v2026_r0 import ShuttleSubjectMappingCreateRequestV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_subject_mapping_update_request_v2026_r0 import (
-    ShuttleSubjectMappingUpdateRequestV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_subject_mapping_update_request_v2026_r0 import ShuttleSubjectMappingUpdateRequestV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_discovered_subjects_v2026_r0 import (
-    ShuttleDiscoveredSubjectsV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_discovered_subjects_v2026_r0 import ShuttleDiscoveredSubjectsV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_path_entries_v2026_r0 import (
-    ShuttlePathEntriesV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_path_entries_v2026_r0 import ShuttlePathEntriesV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_mapping_errors_v2026_r0 import (
-    ShuttleMappingErrorsV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_mapping_errors_v2026_r0 import ShuttleMappingErrorsV2026R0
 
 from box_sdk_gen.schemas.v2026_r0.shuttle_reports_v2026_r0 import ShuttleReportsV2026R0
 
 from box_sdk_gen.schemas.v2026_r0.shuttle_report_v2026_r0 import ShuttleReportV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_report_create_request_v2026_r0 import (
-    ShuttleReportCreateRequestV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_report_create_request_v2026_r0 import ShuttleReportCreateRequestV2026R0
 
 from box_sdk_gen.box.errors import BoxSDKError
 
@@ -566,13 +494,11 @@ class ShuttleManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/shuttle_systems/',
-                        to_string(shuttle_system_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/shuttle_systems/',
+                    to_string(shuttle_system_id),
+                ]),
                 method='GET',
                 headers=headers_map,
                 response_format=ResponseFormat.JSON,
@@ -613,13 +539,11 @@ class ShuttleManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/shuttle_systems/',
-                        to_string(shuttle_system_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/shuttle_systems/',
+                    to_string(shuttle_system_id),
+                ]),
                 method='PUT',
                 headers=headers_map,
                 data=serialize(request_body),
@@ -658,13 +582,11 @@ class ShuttleManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/shuttle_systems/',
-                        to_string(shuttle_system_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/shuttle_systems/',
+                    to_string(shuttle_system_id),
+                ]),
                 method='DELETE',
                 headers=headers_map,
                 response_format=ResponseFormat.NO_CONTENT,
@@ -704,14 +626,12 @@ class ShuttleManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/shuttle_systems/',
-                        to_string(shuttle_system_id),
-                        '/issue_registration_token',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/shuttle_systems/',
+                    to_string(shuttle_system_id),
+                    '/issue_registration_token',
+                ]),
                 method='POST',
                 headers=headers_map,
                 response_format=ResponseFormat.JSON,
@@ -865,13 +785,11 @@ class ShuttleManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/shuttle_jobs/',
-                        to_string(shuttle_job_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/shuttle_jobs/',
+                    to_string(shuttle_job_id),
+                ]),
                 method='GET',
                 headers=headers_map,
                 response_format=ResponseFormat.JSON,
@@ -931,13 +849,11 @@ class ShuttleManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/shuttle_jobs/',
-                        to_string(shuttle_job_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/shuttle_jobs/',
+                    to_string(shuttle_job_id),
+                ]),
                 method='PUT',
                 headers=headers_map,
                 data=serialize(request_body),
@@ -976,13 +892,11 @@ class ShuttleManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/shuttle_jobs/',
-                        to_string(shuttle_job_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/shuttle_jobs/',
+                    to_string(shuttle_job_id),
+                ]),
                 method='DELETE',
                 headers=headers_map,
                 response_format=ResponseFormat.NO_CONTENT,
@@ -1023,14 +937,12 @@ class ShuttleManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/shuttle_jobs/',
-                        to_string(shuttle_job_id),
-                        '/start',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/shuttle_jobs/',
+                    to_string(shuttle_job_id),
+                    '/start',
+                ]),
                 method='POST',
                 headers=headers_map,
                 data=serialize(request_body) if not request_body == None else None,
@@ -1072,14 +984,12 @@ class ShuttleManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/shuttle_jobs/',
-                        to_string(shuttle_job_id),
-                        '/stop',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/shuttle_jobs/',
+                    to_string(shuttle_job_id),
+                    '/stop',
+                ]),
                 method='POST',
                 headers=headers_map,
                 response_format=ResponseFormat.NO_CONTENT,
@@ -1116,14 +1026,12 @@ class ShuttleManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/shuttle_jobs/',
-                        to_string(shuttle_job_id),
-                        '/prepare_migration',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/shuttle_jobs/',
+                    to_string(shuttle_job_id),
+                    '/prepare_migration',
+                ]),
                 method='POST',
                 headers=headers_map,
                 response_format=ResponseFormat.NO_CONTENT,
@@ -1163,13 +1071,11 @@ class ShuttleManager:
         """
         if extra_headers is None:
             extra_headers = {}
-        query_params_map: Dict[str, str] = prepare_params(
-            {
-                'job_id': to_string(job_id),
-                'marker': to_string(marker),
-                'limit': to_string(limit),
-            }
-        )
+        query_params_map: Dict[str, str] = prepare_params({
+            'job_id': to_string(job_id),
+            'marker': to_string(marker),
+            'limit': to_string(limit),
+        })
         headers_map: Dict[str, str] = prepare_params(
             {'box-version': to_string(box_version), **extra_headers}
         )
@@ -1216,13 +1122,11 @@ class ShuttleManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/shuttle_runs/',
-                        to_string(shuttle_run_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/shuttle_runs/',
+                    to_string(shuttle_run_id),
+                ]),
                 method='GET',
                 headers=headers_map,
                 response_format=ResponseFormat.JSON,
@@ -1262,24 +1166,20 @@ class ShuttleManager:
         """
         if extra_headers is None:
             extra_headers = {}
-        query_params_map: Dict[str, str] = prepare_params(
-            {
-                'job_id': to_string(job_id),
-                'marker': to_string(marker),
-                'limit': to_string(limit),
-            }
-        )
+        query_params_map: Dict[str, str] = prepare_params({
+            'job_id': to_string(job_id),
+            'marker': to_string(marker),
+            'limit': to_string(limit),
+        })
         headers_map: Dict[str, str] = prepare_params(
             {'box-version': to_string(box_version), **extra_headers}
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/shuttle_job_schedules',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/shuttle_job_schedules',
+                ]),
                 method='GET',
                 params=query_params_map,
                 headers=headers_map,
@@ -1340,12 +1240,10 @@ class ShuttleManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/shuttle_job_schedules',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/shuttle_job_schedules',
+                ]),
                 method='POST',
                 headers=headers_map,
                 data=serialize(request_body),
@@ -1381,13 +1279,11 @@ class ShuttleManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/shuttle_job_schedules/',
-                        to_string(shuttle_job_schedule_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/shuttle_job_schedules/',
+                    to_string(shuttle_job_schedule_id),
+                ]),
                 method='GET',
                 headers=headers_map,
                 response_format=ResponseFormat.JSON,
@@ -1444,13 +1340,11 @@ class ShuttleManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/shuttle_job_schedules/',
-                        to_string(shuttle_job_schedule_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/shuttle_job_schedules/',
+                    to_string(shuttle_job_schedule_id),
+                ]),
                 method='PUT',
                 headers=headers_map,
                 data=serialize(request_body),
@@ -1489,13 +1383,11 @@ class ShuttleManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/shuttle_job_schedules/',
-                        to_string(shuttle_job_schedule_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/shuttle_job_schedules/',
+                    to_string(shuttle_job_schedule_id),
+                ]),
                 method='DELETE',
                 headers=headers_map,
                 response_format=ResponseFormat.NO_CONTENT,
@@ -1535,24 +1427,20 @@ class ShuttleManager:
         """
         if extra_headers is None:
             extra_headers = {}
-        query_params_map: Dict[str, str] = prepare_params(
-            {
-                'job_id': to_string(job_id),
-                'marker': to_string(marker),
-                'limit': to_string(limit),
-            }
-        )
+        query_params_map: Dict[str, str] = prepare_params({
+            'job_id': to_string(job_id),
+            'marker': to_string(marker),
+            'limit': to_string(limit),
+        })
         headers_map: Dict[str, str] = prepare_params(
             {'box-version': to_string(box_version), **extra_headers}
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/shuttle_path_mappings',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/shuttle_path_mappings',
+                ]),
                 method='GET',
                 params=query_params_map,
                 headers=headers_map,
@@ -1604,12 +1492,10 @@ class ShuttleManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/shuttle_path_mappings',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/shuttle_path_mappings',
+                ]),
                 method='POST',
                 headers=headers_map,
                 data=serialize(request_body),
@@ -1648,13 +1534,11 @@ class ShuttleManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/shuttle_path_mappings/',
-                        to_string(shuttle_path_mapping_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/shuttle_path_mappings/',
+                    to_string(shuttle_path_mapping_id),
+                ]),
                 method='GET',
                 headers=headers_map,
                 response_format=ResponseFormat.JSON,
@@ -1707,13 +1591,11 @@ class ShuttleManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/shuttle_path_mappings/',
-                        to_string(shuttle_path_mapping_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/shuttle_path_mappings/',
+                    to_string(shuttle_path_mapping_id),
+                ]),
                 method='PUT',
                 headers=headers_map,
                 data=serialize(request_body),
@@ -1752,13 +1634,11 @@ class ShuttleManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/shuttle_path_mappings/',
-                        to_string(shuttle_path_mapping_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/shuttle_path_mappings/',
+                    to_string(shuttle_path_mapping_id),
+                ]),
                 method='DELETE',
                 headers=headers_map,
                 response_format=ResponseFormat.NO_CONTENT,
@@ -1840,12 +1720,10 @@ class ShuttleManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/shuttle_path_mapping_imports',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/shuttle_path_mapping_imports',
+                ]),
                 method='POST',
                 headers=headers_map,
                 data=serialize(request_body),
@@ -1968,12 +1846,10 @@ class ShuttleManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/shuttle_subject_mapping_imports',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/shuttle_subject_mapping_imports',
+                ]),
                 method='POST',
                 headers=headers_map,
                 data=serialize(request_body),
@@ -2015,24 +1891,20 @@ class ShuttleManager:
         """
         if extra_headers is None:
             extra_headers = {}
-        query_params_map: Dict[str, str] = prepare_params(
-            {
-                'job_id': to_string(job_id),
-                'marker': to_string(marker),
-                'limit': to_string(limit),
-            }
-        )
+        query_params_map: Dict[str, str] = prepare_params({
+            'job_id': to_string(job_id),
+            'marker': to_string(marker),
+            'limit': to_string(limit),
+        })
         headers_map: Dict[str, str] = prepare_params(
             {'box-version': to_string(box_version), **extra_headers}
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/shuttle_subject_mappings',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/shuttle_subject_mappings',
+                ]),
                 method='GET',
                 params=query_params_map,
                 headers=headers_map,
@@ -2091,12 +1963,10 @@ class ShuttleManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/shuttle_subject_mappings',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/shuttle_subject_mappings',
+                ]),
                 method='POST',
                 headers=headers_map,
                 data=serialize(request_body),
@@ -2135,13 +2005,11 @@ class ShuttleManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/shuttle_subject_mappings/',
-                        to_string(shuttle_subject_mapping_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/shuttle_subject_mappings/',
+                    to_string(shuttle_subject_mapping_id),
+                ]),
                 method='GET',
                 headers=headers_map,
                 response_format=ResponseFormat.JSON,
@@ -2193,13 +2061,11 @@ class ShuttleManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/shuttle_subject_mappings/',
-                        to_string(shuttle_subject_mapping_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/shuttle_subject_mappings/',
+                    to_string(shuttle_subject_mapping_id),
+                ]),
                 method='PUT',
                 headers=headers_map,
                 data=serialize(request_body),
@@ -2235,13 +2101,11 @@ class ShuttleManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/shuttle_subject_mappings/',
-                        to_string(shuttle_subject_mapping_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/shuttle_subject_mappings/',
+                    to_string(shuttle_subject_mapping_id),
+                ]),
                 method='DELETE',
                 headers=headers_map,
                 response_format=ResponseFormat.NO_CONTENT,
@@ -2281,24 +2145,20 @@ class ShuttleManager:
         """
         if extra_headers is None:
             extra_headers = {}
-        query_params_map: Dict[str, str] = prepare_params(
-            {
-                'job_id': to_string(job_id),
-                'marker': to_string(marker),
-                'limit': to_string(limit),
-            }
-        )
+        query_params_map: Dict[str, str] = prepare_params({
+            'job_id': to_string(job_id),
+            'marker': to_string(marker),
+            'limit': to_string(limit),
+        })
         headers_map: Dict[str, str] = prepare_params(
             {'box-version': to_string(box_version), **extra_headers}
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/shuttle_discovered_subjects',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/shuttle_discovered_subjects',
+                ]),
                 method='GET',
                 params=query_params_map,
                 headers=headers_map,
@@ -2368,28 +2228,24 @@ class ShuttleManager:
         """
         if extra_headers is None:
             extra_headers = {}
-        query_params_map: Dict[str, str] = prepare_params(
-            {
-                'job_id': to_string(job_id),
-                'side': to_string(side),
-                'path': to_string(path),
-                'path_id': to_string(path_id),
-                'account_email': to_string(account_email),
-                'marker': to_string(marker),
-                'limit': to_string(limit),
-            }
-        )
+        query_params_map: Dict[str, str] = prepare_params({
+            'job_id': to_string(job_id),
+            'side': to_string(side),
+            'path': to_string(path),
+            'path_id': to_string(path_id),
+            'account_email': to_string(account_email),
+            'marker': to_string(marker),
+            'limit': to_string(limit),
+        })
         headers_map: Dict[str, str] = prepare_params(
             {'box-version': to_string(box_version), **extra_headers}
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/shuttle_path_entries',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/shuttle_path_entries',
+                ]),
                 method='GET',
                 params=query_params_map,
                 headers=headers_map,
@@ -2433,24 +2289,20 @@ class ShuttleManager:
         """
         if extra_headers is None:
             extra_headers = {}
-        query_params_map: Dict[str, str] = prepare_params(
-            {
-                'job_id': to_string(job_id),
-                'marker': to_string(marker),
-                'limit': to_string(limit),
-            }
-        )
+        query_params_map: Dict[str, str] = prepare_params({
+            'job_id': to_string(job_id),
+            'marker': to_string(marker),
+            'limit': to_string(limit),
+        })
         headers_map: Dict[str, str] = prepare_params(
             {'box-version': to_string(box_version), **extra_headers}
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/shuttle_mapping_errors',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/shuttle_mapping_errors',
+                ]),
                 method='GET',
                 params=query_params_map,
                 headers=headers_map,
@@ -2491,13 +2343,11 @@ class ShuttleManager:
         """
         if extra_headers is None:
             extra_headers = {}
-        query_params_map: Dict[str, str] = prepare_params(
-            {
-                'run_id': to_string(run_id),
-                'marker': to_string(marker),
-                'limit': to_string(limit),
-            }
-        )
+        query_params_map: Dict[str, str] = prepare_params({
+            'run_id': to_string(run_id),
+            'marker': to_string(marker),
+            'limit': to_string(limit),
+        })
         headers_map: Dict[str, str] = prepare_params(
             {'box-version': to_string(box_version), **extra_headers}
         )
@@ -2619,13 +2469,11 @@ class ShuttleManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/shuttle_reports/',
-                        to_string(shuttle_report_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/shuttle_reports/',
+                    to_string(shuttle_report_id),
+                ]),
                 method='GET',
                 headers=headers_map,
                 response_format=ResponseFormat.JSON,

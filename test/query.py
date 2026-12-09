@@ -6,9 +6,7 @@ from box_sdk_gen.schemas.metadata_template import MetadataTemplate
 
 from box_sdk_gen.managers.metadata_templates import CreateMetadataTemplateFields
 
-from box_sdk_gen.managers.metadata_templates import (
-    CreateMetadataTemplateFieldsTypeField,
-)
+from box_sdk_gen.managers.metadata_templates import CreateMetadataTemplateFieldsTypeField
 
 from box_sdk_gen.schemas.file_full import FileFull
 
@@ -20,27 +18,19 @@ from box_sdk_gen.schemas.v2026_r0.query_results_v2026_r0 import QueryResultsV202
 
 from box_sdk_gen.managers.query import CreateQueryV2026R0Query
 
-from box_sdk_gen.schemas.v2026_r0.query_ancestor_reference_v2026_r0 import (
-    QueryAncestorReferenceV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.query_ancestor_reference_v2026_r0 import QueryAncestorReferenceV2026R0
 
 from box_sdk_gen.managers.metadata_templates import DeleteMetadataTemplateScope
 
-from box_sdk_gen.managers.metadata_templates import (
-    CreateMetadataTemplateFieldsOptionsField,
-)
+from box_sdk_gen.managers.metadata_templates import CreateMetadataTemplateFieldsOptionsField
 
-from box_sdk_gen.schemas.v2026_r0.query_insights_metric_definition_v2026_r0 import (
-    QueryInsightsMetricDefinitionV2026R0TypeField,
-)
+from box_sdk_gen.schemas.v2026_r0.query_insights_metric_definition_v2026_r0 import QueryInsightsMetricDefinitionV2026R0TypeField
 
 from box_sdk_gen.schemas.v2026_r0.query_insights_v2026_r0 import QueryInsightsV2026R0
 
 from box_sdk_gen.managers.query import CreateQueryInsightV2026R0Query
 
-from box_sdk_gen.schemas.v2026_r0.query_insights_group_by_v2026_r0 import (
-    QueryInsightsGroupByV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.query_insights_group_by_v2026_r0 import QueryInsightsGroupByV2026R0
 
 from box_sdk_gen.internal.utils import get_uuid
 
@@ -50,9 +40,7 @@ from test.commons import get_default_client
 
 from test.commons import upload_new_file
 
-from box_sdk_gen.schemas.v2026_r0.query_insights_metric_definition_v2026_r0 import (
-    QueryInsightsMetricDefinitionV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.query_insights_metric_definition_v2026_r0 import QueryInsightsMetricDefinitionV2026R0
 
 client: BoxClient = get_default_client()
 

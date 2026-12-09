@@ -14,19 +14,13 @@ from box_sdk_gen.serialization.json import serialize
 
 from box_sdk_gen.networking.fetch_options import ResponseFormat
 
-from box_sdk_gen.schemas.shield_information_barrier_segment import (
-    ShieldInformationBarrierSegment,
-)
+from box_sdk_gen.schemas.shield_information_barrier_segment import ShieldInformationBarrierSegment
 
 from box_sdk_gen.schemas.client_error import ClientError
 
-from box_sdk_gen.schemas.shield_information_barrier_segments import (
-    ShieldInformationBarrierSegments,
-)
+from box_sdk_gen.schemas.shield_information_barrier_segments import ShieldInformationBarrierSegments
 
-from box_sdk_gen.schemas.shield_information_barrier_base import (
-    ShieldInformationBarrierBase,
-)
+from box_sdk_gen.schemas.shield_information_barrier_base import ShieldInformationBarrierBase
 
 from box_sdk_gen.box.errors import BoxSDKError
 
@@ -80,13 +74,11 @@ class ShieldInformationBarrierSegmentsManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/shield_information_barrier_segments/',
-                        to_string(shield_information_barrier_segment_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/shield_information_barrier_segments/',
+                    to_string(shield_information_barrier_segment_id),
+                ]),
                 method='GET',
                 headers=headers_map,
                 response_format=ResponseFormat.JSON,
@@ -118,13 +110,11 @@ class ShieldInformationBarrierSegmentsManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/shield_information_barrier_segments/',
-                        to_string(shield_information_barrier_segment_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/shield_information_barrier_segments/',
+                    to_string(shield_information_barrier_segment_id),
+                ]),
                 method='DELETE',
                 headers=headers_map,
                 response_format=ResponseFormat.NO_CONTENT,
@@ -161,13 +151,11 @@ class ShieldInformationBarrierSegmentsManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/shield_information_barrier_segments/',
-                        to_string(shield_information_barrier_segment_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/shield_information_barrier_segments/',
+                    to_string(shield_information_barrier_segment_id),
+                ]),
                 method='PUT',
                 headers=headers_map,
                 data=serialize(request_body),
@@ -206,24 +194,18 @@ class ShieldInformationBarrierSegmentsManager:
         """
         if extra_headers is None:
             extra_headers = {}
-        query_params_map: Dict[str, str] = prepare_params(
-            {
-                'shield_information_barrier_id': to_string(
-                    shield_information_barrier_id
-                ),
-                'marker': to_string(marker),
-                'limit': to_string(limit),
-            }
-        )
+        query_params_map: Dict[str, str] = prepare_params({
+            'shield_information_barrier_id': to_string(shield_information_barrier_id),
+            'marker': to_string(marker),
+            'limit': to_string(limit),
+        })
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/shield_information_barrier_segments',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/shield_information_barrier_segments',
+                ]),
                 method='GET',
                 params=query_params_map,
                 headers=headers_map,
@@ -261,12 +243,10 @@ class ShieldInformationBarrierSegmentsManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/shield_information_barrier_segments',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/shield_information_barrier_segments',
+                ]),
                 method='POST',
                 headers=headers_map,
                 data=serialize(request_body),

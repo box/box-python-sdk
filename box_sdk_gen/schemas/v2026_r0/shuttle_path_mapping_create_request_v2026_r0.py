@@ -2,29 +2,17 @@ from typing import Optional
 
 from box_sdk_gen.internal.base_object import BaseObject
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_path_mapping_account_location_input_v2026_r0 import (
-    ShuttlePathMappingAccountLocationInputV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_path_mapping_account_location_input_v2026_r0 import ShuttlePathMappingAccountLocationInputV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_path_mapping_shared_space_location_input_v2026_r0 import (
-    ShuttlePathMappingSharedSpaceLocationInputV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_path_mapping_shared_space_location_input_v2026_r0 import ShuttlePathMappingSharedSpaceLocationInputV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_path_mapping_account_location_target_input_v2026_r0 import (
-    ShuttlePathMappingAccountLocationTargetInputV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_path_mapping_account_location_target_input_v2026_r0 import ShuttlePathMappingAccountLocationTargetInputV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_path_mapping_shared_space_location_target_input_v2026_r0 import (
-    ShuttlePathMappingSharedSpaceLocationTargetInputV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_path_mapping_shared_space_location_target_input_v2026_r0 import ShuttlePathMappingSharedSpaceLocationTargetInputV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_path_mapping_location_input_v2026_r0 import (
-    ShuttlePathMappingLocationInputV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_path_mapping_location_input_v2026_r0 import ShuttlePathMappingLocationInputV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_path_mapping_target_location_input_v2026_r0 import (
-    ShuttlePathMappingTargetLocationInputV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_path_mapping_target_location_input_v2026_r0 import ShuttlePathMappingTargetLocationInputV2026R0
 
 from box_sdk_gen.box.errors import BoxSDKError
 

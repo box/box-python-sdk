@@ -14,19 +14,13 @@ from box_sdk_gen.schemas.v2025_r0.user_reference_v2025_r0 import UserReferenceV2
 
 from box_sdk_gen.networking.fetch_options import ResponseFormat
 
-from box_sdk_gen.schemas.v2025_r0.external_users_submit_delete_job_response_v2025_r0 import (
-    ExternalUsersSubmitDeleteJobResponseV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.external_users_submit_delete_job_response_v2025_r0 import ExternalUsersSubmitDeleteJobResponseV2025R0
 
 from box_sdk_gen.schemas.v2025_r0.client_error_v2025_r0 import ClientErrorV2025R0
 
-from box_sdk_gen.parameters.v2025_r0.box_version_header_v2025_r0 import (
-    BoxVersionHeaderV2025R0,
-)
+from box_sdk_gen.parameters.v2025_r0.box_version_header_v2025_r0 import BoxVersionHeaderV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.external_users_submit_delete_job_request_v2025_r0 import (
-    ExternalUsersSubmitDeleteJobRequestV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.external_users_submit_delete_job_request_v2025_r0 import ExternalUsersSubmitDeleteJobRequestV2025R0
 
 from box_sdk_gen.box.errors import BoxSDKError
 
@@ -88,12 +82,10 @@ class ExternalUsersManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/external_users/submit_delete_job',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/external_users/submit_delete_job',
+                ]),
                 method='POST',
                 headers=headers_map,
                 data=serialize(request_body),

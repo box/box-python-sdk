@@ -8,19 +8,13 @@ from box_sdk_gen.serialization.json import deserialize
 
 from box_sdk_gen.networking.fetch_options import ResponseFormat
 
-from box_sdk_gen.schemas.v2025_r0.hub_document_pages_v2025_r0 import (
-    HubDocumentPagesV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.hub_document_pages_v2025_r0 import HubDocumentPagesV2025R0
 
 from box_sdk_gen.schemas.v2025_r0.client_error_v2025_r0 import ClientErrorV2025R0
 
-from box_sdk_gen.parameters.v2025_r0.box_version_header_v2025_r0 import (
-    BoxVersionHeaderV2025R0,
-)
+from box_sdk_gen.parameters.v2025_r0.box_version_header_v2025_r0 import BoxVersionHeaderV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.hub_document_blocks_v2025_r0 import (
-    HubDocumentBlocksV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.hub_document_blocks_v2025_r0 import HubDocumentBlocksV2025R0
 
 from box_sdk_gen.box.errors import BoxSDKError
 
@@ -89,13 +83,11 @@ class HubDocumentManager:
         """
         if extra_headers is None:
             extra_headers = {}
-        query_params_map: Dict[str, str] = prepare_params(
-            {
-                'hub_id': to_string(hub_id),
-                'marker': to_string(marker),
-                'limit': to_string(limit),
-            }
-        )
+        query_params_map: Dict[str, str] = prepare_params({
+            'hub_id': to_string(hub_id),
+            'marker': to_string(marker),
+            'limit': to_string(limit),
+        })
         headers_map: Dict[str, str] = prepare_params(
             {'box-version': to_string(box_version), **extra_headers}
         )
@@ -157,25 +149,21 @@ class HubDocumentManager:
         """
         if extra_headers is None:
             extra_headers = {}
-        query_params_map: Dict[str, str] = prepare_params(
-            {
-                'hub_id': to_string(hub_id),
-                'page_id': to_string(page_id),
-                'marker': to_string(marker),
-                'limit': to_string(limit),
-            }
-        )
+        query_params_map: Dict[str, str] = prepare_params({
+            'hub_id': to_string(hub_id),
+            'page_id': to_string(page_id),
+            'marker': to_string(marker),
+            'limit': to_string(limit),
+        })
         headers_map: Dict[str, str] = prepare_params(
             {'box-version': to_string(box_version), **extra_headers}
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/hub_document_blocks',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/hub_document_blocks',
+                ]),
                 method='GET',
                 params=query_params_map,
                 headers=headers_map,

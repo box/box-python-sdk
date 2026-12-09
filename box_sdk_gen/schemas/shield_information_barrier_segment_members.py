@@ -4,9 +4,7 @@ from typing import List
 
 from box_sdk_gen.internal.base_object import BaseObject
 
-from box_sdk_gen.schemas.shield_information_barrier_segment_member import (
-    ShieldInformationBarrierSegmentMember,
-)
+from box_sdk_gen.schemas.shield_information_barrier_segment_member import ShieldInformationBarrierSegmentMember
 
 from box_sdk_gen.box.errors import BoxSDKError
 

@@ -6,17 +6,11 @@ from typing import List
 
 from box_sdk_gen.internal.base_object import BaseObject
 
-from box_sdk_gen.schemas.v2026_r0.query_ancestor_reference_v2026_r0 import (
-    QueryAncestorReferenceV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.query_ancestor_reference_v2026_r0 import QueryAncestorReferenceV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.query_insights_group_by_v2026_r0 import (
-    QueryInsightsGroupByV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.query_insights_group_by_v2026_r0 import QueryInsightsGroupByV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.query_insights_metric_definition_v2026_r0 import (
-    QueryInsightsMetricDefinitionV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.query_insights_metric_definition_v2026_r0 import QueryInsightsMetricDefinitionV2026R0
 
 from box_sdk_gen.box.errors import BoxSDKError
 

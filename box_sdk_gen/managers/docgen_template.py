@@ -12,31 +12,21 @@ from box_sdk_gen.schemas.v2025_r0.file_reference_v2025_r0 import FileReferenceV2
 
 from box_sdk_gen.networking.fetch_options import ResponseFormat
 
-from box_sdk_gen.schemas.v2025_r0.doc_gen_template_base_v2025_r0 import (
-    DocGenTemplateBaseV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.doc_gen_template_base_v2025_r0 import DocGenTemplateBaseV2025R0
 
 from box_sdk_gen.schemas.v2025_r0.client_error_v2025_r0 import ClientErrorV2025R0
 
-from box_sdk_gen.parameters.v2025_r0.box_version_header_v2025_r0 import (
-    BoxVersionHeaderV2025R0,
-)
+from box_sdk_gen.parameters.v2025_r0.box_version_header_v2025_r0 import BoxVersionHeaderV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.doc_gen_template_create_request_v2025_r0 import (
-    DocGenTemplateCreateRequestV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.doc_gen_template_create_request_v2025_r0 import DocGenTemplateCreateRequestV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.doc_gen_templates_v2025_r0 import (
-    DocGenTemplatesV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.doc_gen_templates_v2025_r0 import DocGenTemplatesV2025R0
 
 from box_sdk_gen.schemas.v2025_r0.doc_gen_template_v2025_r0 import DocGenTemplateV2025R0
 
 from box_sdk_gen.schemas.v2025_r0.doc_gen_tags_v2025_r0 import DocGenTagsV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.doc_gen_tags_processing_message_v2025_r0 import (
-    DocGenTagsProcessingMessageV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.doc_gen_tags_processing_message_v2025_r0 import DocGenTagsProcessingMessageV2025R0
 
 from box_sdk_gen.schemas.v2025_r0.doc_gen_jobs_v2025_r0 import DocGenJobsV2025R0
 
@@ -178,13 +168,11 @@ class DocgenTemplateManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/docgen_templates/',
-                        to_string(template_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/docgen_templates/',
+                    to_string(template_id),
+                ]),
                 method='DELETE',
                 headers=headers_map,
                 response_format=ResponseFormat.NO_CONTENT,
@@ -218,13 +206,11 @@ class DocgenTemplateManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/docgen_templates/',
-                        to_string(template_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/docgen_templates/',
+                    to_string(template_id),
+                ]),
                 method='GET',
                 headers=headers_map,
                 response_format=ResponseFormat.JSON,
@@ -265,26 +251,22 @@ class DocgenTemplateManager:
         """
         if extra_headers is None:
             extra_headers = {}
-        query_params_map: Dict[str, str] = prepare_params(
-            {
-                'template_version_id': to_string(template_version_id),
-                'marker': to_string(marker),
-                'limit': to_string(limit),
-            }
-        )
+        query_params_map: Dict[str, str] = prepare_params({
+            'template_version_id': to_string(template_version_id),
+            'marker': to_string(marker),
+            'limit': to_string(limit),
+        })
         headers_map: Dict[str, str] = prepare_params(
             {'box-version': to_string(box_version), **extra_headers}
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/docgen_templates/',
-                        to_string(template_id),
-                        '/tags',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/docgen_templates/',
+                    to_string(template_id),
+                    '/tags',
+                ]),
                 method='GET',
                 params=query_params_map,
                 headers=headers_map,
@@ -331,13 +313,11 @@ class DocgenTemplateManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/docgen_template_jobs/',
-                        to_string(template_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/docgen_template_jobs/',
+                    to_string(template_id),
+                ]),
                 method='GET',
                 params=query_params_map,
                 headers=headers_map,
