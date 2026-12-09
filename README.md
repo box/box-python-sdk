@@ -31,6 +31,7 @@
   - [Version schedule](#version-schedule)
 - [Contributing](#contributing)
 - [FIPS 140-2 Compliance](#fips-140-2-compliance)
+- [Post-Quantum TLS](#post-quantum-tls)
 - [Questions, Bugs, and Feature Requests?](#questions-bugs-and-feature-requests)
 - [Copyright and License](#copyright-and-license)
 
@@ -242,6 +243,15 @@ If you are using JWT for authentication, it is also necessary to ensure that the
 which is one of the extra dependencies for JWT, uses OpenSSL 3.0.
 To enable FIPS mode for the `cryptography` library, you need to install a FIPS-compliant version of OpenSSL
 during the installation process of cryptography using the `pip` command.
+
+# Post-Quantum TLS
+
+Both the `box_sdk_gen` and `boxsdk` packages negotiate hybrid post-quantum key exchange (`X25519MLKEM768`) with Box over TLS 1.3 whenever the OpenSSL library your Python is linked against supports it. No SDK configuration is needed.
+Whether a connection is post-quantum protected depends on that OpenSSL version, your operating system's crypto policy,
+and any settings that limit connections to TLS 1.2, such as a custom `ssl.SSLContext` with `maximum_version` set to `TLSv1_2`.
+
+For runtime and OS requirements, settings to check, and how to verify negotiation, see the
+[post-quantum TLS guide](https://developer.box.com/guides/security/post-quantum-tls/).
 
 # Questions, Bugs, and Feature Requests?
 
