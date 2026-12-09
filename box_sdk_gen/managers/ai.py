@@ -64,9 +64,7 @@ from box_sdk_gen.schemas.ai_agent import AiAgent
 
 from box_sdk_gen.schemas.ai_extract import AiExtract
 
-from box_sdk_gen.schemas.ai_extract_structured_response import (
-    AiExtractStructuredResponse,
-)
+from box_sdk_gen.schemas.ai_extract_structured_response import AiExtractStructuredResponse
 
 from box_sdk_gen.schemas.ai_extract_structured import AiExtractStructured
 
@@ -386,13 +384,11 @@ class AiManager:
         """
         if extra_headers is None:
             extra_headers = {}
-        query_params_map: Dict[str, str] = prepare_params(
-            {
-                'mode': to_string(mode),
-                'language': to_string(language),
-                'model': to_string(model),
-            }
-        )
+        query_params_map: Dict[str, str] = prepare_params({
+            'mode': to_string(mode),
+            'language': to_string(language),
+            'model': to_string(model),
+        })
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
@@ -510,12 +506,10 @@ class AiManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/ai/extract_structured',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/ai/extract_structured',
+                ]),
                 method='POST',
                 headers=headers_map,
                 data=serialize(request_body),

@@ -4,17 +4,11 @@ import pytest
 
 from box_sdk_gen.client import BoxClient
 
-from box_sdk_gen.schemas.collaboration_allowlist_entries import (
-    CollaborationAllowlistEntries,
-)
+from box_sdk_gen.schemas.collaboration_allowlist_entries import CollaborationAllowlistEntries
 
-from box_sdk_gen.schemas.collaboration_allowlist_entry import (
-    CollaborationAllowlistEntry,
-)
+from box_sdk_gen.schemas.collaboration_allowlist_entry import CollaborationAllowlistEntry
 
-from box_sdk_gen.managers.collaboration_allowlist_entries import (
-    CreateCollaborationWhitelistEntryDirection,
-)
+from box_sdk_gen.managers.collaboration_allowlist_entries import CreateCollaborationWhitelistEntryDirection
 
 from test.box_sdk_gen.test.commons import get_default_client
 

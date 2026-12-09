@@ -452,13 +452,11 @@ def test_update_classification(test_item_and_response, mock_box_session):
     metadata_response = mock_box_session.put.return_value.json.return_value = (
         metadata_response
     )
-    data = [
-        {
-            'op': 'add',
-            'path': '/Box__Security__Classification__Key',
-            'value': 'Internal',
-        }
-    ]
+    data = [{
+        'op': 'add',
+        'path': '/Box__Security__Classification__Key',
+        'value': 'Internal',
+    }]
     headers = {b'Content-Type': b'application/json-patch+json'}
     metadata = test_item.update_classification('Internal')
     mock_box_session.put.assert_called_once_with(
@@ -480,13 +478,11 @@ def test_set_classification_succeeds(test_item_and_response, mock_box_session):
     post_data = {
         'Box__Security__Classification__Key': 'Public',
     }
-    put_data = [
-        {
-            'op': 'add',
-            'path': '/Box__Security__Classification__Key',
-            'value': 'Public',
-        }
-    ]
+    put_data = [{
+        'op': 'add',
+        'path': '/Box__Security__Classification__Key',
+        'value': 'Public',
+    }]
     post_headers = {b'Content-Type': b'application/json'}
     put_headers = {b'Content-Type': b'application/json-patch+json'}
     mock_box_session.post.side_effect = [BoxAPIException(status=409)]

@@ -148,25 +148,21 @@ class RetentionPolicyAssignmentsManager:
         """
         if extra_headers is None:
             extra_headers = {}
-        query_params_map: Dict[str, str] = prepare_params(
-            {
-                'type': to_string(type),
-                'fields': to_string(fields),
-                'marker': to_string(marker),
-                'limit': to_string(limit),
-            }
-        )
+        query_params_map: Dict[str, str] = prepare_params({
+            'type': to_string(type),
+            'fields': to_string(fields),
+            'marker': to_string(marker),
+            'limit': to_string(limit),
+        })
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/retention_policies/',
-                        to_string(retention_policy_id),
-                        '/assignments',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/retention_policies/',
+                    to_string(retention_policy_id),
+                    '/assignments',
+                ]),
                 method='GET',
                 params=query_params_map,
                 headers=headers_map,
@@ -218,12 +214,10 @@ class RetentionPolicyAssignmentsManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/retention_policy_assignments',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/retention_policy_assignments',
+                ]),
                 method='POST',
                 headers=headers_map,
                 data=serialize(request_body),
@@ -266,13 +260,11 @@ class RetentionPolicyAssignmentsManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/retention_policy_assignments/',
-                        to_string(retention_policy_assignment_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/retention_policy_assignments/',
+                    to_string(retention_policy_assignment_id),
+                ]),
                 method='GET',
                 params=query_params_map,
                 headers=headers_map,
@@ -305,13 +297,11 @@ class RetentionPolicyAssignmentsManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/retention_policy_assignments/',
-                        to_string(retention_policy_assignment_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/retention_policy_assignments/',
+                    to_string(retention_policy_assignment_id),
+                ]),
                 method='DELETE',
                 headers=headers_map,
                 response_format=ResponseFormat.NO_CONTENT,
@@ -352,14 +342,12 @@ class RetentionPolicyAssignmentsManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/retention_policy_assignments/',
-                        to_string(retention_policy_assignment_id),
-                        '/files_under_retention',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/retention_policy_assignments/',
+                    to_string(retention_policy_assignment_id),
+                    '/files_under_retention',
+                ]),
                 method='GET',
                 params=query_params_map,
                 headers=headers_map,

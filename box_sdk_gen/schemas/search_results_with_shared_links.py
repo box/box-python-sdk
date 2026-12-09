@@ -6,9 +6,7 @@ from typing import List
 
 from box_sdk_gen.internal.base_object import BaseObject
 
-from box_sdk_gen.schemas.search_result_with_shared_link import (
-    SearchResultWithSharedLink,
-)
+from box_sdk_gen.schemas.search_result_with_shared_link import SearchResultWithSharedLink
 
 from box_sdk_gen.box.errors import BoxSDKError
 

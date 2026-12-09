@@ -1,14 +1,10 @@
 from box_sdk_gen.internal.utils import to_string
 
-from box_sdk_gen.schemas.v2026_r0.notes_convert_response_v2026_r0 import (
-    NotesConvertResponseV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.notes_convert_response_v2026_r0 import NotesConvertResponseV2026R0
 
 from box_sdk_gen.managers.notes import CreateNoteConvertV2026R0ContentFormat
 
-from box_sdk_gen.schemas.v2026_r0.folder_reference_v2026_r0 import (
-    FolderReferenceV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.folder_reference_v2026_r0 import FolderReferenceV2026R0
 
 from box_sdk_gen.schemas.file_full import FileFull
 

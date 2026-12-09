@@ -10,25 +10,17 @@ from box_sdk_gen.serialization.json import serialize
 
 from box_sdk_gen.serialization.json import deserialize
 
-from box_sdk_gen.schemas.v2026_r0.folder_reference_v2026_r0 import (
-    FolderReferenceV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.folder_reference_v2026_r0 import FolderReferenceV2026R0
 
 from box_sdk_gen.networking.fetch_options import ResponseFormat
 
-from box_sdk_gen.schemas.v2026_r0.notes_convert_response_v2026_r0 import (
-    NotesConvertResponseV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.notes_convert_response_v2026_r0 import NotesConvertResponseV2026R0
 
 from box_sdk_gen.schemas.v2026_r0.client_error_v2026_r0 import ClientErrorV2026R0
 
-from box_sdk_gen.parameters.v2026_r0.box_version_header_v2026_r0 import (
-    BoxVersionHeaderV2026R0,
-)
+from box_sdk_gen.parameters.v2026_r0.box_version_header_v2026_r0 import BoxVersionHeaderV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.notes_convert_request_body_v2026_r0 import (
-    NotesConvertRequestBodyV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.notes_convert_request_body_v2026_r0 import NotesConvertRequestBodyV2026R0
 
 from box_sdk_gen.box.errors import BoxSDKError
 

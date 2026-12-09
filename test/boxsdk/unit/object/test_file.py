@@ -1002,19 +1002,17 @@ def test_get_thumbnail_representation(
         'etag': '1',
         'id': test_file.object_id,
         'representations': {
-            'entries': [
-                {
-                    'content': {'url_template': content_url + '{+asset_path}'},
-                    'info': {
-                        'url': (
-                            'https://api.box.com/2.0/internal_files/123/versions/345/representations/jpg'
-                        )
-                    },
-                    'properties': {},
-                    'representation': 'pdf',
-                    'status': {'state': 'success'},
-                }
-            ]
+            'entries': [{
+                'content': {'url_template': content_url + '{+asset_path}'},
+                'info': {
+                    'url': (
+                        'https://api.box.com/2.0/internal_files/123/versions/345/representations/jpg'
+                    )
+                },
+                'properties': {},
+                'representation': 'pdf',
+                'status': {'state': 'success'},
+            }]
         },
         'type': 'file',
     }
@@ -1089,19 +1087,17 @@ def test_get_thumbnail_representation_not_available(
         'etag': '1',
         'id': test_file.object_id,
         'representations': {
-            'entries': [
-                {
-                    'content': {'url_template': 'content_url {+asset_path}'},
-                    'info': {
-                        'url': (
-                            'https://api.box.com/2.0/internal_files/123/versions/345/representations/jpg'
-                        )
-                    },
-                    'properties': {},
-                    'representation': 'pdf',
-                    'status': {'state': 'error', 'code': 'error_password_protected'},
-                }
-            ]
+            'entries': [{
+                'content': {'url_template': 'content_url {+asset_path}'},
+                'info': {
+                    'url': (
+                        'https://api.box.com/2.0/internal_files/123/versions/345/representations/jpg'
+                    )
+                },
+                'properties': {},
+                'representation': 'pdf',
+                'status': {'state': 'error', 'code': 'error_password_protected'},
+            }]
         },
         'type': 'file',
     }

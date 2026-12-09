@@ -67,14 +67,12 @@ def test_restore_from_trash(
     expected_url = (
         f'{API.BASE_API_URL}/{test_item.object_type + "s"}/{test_item.object_id}'
     )
-    value = json.dumps(
-        {
-            'name': new_name,
-            'parent': {
-                'id': test_folder.object_id,
-            },
-        }
-    )
+    value = json.dumps({
+        'name': new_name,
+        'parent': {
+            'id': test_folder.object_id,
+        },
+    })
     mock_box_session.post.return_value.json.return_value = {
         'type': test_item.object_type,
         'id': test_item.object_id,

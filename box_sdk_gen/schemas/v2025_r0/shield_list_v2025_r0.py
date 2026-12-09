@@ -4,33 +4,19 @@ from box_sdk_gen.internal.base_object import BaseObject
 
 from typing import List
 
-from box_sdk_gen.schemas.v2025_r0.shield_list_content_country_v2025_r0 import (
-    ShieldListContentCountryV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.shield_list_content_country_v2025_r0 import ShieldListContentCountryV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.shield_list_content_domain_v2025_r0 import (
-    ShieldListContentDomainV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.shield_list_content_domain_v2025_r0 import ShieldListContentDomainV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.shield_list_content_email_v2025_r0 import (
-    ShieldListContentEmailV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.shield_list_content_email_v2025_r0 import ShieldListContentEmailV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.shield_list_content_ip_v2025_r0 import (
-    ShieldListContentIpV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.shield_list_content_ip_v2025_r0 import ShieldListContentIpV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.shield_list_content_integration_v2025_r0 import (
-    ShieldListContentIntegrationV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.shield_list_content_integration_v2025_r0 import ShieldListContentIntegrationV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.enterprise_reference_v2025_r0 import (
-    EnterpriseReferenceV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.enterprise_reference_v2025_r0 import EnterpriseReferenceV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.shield_list_content_v2025_r0 import (
-    ShieldListContentV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.shield_list_content_v2025_r0 import ShieldListContentV2025R0
 
 from box_sdk_gen.box.errors import BoxSDKError
 

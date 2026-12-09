@@ -4,33 +4,19 @@ from typing import List
 
 from box_sdk_gen.internal.base_object import BaseObject
 
-from box_sdk_gen.schemas.v2025_r0.enterprise_configuration_item_boolean_v2025_r0 import (
-    EnterpriseConfigurationItemBooleanV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.enterprise_configuration_item_boolean_v2025_r0 import EnterpriseConfigurationItemBooleanV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.enterprise_configuration_item_v2025_r0 import (
-    EnterpriseConfigurationItemV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.enterprise_configuration_item_v2025_r0 import EnterpriseConfigurationItemV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.enterprise_configuration_item_string_v2025_r0 import (
-    EnterpriseConfigurationItemStringV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.enterprise_configuration_item_string_v2025_r0 import EnterpriseConfigurationItemStringV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.enterprise_configuration_item_integer_v2025_r0 import (
-    EnterpriseConfigurationItemIntegerV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.enterprise_configuration_item_integer_v2025_r0 import EnterpriseConfigurationItemIntegerV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.external_collab_security_settings_v2025_r0 import (
-    ExternalCollabSecuritySettingsV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.external_collab_security_settings_v2025_r0 import ExternalCollabSecuritySettingsV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.keysafe_settings_v2025_r0 import (
-    KeysafeSettingsV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.keysafe_settings_v2025_r0 import KeysafeSettingsV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.custom_session_duration_group_item_v2025_r0 import (
-    CustomSessionDurationGroupItemV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.custom_session_duration_group_item_v2025_r0 import CustomSessionDurationGroupItemV2025R0
 
 from box_sdk_gen.box.errors import BoxSDKError
 

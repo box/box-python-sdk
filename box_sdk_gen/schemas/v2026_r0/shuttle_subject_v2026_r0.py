@@ -6,9 +6,7 @@ from typing import List
 
 from box_sdk_gen.internal.base_object import BaseObject
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_subject_role_v2026_r0 import (
-    ShuttleSubjectRoleV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_subject_role_v2026_r0 import ShuttleSubjectRoleV2026R0
 
 from box_sdk_gen.box.errors import BoxSDKError
 

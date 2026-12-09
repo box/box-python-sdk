@@ -10,9 +10,7 @@ from box_sdk_gen.managers.shuttle import CreateShuttleSystemV2026R0SystemType
 
 from box_sdk_gen.schemas.v2026_r0.shuttle_systems_v2026_r0 import ShuttleSystemsV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_agent_credentials_v2026_r0 import (
-    ShuttleAgentCredentialsV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_agent_credentials_v2026_r0 import ShuttleAgentCredentialsV2026R0
 
 from box_sdk_gen.schemas.v2026_r0.shuttle_jobs_v2026_r0 import ShuttleJobsV2026R0
 
@@ -30,21 +28,13 @@ from box_sdk_gen.managers.shuttle import CreateShuttleJobScheduleV2026R0RunMode
 
 from box_sdk_gen.managers.shuttle import CreateShuttleJobScheduleV2026R0State
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_job_schedule_trigger_by_time_v2026_r0 import (
-    ShuttleJobScheduleTriggerByTimeV2026R0TypeField,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_job_schedule_trigger_by_time_v2026_r0 import ShuttleJobScheduleTriggerByTimeV2026R0TypeField
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_job_schedule_trigger_by_time_v2026_r0 import (
-    ShuttleJobScheduleTriggerByTimeV2026R0RepeatField,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_job_schedule_trigger_by_time_v2026_r0 import ShuttleJobScheduleTriggerByTimeV2026R0RepeatField
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_path_mapping_account_location_input_v2026_r0 import (
-    ShuttlePathMappingAccountLocationInputV2026R0TypeField,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_path_mapping_account_location_input_v2026_r0 import ShuttlePathMappingAccountLocationInputV2026R0TypeField
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_path_mapping_account_input_v2026_r0 import (
-    ShuttlePathMappingAccountInputV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_path_mapping_account_input_v2026_r0 import ShuttlePathMappingAccountInputV2026R0
 
 from box_sdk_gen.internal.utils import get_env_var
 
@@ -52,13 +42,9 @@ from box_sdk_gen.internal.utils import get_uuid
 
 from test.box_sdk_gen.test.commons import get_default_client_with_user_subject
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_job_schedule_trigger_by_time_v2026_r0 import (
-    ShuttleJobScheduleTriggerByTimeV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_job_schedule_trigger_by_time_v2026_r0 import ShuttleJobScheduleTriggerByTimeV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_path_mapping_account_location_input_v2026_r0 import (
-    ShuttlePathMappingAccountLocationInputV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_path_mapping_account_location_input_v2026_r0 import ShuttlePathMappingAccountLocationInputV2026R0
 
 client: BoxClient = get_default_client_with_user_subject(get_env_var('USER_ID'))
 

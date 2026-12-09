@@ -6,9 +6,7 @@ from typing import List
 
 from box_sdk_gen.internal.base_object import BaseObject
 
-from box_sdk_gen.schemas.v2026_r0.query_ancestor_reference_v2026_r0 import (
-    QueryAncestorReferenceV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.query_ancestor_reference_v2026_r0 import QueryAncestorReferenceV2026R0
 
 from box_sdk_gen.schemas.v2026_r0.query_order_by_v2026_r0 import QueryOrderByV2026R0
 

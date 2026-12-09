@@ -1,8 +1,6 @@
 from typing import List
 
-from box_sdk_gen.schemas.v2026_r0.document_failures_v2026_r0 import (
-    DocumentFailuresV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.document_failures_v2026_r0 import DocumentFailuresV2026R0
 
 from box_sdk_gen.box.errors import BoxSDKError
 

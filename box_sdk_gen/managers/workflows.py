@@ -169,14 +169,12 @@ class WorkflowsManager:
         """
         if extra_headers is None:
             extra_headers = {}
-        query_params_map: Dict[str, str] = prepare_params(
-            {
-                'folder_id': to_string(folder_id),
-                'trigger_type': to_string(trigger_type),
-                'limit': to_string(limit),
-                'marker': to_string(marker),
-            }
-        )
+        query_params_map: Dict[str, str] = prepare_params({
+            'folder_id': to_string(folder_id),
+            'trigger_type': to_string(trigger_type),
+            'limit': to_string(limit),
+            'marker': to_string(marker),
+        })
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
@@ -241,14 +239,12 @@ class WorkflowsManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/workflows/',
-                        to_string(workflow_id),
-                        '/start',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/workflows/',
+                    to_string(workflow_id),
+                    '/start',
+                ]),
                 method='POST',
                 headers=headers_map,
                 data=serialize(request_body),

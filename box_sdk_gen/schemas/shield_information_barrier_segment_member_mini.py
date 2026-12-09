@@ -1,12 +1,8 @@
 from typing import Optional
 
-from box_sdk_gen.schemas.shield_information_barrier_segment_member_base import (
-    ShieldInformationBarrierSegmentMemberBaseTypeField,
-)
+from box_sdk_gen.schemas.shield_information_barrier_segment_member_base import ShieldInformationBarrierSegmentMemberBaseTypeField
 
-from box_sdk_gen.schemas.shield_information_barrier_segment_member_base import (
-    ShieldInformationBarrierSegmentMemberBase,
-)
+from box_sdk_gen.schemas.shield_information_barrier_segment_member_base import ShieldInformationBarrierSegmentMemberBase
 
 from box_sdk_gen.schemas.user_base import UserBase
 

@@ -4,35 +4,21 @@ from typing import List
 
 from box_sdk_gen.internal.base_object import BaseObject
 
-from box_sdk_gen.schemas.v2025_r0.enterprise_feature_settings_item_v2025_r0 import (
-    EnterpriseFeatureSettingsItemV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.enterprise_feature_settings_item_v2025_r0 import EnterpriseFeatureSettingsItemV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.enterprise_configuration_item_string_v2025_r0 import (
-    EnterpriseConfigurationItemStringV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.enterprise_configuration_item_string_v2025_r0 import EnterpriseConfigurationItemStringV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.enterprise_configuration_item_v2025_r0 import (
-    EnterpriseConfigurationItemV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.enterprise_configuration_item_v2025_r0 import EnterpriseConfigurationItemV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.shared_link_permissions_v2025_r0 import (
-    SharedLinkPermissionsV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.shared_link_permissions_v2025_r0 import SharedLinkPermissionsV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.enterprise_configuration_item_boolean_v2025_r0 import (
-    EnterpriseConfigurationItemBooleanV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.enterprise_configuration_item_boolean_v2025_r0 import EnterpriseConfigurationItemBooleanV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.collaboration_permissions_v2025_r0 import (
-    CollaborationPermissionsV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.collaboration_permissions_v2025_r0 import CollaborationPermissionsV2025R0
 
 from box_sdk_gen.schemas.v2025_r0.list_user_v2025_r0 import ListUserV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.enterprise_configuration_item_integer_v2025_r0 import (
-    EnterpriseConfigurationItemIntegerV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.enterprise_configuration_item_integer_v2025_r0 import EnterpriseConfigurationItemIntegerV2025R0
 
 from box_sdk_gen.box.errors import BoxSDKError
 

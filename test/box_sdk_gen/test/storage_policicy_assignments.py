@@ -4,21 +4,13 @@ from box_sdk_gen.schemas.storage_policy_assignment import StoragePolicyAssignmen
 
 from box_sdk_gen.schemas.storage_policy_assignments import StoragePolicyAssignments
 
-from box_sdk_gen.managers.storage_policy_assignments import (
-    GetStoragePolicyAssignmentsResolvedForType,
-)
+from box_sdk_gen.managers.storage_policy_assignments import GetStoragePolicyAssignmentsResolvedForType
 
-from box_sdk_gen.managers.storage_policy_assignments import (
-    CreateStoragePolicyAssignmentStoragePolicy,
-)
+from box_sdk_gen.managers.storage_policy_assignments import CreateStoragePolicyAssignmentStoragePolicy
 
-from box_sdk_gen.managers.storage_policy_assignments import (
-    CreateStoragePolicyAssignmentAssignedTo,
-)
+from box_sdk_gen.managers.storage_policy_assignments import CreateStoragePolicyAssignmentAssignedTo
 
-from box_sdk_gen.managers.storage_policy_assignments import (
-    CreateStoragePolicyAssignmentAssignedToTypeField,
-)
+from box_sdk_gen.managers.storage_policy_assignments import CreateStoragePolicyAssignmentAssignedToTypeField
 
 from box_sdk_gen.schemas.user_full import UserFull
 
@@ -26,9 +18,7 @@ from box_sdk_gen.schemas.storage_policies import StoragePolicies
 
 from box_sdk_gen.schemas.storage_policy import StoragePolicy
 
-from box_sdk_gen.managers.storage_policy_assignments import (
-    UpdateStoragePolicyAssignmentByIdStoragePolicy,
-)
+from box_sdk_gen.managers.storage_policy_assignments import UpdateStoragePolicyAssignmentByIdStoragePolicy
 
 from box_sdk_gen.internal.utils import get_env_var
 

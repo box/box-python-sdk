@@ -4,9 +4,7 @@ from box_sdk_gen.schemas.retention_policy import RetentionPolicy
 
 from box_sdk_gen.managers.retention_policies import CreateRetentionPolicyPolicyType
 
-from box_sdk_gen.managers.retention_policies import (
-    CreateRetentionPolicyDispositionAction,
-)
+from box_sdk_gen.managers.retention_policies import CreateRetentionPolicyDispositionAction
 
 from box_sdk_gen.managers.retention_policies import CreateRetentionPolicyRetentionType
 
@@ -14,13 +12,9 @@ from box_sdk_gen.schemas.folder_full import FolderFull
 
 from box_sdk_gen.schemas.retention_policy_assignment import RetentionPolicyAssignment
 
-from box_sdk_gen.managers.retention_policy_assignments import (
-    CreateRetentionPolicyAssignmentAssignTo,
-)
+from box_sdk_gen.managers.retention_policy_assignments import CreateRetentionPolicyAssignmentAssignTo
 
-from box_sdk_gen.managers.retention_policy_assignments import (
-    CreateRetentionPolicyAssignmentAssignToTypeField,
-)
+from box_sdk_gen.managers.retention_policy_assignments import CreateRetentionPolicyAssignmentAssignToTypeField
 
 from box_sdk_gen.schemas.files import Files
 

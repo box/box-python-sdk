@@ -4,21 +4,13 @@ from typing import Optional
 
 from box_sdk_gen.internal.base_object import BaseObject
 
-from box_sdk_gen.schemas.sign_request_signer_verification_method_login import (
-    SignRequestSignerVerificationMethodLogin,
-)
+from box_sdk_gen.schemas.sign_request_signer_verification_method_login import SignRequestSignerVerificationMethodLogin
 
-from box_sdk_gen.schemas.sign_request_signer_verification_method_phone_sms import (
-    SignRequestSignerVerificationMethodPhoneSms,
-)
+from box_sdk_gen.schemas.sign_request_signer_verification_method_phone_sms import SignRequestSignerVerificationMethodPhoneSms
 
-from box_sdk_gen.schemas.sign_request_signer_verification_method_cac_piv import (
-    SignRequestSignerVerificationMethodCacPiv,
-)
+from box_sdk_gen.schemas.sign_request_signer_verification_method_cac_piv import SignRequestSignerVerificationMethodCacPiv
 
-from box_sdk_gen.schemas.sign_request_signer_verification_method import (
-    SignRequestSignerVerificationMethod,
-)
+from box_sdk_gen.schemas.sign_request_signer_verification_method import SignRequestSignerVerificationMethod
 
 from box_sdk_gen.box.errors import BoxSDKError
 

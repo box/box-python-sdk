@@ -4,9 +4,7 @@ from typing import List
 
 from box_sdk_gen.internal.base_object import BaseObject
 
-from box_sdk_gen.schemas.v2025_r0.hub_collaboration_v2025_r0 import (
-    HubCollaborationV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.hub_collaboration_v2025_r0 import HubCollaborationV2025R0
 
 from box_sdk_gen.box.errors import BoxSDKError
 

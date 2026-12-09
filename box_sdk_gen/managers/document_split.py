@@ -10,37 +10,23 @@ from box_sdk_gen.serialization.json import serialize
 
 from box_sdk_gen.serialization.json import deserialize
 
-from box_sdk_gen.schemas.v2026_r0.document_split_create_request_manual_v2026_r0 import (
-    DocumentSplitCreateRequestManualV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.document_split_create_request_manual_v2026_r0 import DocumentSplitCreateRequestManualV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.document_split_create_request_page_selection_v2026_r0 import (
-    DocumentSplitCreateRequestPageSelectionV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.document_split_create_request_page_selection_v2026_r0 import DocumentSplitCreateRequestPageSelectionV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.document_split_create_request_smart_v2026_r0 import (
-    DocumentSplitCreateRequestSmartV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.document_split_create_request_smart_v2026_r0 import DocumentSplitCreateRequestSmartV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.document_split_create_request_type_v2026_r0 import (
-    DocumentSplitCreateRequestTypeV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.document_split_create_request_type_v2026_r0 import DocumentSplitCreateRequestTypeV2026R0
 
 from box_sdk_gen.networking.fetch_options import ResponseFormat
 
-from box_sdk_gen.schemas.v2026_r0.document_split_create_response_v2026_r0 import (
-    DocumentSplitCreateResponseV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.document_split_create_response_v2026_r0 import DocumentSplitCreateResponseV2026R0
 
 from box_sdk_gen.schemas.v2026_r0.client_error_v2026_r0 import ClientErrorV2026R0
 
-from box_sdk_gen.parameters.v2026_r0.box_version_header_v2026_r0 import (
-    BoxVersionHeaderV2026R0,
-)
+from box_sdk_gen.parameters.v2026_r0.box_version_header_v2026_r0 import BoxVersionHeaderV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.document_split_create_request_v2026_r0 import (
-    DocumentSplitCreateRequestV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.document_split_create_request_v2026_r0 import DocumentSplitCreateRequestV2026R0
 
 from box_sdk_gen.schemas.v2026_r0.document_splits_v2026_r0 import DocumentSplitsV2026R0
 
@@ -255,13 +241,11 @@ class DocumentSplitManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/document_splits/',
-                        to_string(document_split_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/document_splits/',
+                    to_string(document_split_id),
+                ]),
                 method='GET',
                 headers=headers_map,
                 response_format=ResponseFormat.JSON,

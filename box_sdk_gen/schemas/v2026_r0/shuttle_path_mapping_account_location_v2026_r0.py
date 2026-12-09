@@ -4,9 +4,7 @@ from typing import Optional
 
 from box_sdk_gen.internal.base_object import BaseObject
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_path_mapping_account_v2026_r0 import (
-    ShuttlePathMappingAccountV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_path_mapping_account_v2026_r0 import ShuttlePathMappingAccountV2026R0
 
 from box_sdk_gen.box.errors import BoxSDKError
 

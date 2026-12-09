@@ -6,9 +6,7 @@ from typing import List
 
 from box_sdk_gen.internal.base_object import BaseObject
 
-from box_sdk_gen.schemas.ai_studio_agent_basic_gen_tool_response import (
-    AiStudioAgentBasicGenToolResponse,
-)
+from box_sdk_gen.schemas.ai_studio_agent_basic_gen_tool_response import AiStudioAgentBasicGenToolResponse
 
 from box_sdk_gen.box.errors import BoxSDKError
 

@@ -6,9 +6,7 @@ from typing import Optional
 
 from box_sdk_gen.internal.base_object import BaseObject
 
-from box_sdk_gen.schemas.v2025_r0.hub_document_page_v2025_r0 import (
-    HubDocumentPageV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.hub_document_page_v2025_r0 import HubDocumentPageV2025R0
 
 from box_sdk_gen.box.errors import BoxSDKError
 

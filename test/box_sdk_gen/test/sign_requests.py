@@ -12,9 +12,7 @@ from box_sdk_gen.schemas.file_base import FileBase
 
 from box_sdk_gen.schemas.sign_request_create_signer import SignRequestCreateSigner
 
-from box_sdk_gen.schemas.sign_request_create_signer import (
-    SignRequestCreateSignerRoleField,
-)
+from box_sdk_gen.schemas.sign_request_create_signer import SignRequestCreateSignerRoleField
 
 from box_sdk_gen.schemas.folder_mini import FolderMini
 

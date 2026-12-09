@@ -85,15 +85,11 @@ def test_set(
         'case_status': 'in-progress',
     }
     post_value = json.dumps(post_data)
-    put_value = json.dumps(
-        [
-            {
-                'op': 'add',
-                'path': '/case_status',
-                'value': 'in-progress',
-            }
-        ]
-    )
+    put_value = json.dumps([{
+        'op': 'add',
+        'path': '/case_status',
+        'value': 'in-progress',
+    }])
     mock_box_session.post.side_effect = [
         BoxAPIException(status=409, message="Conflict")
     ]

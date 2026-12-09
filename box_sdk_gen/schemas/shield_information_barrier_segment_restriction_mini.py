@@ -4,13 +4,9 @@ from typing import Optional
 
 from box_sdk_gen.internal.base_object import BaseObject
 
-from box_sdk_gen.schemas.shield_information_barrier_segment_restriction_base import (
-    ShieldInformationBarrierSegmentRestrictionBaseTypeField,
-)
+from box_sdk_gen.schemas.shield_information_barrier_segment_restriction_base import ShieldInformationBarrierSegmentRestrictionBaseTypeField
 
-from box_sdk_gen.schemas.shield_information_barrier_segment_restriction_base import (
-    ShieldInformationBarrierSegmentRestrictionBase,
-)
+from box_sdk_gen.schemas.shield_information_barrier_segment_restriction_base import ShieldInformationBarrierSegmentRestrictionBase
 
 from box_sdk_gen.box.errors import BoxSDKError
 

@@ -4,9 +4,7 @@ from typing import List
 
 from box_sdk_gen.internal.base_object import BaseObject
 
-from box_sdk_gen.schemas.v2026_r0.automate_workflow_action_v2026_r0 import (
-    AutomateWorkflowActionV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.automate_workflow_action_v2026_r0 import AutomateWorkflowActionV2026R0
 
 from box_sdk_gen.box.errors import BoxSDKError
 

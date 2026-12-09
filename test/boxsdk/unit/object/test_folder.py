@@ -638,13 +638,11 @@ def test_preflight(
     mock_box_session.options.assert_called_once_with(
         url=f'{API.BASE_API_URL}/files/content',
         expect_json_response=True,
-        data=json.dumps(
-            {
-                'size': new_file_size,
-                'name': new_file_name,
-                'parent': {'id': mock_object_id},
-            }
-        ),
+        data=json.dumps({
+            'size': new_file_size,
+            'name': new_file_name,
+            'parent': {'id': mock_object_id},
+        }),
     )
     assert accelerator_url == mock_new_upload_accelerator_url
 
@@ -689,18 +687,16 @@ def test_get_metadata_cascade_policies(test_folder, mock_box_session):
     expected_url = f'{API.BASE_API_URL}/metadata_cascade_policies'
     params = {'folder_id': test_folder.object_id}
     mock_box_session.get.return_value.json.return_value = {
-        'entries': [
-            {
-                'id': '84113349-794d-445c-b93c-d8481b223434',
-                'type': 'metadata_cascade_policy',
-                'parent': {
-                    'type': 'folder',
-                    'id': test_folder.object_id,
-                },
-                'scope': 'enterprise_11111',
-                'templateKey': 'testTemplate',
-            }
-        ],
+        'entries': [{
+            'id': '84113349-794d-445c-b93c-d8481b223434',
+            'type': 'metadata_cascade_policy',
+            'parent': {
+                'type': 'folder',
+                'id': test_folder.object_id,
+            },
+            'scope': 'enterprise_11111',
+            'templateKey': 'testTemplate',
+        }],
         'next_marker': None,
         'prev_marker': None,
     }
@@ -760,23 +756,21 @@ def test_get_folder_locks(test_folder, mock_box_session):
     expected_url = f'{API.BASE_API_URL}/folder_locks'
     params = {'folder_id': test_folder.object_id}
     mock_box_session.get.return_value.json.return_value = {
-        "entries": [
-            {
-                "folder": {
-                    "id": "12345",
-                    "etag": "1",
-                    "type": "folder",
-                    "sequence_id": "3",
-                    "name": "Contracts",
-                },
-                "id": "12345678",
-                "type": "folder_lock",
-                "created_by": {"id": "11446498", "type": "user"},
-                "created_at": "2020-09-14T23:12:53Z",
-                "locked_operations": {"move": True, "delete": True},
-                "lock_type": "freeze",
-            }
-        ],
+        "entries": [{
+            "folder": {
+                "id": "12345",
+                "etag": "1",
+                "type": "folder",
+                "sequence_id": "3",
+                "name": "Contracts",
+            },
+            "id": "12345678",
+            "type": "folder_lock",
+            "created_by": {"id": "11446498", "type": "user"},
+            "created_at": "2020-09-14T23:12:53Z",
+            "locked_operations": {"move": True, "delete": True},
+            "lock_type": "freeze",
+        }],
         "limit": 1000,
         "next_marker": None,
     }

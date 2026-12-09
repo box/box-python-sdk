@@ -91,16 +91,14 @@ def _reducer_by_id(
     chunk_size: int = buffer_length(chunk_buffer)
     bytes_start: int = last_index + 1
     bytes_end: int = last_index + chunk_size
-    content_range: str = ''.join(
-        [
-            'bytes ',
-            to_string(bytes_start),
-            '-',
-            to_string(bytes_end),
-            '/',
-            to_string(acc.file_size),
-        ]
-    )
+    content_range: str = ''.join([
+        'bytes ',
+        to_string(bytes_start),
+        '-',
+        to_string(bytes_end),
+        '/',
+        to_string(acc.file_size),
+    ])
     uploaded_part: UploadedPart = client.chunked_uploads.upload_file_part(
         acc.upload_session_id,
         generate_byte_stream_from_buffer(chunk_buffer),
@@ -181,16 +179,14 @@ def _reducer_by_url(
     chunk_size: int = buffer_length(chunk_buffer)
     bytes_start: int = last_index + 1
     bytes_end: int = last_index + chunk_size
-    content_range: str = ''.join(
-        [
-            'bytes ',
-            to_string(bytes_start),
-            '-',
-            to_string(bytes_end),
-            '/',
-            to_string(acc.file_size),
-        ]
-    )
+    content_range: str = ''.join([
+        'bytes ',
+        to_string(bytes_start),
+        '-',
+        to_string(bytes_end),
+        '/',
+        to_string(acc.file_size),
+    ])
     uploaded_part: UploadedPart = client.chunked_uploads.upload_file_part_by_url(
         acc.upload_part_url,
         generate_byte_stream_from_buffer(chunk_buffer),

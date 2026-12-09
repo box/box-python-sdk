@@ -2,21 +2,13 @@ from enum import Enum
 
 from typing import Optional
 
-from box_sdk_gen.schemas.shield_information_barrier_report_base import (
-    ShieldInformationBarrierReportBaseTypeField,
-)
+from box_sdk_gen.schemas.shield_information_barrier_report_base import ShieldInformationBarrierReportBaseTypeField
 
-from box_sdk_gen.schemas.shield_information_barrier_report_base import (
-    ShieldInformationBarrierReportBase,
-)
+from box_sdk_gen.schemas.shield_information_barrier_report_base import ShieldInformationBarrierReportBase
 
-from box_sdk_gen.schemas.shield_information_barrier_reference import (
-    ShieldInformationBarrierReference,
-)
+from box_sdk_gen.schemas.shield_information_barrier_reference import ShieldInformationBarrierReference
 
-from box_sdk_gen.schemas.shield_information_barrier_report_details import (
-    ShieldInformationBarrierReportDetails,
-)
+from box_sdk_gen.schemas.shield_information_barrier_report_details import ShieldInformationBarrierReportDetails
 
 from box_sdk_gen.schemas.user_base import UserBase
 

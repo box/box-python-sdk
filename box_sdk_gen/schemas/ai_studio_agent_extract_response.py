@@ -4,13 +4,9 @@ from typing import Optional
 
 from box_sdk_gen.internal.base_object import BaseObject
 
-from box_sdk_gen.schemas.ai_studio_agent_long_text_tool_response import (
-    AiStudioAgentLongTextToolResponse,
-)
+from box_sdk_gen.schemas.ai_studio_agent_long_text_tool_response import AiStudioAgentLongTextToolResponse
 
-from box_sdk_gen.schemas.ai_studio_agent_basic_text_tool_response import (
-    AiStudioAgentBasicTextToolResponse,
-)
+from box_sdk_gen.schemas.ai_studio_agent_basic_text_tool_response import AiStudioAgentBasicTextToolResponse
 
 from box_sdk_gen.box.errors import BoxSDKError
 

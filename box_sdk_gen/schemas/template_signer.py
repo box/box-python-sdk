@@ -6,23 +6,15 @@ from typing import List
 
 from box_sdk_gen.internal.base_object import BaseObject
 
-from box_sdk_gen.schemas.template_signer_verification_method_login import (
-    TemplateSignerVerificationMethodLogin,
-)
+from box_sdk_gen.schemas.template_signer_verification_method_login import TemplateSignerVerificationMethodLogin
 
-from box_sdk_gen.schemas.template_signer_verification_method_phone_sms import (
-    TemplateSignerVerificationMethodPhoneSms,
-)
+from box_sdk_gen.schemas.template_signer_verification_method_phone_sms import TemplateSignerVerificationMethodPhoneSms
 
-from box_sdk_gen.schemas.template_signer_verification_method_cac_piv import (
-    TemplateSignerVerificationMethodCacPiv,
-)
+from box_sdk_gen.schemas.template_signer_verification_method_cac_piv import TemplateSignerVerificationMethodCacPiv
 
 from box_sdk_gen.schemas.template_signer_input import TemplateSignerInput
 
-from box_sdk_gen.schemas.template_signer_verification_method import (
-    TemplateSignerVerificationMethod,
-)
+from box_sdk_gen.schemas.template_signer_verification_method import TemplateSignerVerificationMethod
 
 from box_sdk_gen.box.errors import BoxSDKError
 

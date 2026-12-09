@@ -34,9 +34,7 @@ from box_sdk_gen.managers.uploads import UploadFileAttributesParentField
 
 from box_sdk_gen.schemas.ai_item_base import AiItemBase
 
-from box_sdk_gen.schemas.ai_extract_structured_response import (
-    AiExtractStructuredResponse,
-)
+from box_sdk_gen.schemas.ai_extract_structured_response import AiExtractStructuredResponse
 
 from box_sdk_gen.managers.ai import CreateAiExtractStructuredFields
 
@@ -46,13 +44,9 @@ from box_sdk_gen.schemas.metadata_template import MetadataTemplate
 
 from box_sdk_gen.managers.metadata_templates import CreateMetadataTemplateFields
 
-from box_sdk_gen.managers.metadata_templates import (
-    CreateMetadataTemplateFieldsTypeField,
-)
+from box_sdk_gen.managers.metadata_templates import CreateMetadataTemplateFieldsTypeField
 
-from box_sdk_gen.managers.metadata_templates import (
-    CreateMetadataTemplateFieldsOptionsField,
-)
+from box_sdk_gen.managers.metadata_templates import CreateMetadataTemplateFieldsOptionsField
 
 from box_sdk_gen.managers.ai import CreateAiExtractStructuredMetadataTemplate
 
@@ -252,12 +246,10 @@ def testAIExtractStructuredWithFields():
             parent=UploadFileAttributesParentField(id='0'),
         ),
         string_to_byte_stream(
-            ''.join(
-                [
-                    'My name is John Doe. I was born in 4th July 1990. I am 34 years old. My hobby is guitar. I live at 900 Jefferson Ave, Redwood City, CA 94063, US. My work history: Software Engineer at Box from 2020 to 2024. My UUID is ',
-                    get_uuid(),
-                ]
-            )
+            ''.join([
+                'My name is John Doe. I was born in 4th July 1990. I am 34 years old. My hobby is guitar. I live at 900 Jefferson Ave, Redwood City, CA 94063, US. My work history: Software Engineer at Box from 2020 to 2024. My UUID is ',
+                get_uuid(),
+            ])
         ),
     )
     file: FileFull = uploaded_files.entries[0]
@@ -371,12 +363,10 @@ def testAIExtractStructuredWithMetadataTemplate():
             parent=UploadFileAttributesParentField(id='0'),
         ),
         string_to_byte_stream(
-            ''.join(
-                [
-                    'My name is John Doe. I was born in 4th July 1990. I am 34 years old. My hobby is guitar. My UUID is ',
-                    get_uuid(),
-                ]
-            )
+            ''.join([
+                'My name is John Doe. I was born in 4th July 1990. I am 34 years old. My hobby is guitar. My UUID is ',
+                get_uuid(),
+            ])
         ),
     )
     file: FileFull = uploaded_files.entries[0]

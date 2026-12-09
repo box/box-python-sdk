@@ -4,9 +4,7 @@ from typing import List
 
 from box_sdk_gen.internal.base_object import BaseObject
 
-from box_sdk_gen.schemas.collaboration_allowlist_exempt_target import (
-    CollaborationAllowlistExemptTarget,
-)
+from box_sdk_gen.schemas.collaboration_allowlist_exempt_target import CollaborationAllowlistExemptTarget
 
 from box_sdk_gen.box.errors import BoxSDKError
 

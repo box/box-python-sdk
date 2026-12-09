@@ -1,8 +1,6 @@
 from typing import Optional
 
-from box_sdk_gen.schemas.v2025_r0.enterprise_configuration_item_v2025_r0 import (
-    EnterpriseConfigurationItemV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.enterprise_configuration_item_v2025_r0 import EnterpriseConfigurationItemV2025R0
 
 from box_sdk_gen.box.errors import BoxSDKError
 

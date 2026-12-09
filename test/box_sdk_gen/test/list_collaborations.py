@@ -16,17 +16,13 @@ from box_sdk_gen.managers.user_collaborations import CreateCollaborationItemType
 
 from box_sdk_gen.managers.user_collaborations import CreateCollaborationAccessibleBy
 
-from box_sdk_gen.managers.user_collaborations import (
-    CreateCollaborationAccessibleByTypeField,
-)
+from box_sdk_gen.managers.user_collaborations import CreateCollaborationAccessibleByTypeField
 
 from box_sdk_gen.managers.user_collaborations import CreateCollaborationRole
 
 from box_sdk_gen.schemas.collaborations import Collaborations
 
-from box_sdk_gen.schemas.collaborations_offset_paginated import (
-    CollaborationsOffsetPaginated,
-)
+from box_sdk_gen.schemas.collaborations_offset_paginated import CollaborationsOffsetPaginated
 
 from box_sdk_gen.managers.list_collaborations import GetCollaborationsStatus
 

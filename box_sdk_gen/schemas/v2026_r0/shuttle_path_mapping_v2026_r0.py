@@ -4,17 +4,11 @@ from typing import Optional
 
 from box_sdk_gen.internal.base_object import BaseObject
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_path_mapping_account_location_v2026_r0 import (
-    ShuttlePathMappingAccountLocationV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_path_mapping_account_location_v2026_r0 import ShuttlePathMappingAccountLocationV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_path_mapping_shared_space_location_v2026_r0 import (
-    ShuttlePathMappingSharedSpaceLocationV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_path_mapping_shared_space_location_v2026_r0 import ShuttlePathMappingSharedSpaceLocationV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_path_mapping_location_v2026_r0 import (
-    ShuttlePathMappingLocationV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_path_mapping_location_v2026_r0 import ShuttlePathMappingLocationV2026R0
 
 from box_sdk_gen.box.errors import BoxSDKError
 

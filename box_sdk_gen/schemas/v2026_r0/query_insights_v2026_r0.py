@@ -2,9 +2,7 @@ from typing import List
 
 from box_sdk_gen.internal.base_object import BaseObject
 
-from box_sdk_gen.schemas.v2026_r0.query_insight_entry_v2026_r0 import (
-    QueryInsightEntryV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.query_insight_entry_v2026_r0 import QueryInsightEntryV2026R0
 
 from box_sdk_gen.box.errors import BoxSDKError
 

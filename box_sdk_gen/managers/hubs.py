@@ -16,19 +16,13 @@ from box_sdk_gen.schemas.v2025_r0.hubs_v2025_r0 import HubsV2025R0
 
 from box_sdk_gen.schemas.v2025_r0.client_error_v2025_r0 import ClientErrorV2025R0
 
-from box_sdk_gen.parameters.v2025_r0.box_version_header_v2025_r0 import (
-    BoxVersionHeaderV2025R0,
-)
+from box_sdk_gen.parameters.v2025_r0.box_version_header_v2025_r0 import BoxVersionHeaderV2025R0
 
 from box_sdk_gen.schemas.v2025_r0.hub_v2025_r0 import HubV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.hub_create_request_v2025_r0 import (
-    HubCreateRequestV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.hub_create_request_v2025_r0 import HubCreateRequestV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.hub_update_request_v2025_r0 import (
-    HubUpdateRequestV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.hub_update_request_v2025_r0 import HubUpdateRequestV2025R0
 
 from box_sdk_gen.schemas.v2025_r0.hub_copy_request_v2025_r0 import HubCopyRequestV2025R0
 
@@ -120,16 +114,14 @@ class HubsManager:
         """
         if extra_headers is None:
             extra_headers = {}
-        query_params_map: Dict[str, str] = prepare_params(
-            {
-                'query': to_string(query),
-                'scope': to_string(scope),
-                'sort': to_string(sort),
-                'direction': to_string(direction),
-                'marker': to_string(marker),
-                'limit': to_string(limit),
-            }
-        )
+        query_params_map: Dict[str, str] = prepare_params({
+            'query': to_string(query),
+            'scope': to_string(scope),
+            'sort': to_string(sort),
+            'direction': to_string(direction),
+            'marker': to_string(marker),
+            'limit': to_string(limit),
+        })
         headers_map: Dict[str, str] = prepare_params(
             {'box-version': to_string(box_version), **extra_headers}
         )
@@ -226,15 +218,13 @@ class HubsManager:
         """
         if extra_headers is None:
             extra_headers = {}
-        query_params_map: Dict[str, str] = prepare_params(
-            {
-                'query': to_string(query),
-                'sort': to_string(sort),
-                'direction': to_string(direction),
-                'marker': to_string(marker),
-                'limit': to_string(limit),
-            }
-        )
+        query_params_map: Dict[str, str] = prepare_params({
+            'query': to_string(query),
+            'sort': to_string(sort),
+            'direction': to_string(direction),
+            'marker': to_string(marker),
+            'limit': to_string(limit),
+        })
         headers_map: Dict[str, str] = prepare_params(
             {'box-version': to_string(box_version), **extra_headers}
         )
@@ -283,13 +273,11 @@ class HubsManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/hubs/',
-                        to_string(hub_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/hubs/',
+                    to_string(hub_id),
+                ]),
                 method='GET',
                 headers=headers_map,
                 response_format=ResponseFormat.JSON,
@@ -356,9 +344,7 @@ class HubsManager:
             'title': title,
             'description': description,
             'is_ai_enabled': is_ai_enabled,
-            'is_collaboration_restricted_to_enterprise': (
-                is_collaboration_restricted_to_enterprise
-            ),
+            'is_collaboration_restricted_to_enterprise': is_collaboration_restricted_to_enterprise,
             'can_non_owners_invite': can_non_owners_invite,
             'can_shared_link_be_created': can_shared_link_be_created,
             'can_public_shared_link_be_created': can_public_shared_link_be_created,
@@ -369,13 +355,11 @@ class HubsManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/hubs/',
-                        to_string(hub_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/hubs/',
+                    to_string(hub_id),
+                ]),
                 method='PUT',
                 headers=headers_map,
                 data=serialize(request_body),
@@ -417,13 +401,11 @@ class HubsManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/hubs/',
-                        to_string(hub_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/hubs/',
+                    to_string(hub_id),
+                ]),
                 method='DELETE',
                 headers=headers_map,
                 response_format=ResponseFormat.NO_CONTENT,
@@ -481,14 +463,12 @@ class HubsManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/hubs/',
-                        to_string(hub_id),
-                        '/copy',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/hubs/',
+                    to_string(hub_id),
+                    '/copy',
+                ]),
                 method='POST',
                 headers=headers_map,
                 data=serialize(request_body),
