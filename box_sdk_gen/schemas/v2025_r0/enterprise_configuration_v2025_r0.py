@@ -4,21 +4,13 @@ from typing import Optional
 
 from box_sdk_gen.internal.base_object import BaseObject
 
-from box_sdk_gen.schemas.v2025_r0.enterprise_configuration_security_v2025_r0 import (
-    EnterpriseConfigurationSecurityV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.enterprise_configuration_security_v2025_r0 import EnterpriseConfigurationSecurityV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.enterprise_configuration_content_and_sharing_v2025_r0 import (
-    EnterpriseConfigurationContentAndSharingV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.enterprise_configuration_content_and_sharing_v2025_r0 import EnterpriseConfigurationContentAndSharingV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.enterprise_configuration_user_settings_v2025_r0 import (
-    EnterpriseConfigurationUserSettingsV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.enterprise_configuration_user_settings_v2025_r0 import EnterpriseConfigurationUserSettingsV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.enterprise_configuration_shield_v2025_r0 import (
-    EnterpriseConfigurationShieldV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.enterprise_configuration_shield_v2025_r0 import EnterpriseConfigurationShieldV2025R0
 
 from box_sdk_gen.box.errors import BoxSDKError
 

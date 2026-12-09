@@ -57,12 +57,10 @@ def metadata_template_response(request):
         'type': 'metadata_template',
     }
     if request.param in ('scope', 'both'):
-        response.update(
-            {
-                'scope': 'enterprise',
-                'templateKey': 'vContract',
-            }
-        )
+        response.update({
+            'scope': 'enterprise',
+            'templateKey': 'vContract',
+        })
     if request.param in ('id', 'both'):
         response['id'] = '2f2e84e9-afdb-4e9d-b293-d6d1d932fc85'
 

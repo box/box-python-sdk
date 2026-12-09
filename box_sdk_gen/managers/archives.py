@@ -14,9 +14,7 @@ from box_sdk_gen.schemas.v2025_r0.archives_v2025_r0 import ArchivesV2025R0
 
 from box_sdk_gen.schemas.v2025_r0.client_error_v2025_r0 import ClientErrorV2025R0
 
-from box_sdk_gen.parameters.v2025_r0.box_version_header_v2025_r0 import (
-    BoxVersionHeaderV2025R0,
-)
+from box_sdk_gen.parameters.v2025_r0.box_version_header_v2025_r0 import BoxVersionHeaderV2025R0
 
 from box_sdk_gen.schemas.v2025_r0.archive_v2025_r0 import ArchiveV2025R0
 
@@ -182,13 +180,11 @@ class ArchivesManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/archives/',
-                        to_string(archive_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/archives/',
+                    to_string(archive_id),
+                ]),
                 method='DELETE',
                 headers=headers_map,
                 response_format=ResponseFormat.NO_CONTENT,
@@ -232,13 +228,11 @@ class ArchivesManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/archives/',
-                        to_string(archive_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/archives/',
+                    to_string(archive_id),
+                ]),
                 method='PUT',
                 headers=headers_map,
                 data=serialize(request_body),

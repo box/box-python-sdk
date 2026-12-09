@@ -22,9 +22,7 @@ from box_sdk_gen.schemas.shared_link_otp_writable_none import SharedLinkOtpWrita
 
 from box_sdk_gen.schemas.shared_link_otp_writable_open import SharedLinkOtpWritableOpen
 
-from box_sdk_gen.schemas.shared_link_otp_writable_allowlist import (
-    SharedLinkOtpWritableAllowlist,
-)
+from box_sdk_gen.schemas.shared_link_otp_writable_allowlist import SharedLinkOtpWritableAllowlist
 
 from box_sdk_gen.networking.fetch_options import ResponseFormat
 
@@ -419,31 +417,25 @@ class FoldersManager:
         """
         if extra_headers is None:
             extra_headers = {}
-        query_params_map: Dict[str, str] = prepare_params(
-            {
-                'fields': to_string(fields),
-                'sort': to_string(sort),
-                'direction': to_string(direction),
-                'offset': to_string(offset),
-                'limit': to_string(limit),
-            }
-        )
-        headers_map: Dict[str, str] = prepare_params(
-            {
-                'if-none-match': to_string(if_none_match),
-                'boxapi': to_string(boxapi),
-                **extra_headers,
-            }
-        )
+        query_params_map: Dict[str, str] = prepare_params({
+            'fields': to_string(fields),
+            'sort': to_string(sort),
+            'direction': to_string(direction),
+            'offset': to_string(offset),
+            'limit': to_string(limit),
+        })
+        headers_map: Dict[str, str] = prepare_params({
+            'if-none-match': to_string(if_none_match),
+            'boxapi': to_string(boxapi),
+            **extra_headers,
+        })
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/folders/',
-                        to_string(folder_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/folders/',
+                    to_string(folder_id),
+                ]),
                 method='GET',
                 params=query_params_map,
                 headers=headers_map,
@@ -582,9 +574,7 @@ class FoldersManager:
             'shared_link': shared_link,
             'folder_upload_email': folder_upload_email,
             'tags': tags,
-            'is_collaboration_restricted_to_enterprise': (
-                is_collaboration_restricted_to_enterprise
-            ),
+            'is_collaboration_restricted_to_enterprise': is_collaboration_restricted_to_enterprise,
             'collections': collections,
             'can_non_owners_view_collaborators': can_non_owners_view_collaborators,
         }
@@ -594,13 +584,11 @@ class FoldersManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/folders/',
-                        to_string(folder_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/folders/',
+                    to_string(folder_id),
+                ]),
                 method='PUT',
                 params=query_params_map,
                 headers=headers_map,
@@ -662,13 +650,11 @@ class FoldersManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/folders/',
-                        to_string(folder_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/folders/',
+                    to_string(folder_id),
+                ]),
                 method='DELETE',
                 params=query_params_map,
                 headers=headers_map,
@@ -799,30 +785,26 @@ class FoldersManager:
         """
         if extra_headers is None:
             extra_headers = {}
-        query_params_map: Dict[str, str] = prepare_params(
-            {
-                'fields': to_string(fields),
-                'usemarker': to_string(usemarker),
-                'marker': to_string(marker),
-                'offset': to_string(offset),
-                'limit': to_string(limit),
-                'sort': to_string(sort),
-                'direction': to_string(direction),
-            }
-        )
+        query_params_map: Dict[str, str] = prepare_params({
+            'fields': to_string(fields),
+            'usemarker': to_string(usemarker),
+            'marker': to_string(marker),
+            'offset': to_string(offset),
+            'limit': to_string(limit),
+            'sort': to_string(sort),
+            'direction': to_string(direction),
+        })
         headers_map: Dict[str, str] = prepare_params(
             {'boxapi': to_string(boxapi), **extra_headers}
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/folders/',
-                        to_string(folder_id),
-                        '/items',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/folders/',
+                    to_string(folder_id),
+                    '/items',
+                ]),
                 method='GET',
                 params=query_params_map,
                 headers=headers_map,
@@ -929,13 +911,13 @@ class FoldersManager:
                 :type parent: CopyFolderParent
                 :param name: An optional new name for the copied folder.
 
-        There are some restrictions to the file name. Names containing
-        non-printable ASCII characters, forward and backward slashes
-        (`/`, `\`), as well as names with trailing spaces are
-        prohibited.
+        There are some restrictions to the folder name. Forward and
+        backward slashes (`/`, `\`) are automatically sanitized. For
+        example, a forward slash is replaced with an underscore (`_`).
 
-        Additionally, the names `.` and `..` are
-        not allowed either., defaults to None
+        Names containing non-printable ASCII characters, as well as
+        names with trailing spaces, are prohibited. Additionally, the
+        names `.` and `..` are not allowed either., defaults to None
                 :type name: Optional[str], optional
                 :param fields: A comma-separated list of attributes to include in the
         response. This can be used to request fields that are
@@ -957,14 +939,12 @@ class FoldersManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/folders/',
-                        to_string(folder_id),
-                        '/copy',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/folders/',
+                    to_string(folder_id),
+                    '/copy',
+                ]),
                 method='POST',
                 params=query_params_map,
                 headers=headers_map,

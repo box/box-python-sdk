@@ -12,17 +12,13 @@ from box_sdk_gen.managers.uploads import UploadFileAttributesParentField
 
 from box_sdk_gen.managers.shared_links_files import AddShareLinkToFileSharedLink
 
-from box_sdk_gen.managers.shared_links_files import (
-    AddShareLinkToFileSharedLinkAccessField,
-)
+from box_sdk_gen.managers.shared_links_files import AddShareLinkToFileSharedLinkAccessField
 
 from box_sdk_gen.schemas.file_full import FileFull
 
 from box_sdk_gen.managers.shared_links_files import UpdateSharedLinkOnFileSharedLink
 
-from box_sdk_gen.managers.shared_links_files import (
-    UpdateSharedLinkOnFileSharedLinkAccessField,
-)
+from box_sdk_gen.managers.shared_links_files import UpdateSharedLinkOnFileSharedLinkAccessField
 
 from box_sdk_gen.internal.utils import get_uuid
 
@@ -62,25 +58,21 @@ def testSharedLinksFiles():
     user_client: BoxClient = get_default_client_with_user_subject(user_id)
     file_from_shared_link_password: FileFull = (
         user_client.shared_links_files.find_file_for_shared_link(
-            ''.join(
-                [
-                    'shared_link=',
-                    file_from_api.shared_link.url,
-                    '&shared_link_password=Secret123@',
-                ]
-            )
+            ''.join([
+                'shared_link=',
+                file_from_api.shared_link.url,
+                '&shared_link_password=Secret123@',
+            ])
         )
     )
     assert file_id == file_from_shared_link_password.id
     with pytest.raises(Exception):
         user_client.shared_links_files.find_file_for_shared_link(
-            ''.join(
-                [
-                    'shared_link=',
-                    file_from_api.shared_link.url,
-                    '&shared_link_password=incorrectPassword',
-                ]
-            )
+            ''.join([
+                'shared_link=',
+                file_from_api.shared_link.url,
+                '&shared_link_password=incorrectPassword',
+            ])
         )
     updated_file: FileFull = client.shared_links_files.update_shared_link_on_file(
         file_id,

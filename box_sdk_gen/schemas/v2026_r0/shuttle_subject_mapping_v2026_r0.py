@@ -6,9 +6,7 @@ from box_sdk_gen.internal.base_object import BaseObject
 
 from box_sdk_gen.schemas.v2026_r0.shuttle_subject_v2026_r0 import ShuttleSubjectV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.shuttle_target_subject_v2026_r0 import (
-    ShuttleTargetSubjectV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.shuttle_target_subject_v2026_r0 import ShuttleTargetSubjectV2026R0
 
 from box_sdk_gen.box.errors import BoxSDKError
 

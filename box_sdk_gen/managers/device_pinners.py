@@ -73,13 +73,11 @@ class DevicePinnersManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/device_pinners/',
-                        to_string(device_pinner_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/device_pinners/',
+                    to_string(device_pinner_id),
+                ]),
                 method='GET',
                 headers=headers_map,
                 response_format=ResponseFormat.JSON,
@@ -108,13 +106,11 @@ class DevicePinnersManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/device_pinners/',
-                        to_string(device_pinner_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/device_pinners/',
+                    to_string(device_pinner_id),
+                ]),
                 method='DELETE',
                 headers=headers_map,
                 response_format=ResponseFormat.NO_CONTENT,
@@ -159,24 +155,20 @@ class DevicePinnersManager:
         """
         if extra_headers is None:
             extra_headers = {}
-        query_params_map: Dict[str, str] = prepare_params(
-            {
-                'marker': to_string(marker),
-                'limit': to_string(limit),
-                'direction': to_string(direction),
-            }
-        )
+        query_params_map: Dict[str, str] = prepare_params({
+            'marker': to_string(marker),
+            'limit': to_string(limit),
+            'direction': to_string(direction),
+        })
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/enterprises/',
-                        to_string(enterprise_id),
-                        '/device_pinners',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/enterprises/',
+                    to_string(enterprise_id),
+                    '/device_pinners',
+                ]),
                 method='GET',
                 params=query_params_map,
                 headers=headers_map,

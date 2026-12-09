@@ -24,9 +24,7 @@ from box_sdk_gen.schemas.o_auth_2_error import OAuth2Error
 
 from box_sdk_gen.schemas.post_o_auth_2_token import PostOAuth2Token
 
-from box_sdk_gen.schemas.post_o_auth_2_token_refresh_access_token import (
-    PostOAuth2TokenRefreshAccessToken,
-)
+from box_sdk_gen.schemas.post_o_auth_2_token_refresh_access_token import PostOAuth2TokenRefreshAccessToken
 
 from box_sdk_gen.schemas.post_o_auth_2_revoke import PostOAuth2Revoke
 
@@ -160,15 +158,13 @@ class AuthorizationManager:
         """
         if extra_headers is None:
             extra_headers = {}
-        query_params_map: Dict[str, str] = prepare_params(
-            {
-                'response_type': to_string(response_type),
-                'client_id': to_string(client_id),
-                'redirect_uri': to_string(redirect_uri),
-                'state': to_string(state),
-                'scope': to_string(scope),
-            }
-        )
+        query_params_map: Dict[str, str] = prepare_params({
+            'response_type': to_string(response_type),
+            'client_id': to_string(client_id),
+            'redirect_uri': to_string(redirect_uri),
+            'state': to_string(state),
+            'scope': to_string(scope),
+        })
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(

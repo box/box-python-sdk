@@ -325,13 +325,11 @@ class MetadataTemplatesManager:
         """
         if extra_headers is None:
             extra_headers = {}
-        query_params_map: Dict[str, str] = prepare_params(
-            {
-                'metadata_instance_id': to_string(metadata_instance_id),
-                'marker': to_string(marker),
-                'limit': to_string(limit),
-            }
-        )
+        query_params_map: Dict[str, str] = prepare_params({
+            'metadata_instance_id': to_string(metadata_instance_id),
+            'marker': to_string(marker),
+            'limit': to_string(limit),
+        })
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
@@ -377,16 +375,14 @@ class MetadataTemplatesManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/metadata_templates/',
-                        to_string(scope),
-                        '/',
-                        to_string(template_key),
-                        '/schema',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/metadata_templates/',
+                    to_string(scope),
+                    '/',
+                    to_string(template_key),
+                    '/schema',
+                ]),
                 method='GET',
                 headers=headers_map,
                 response_format=ResponseFormat.JSON,
@@ -434,16 +430,14 @@ class MetadataTemplatesManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/metadata_templates/',
-                        to_string(scope),
-                        '/',
-                        to_string(template_key),
-                        '/schema',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/metadata_templates/',
+                    to_string(scope),
+                    '/',
+                    to_string(template_key),
+                    '/schema',
+                ]),
                 method='PUT',
                 headers=headers_map,
                 data=serialize(request_body),
@@ -481,16 +475,14 @@ class MetadataTemplatesManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/metadata_templates/',
-                        to_string(scope),
-                        '/',
-                        to_string(template_key),
-                        '/schema',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/metadata_templates/',
+                    to_string(scope),
+                    '/',
+                    to_string(template_key),
+                    '/schema',
+                ]),
                 method='DELETE',
                 headers=headers_map,
                 response_format=ResponseFormat.NO_CONTENT,
@@ -519,13 +511,11 @@ class MetadataTemplatesManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/metadata_templates/',
-                        to_string(template_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/metadata_templates/',
+                    to_string(template_id),
+                ]),
                 method='GET',
                 headers=headers_map,
                 response_format=ResponseFormat.JSON,
@@ -565,12 +555,10 @@ class MetadataTemplatesManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/metadata_templates/global',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/metadata_templates/global',
+                ]),
                 method='GET',
                 params=query_params_map,
                 headers=headers_map,
@@ -611,12 +599,10 @@ class MetadataTemplatesManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/metadata_templates/enterprise',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/metadata_templates/enterprise',
+                ]),
                 method='GET',
                 params=query_params_map,
                 headers=headers_map,
@@ -686,12 +672,10 @@ class MetadataTemplatesManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/metadata_templates/schema',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/metadata_templates/schema',
+                ]),
                 method='POST',
                 headers=headers_map,
                 data=serialize(request_body),

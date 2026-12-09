@@ -4,9 +4,7 @@ from typing import List
 
 from box_sdk_gen.internal.base_object import BaseObject
 
-from box_sdk_gen.schemas.shared_link_otp_allowlist_entry_writable import (
-    SharedLinkOtpAllowlistEntryWritable,
-)
+from box_sdk_gen.schemas.shared_link_otp_allowlist_entry_writable import SharedLinkOtpAllowlistEntryWritable
 
 from box_sdk_gen.box.errors import BoxSDKError
 

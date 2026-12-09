@@ -164,14 +164,12 @@ class FileMetadataManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/files/',
-                        to_string(file_id),
-                        '/metadata',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/files/',
+                    to_string(file_id),
+                    '/metadata',
+                ]),
                 method='GET',
                 params=query_params_map,
                 headers=headers_map,
@@ -226,17 +224,15 @@ class FileMetadataManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/files/',
-                        to_string(file_id),
-                        '/metadata/',
-                        to_string(scope),
-                        '/',
-                        to_string(template_key),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/files/',
+                    to_string(file_id),
+                    '/metadata/',
+                    to_string(scope),
+                    '/',
+                    to_string(template_key),
+                ]),
                 method='GET',
                 params=query_params_map,
                 headers=headers_map,
@@ -292,17 +288,15 @@ class FileMetadataManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/files/',
-                        to_string(file_id),
-                        '/metadata/',
-                        to_string(scope),
-                        '/',
-                        to_string(template_key),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/files/',
+                    to_string(file_id),
+                    '/metadata/',
+                    to_string(scope),
+                    '/',
+                    to_string(template_key),
+                ]),
                 method='POST',
                 headers=headers_map,
                 data=serialize(request_body),
@@ -365,17 +359,15 @@ class FileMetadataManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/files/',
-                        to_string(file_id),
-                        '/metadata/',
-                        to_string(scope),
-                        '/',
-                        to_string(template_key),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/files/',
+                    to_string(file_id),
+                    '/metadata/',
+                    to_string(scope),
+                    '/',
+                    to_string(template_key),
+                ]),
                 method='PUT',
                 headers=headers_map,
                 data=serialize(request_body),
@@ -420,17 +412,15 @@ class FileMetadataManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/files/',
-                        to_string(file_id),
-                        '/metadata/',
-                        to_string(scope),
-                        '/',
-                        to_string(template_key),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/files/',
+                    to_string(file_id),
+                    '/metadata/',
+                    to_string(scope),
+                    '/',
+                    to_string(template_key),
+                ]),
                 method='DELETE',
                 headers=headers_map,
                 response_format=ResponseFormat.NO_CONTENT,

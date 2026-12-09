@@ -22,9 +22,7 @@ from box_sdk_gen.schemas.shared_link_otp_writable_none import SharedLinkOtpWrita
 
 from box_sdk_gen.schemas.shared_link_otp_writable_open import SharedLinkOtpWritableOpen
 
-from box_sdk_gen.schemas.shared_link_otp_writable_allowlist import (
-    SharedLinkOtpWritableAllowlist,
-)
+from box_sdk_gen.schemas.shared_link_otp_writable_allowlist import SharedLinkOtpWritableAllowlist
 
 from box_sdk_gen.networking.fetch_options import ResponseFormat
 
@@ -324,23 +322,19 @@ class FilesManager:
         if extra_headers is None:
             extra_headers = {}
         query_params_map: Dict[str, str] = prepare_params({'fields': to_string(fields)})
-        headers_map: Dict[str, str] = prepare_params(
-            {
-                'if-none-match': to_string(if_none_match),
-                'boxapi': to_string(boxapi),
-                'x-rep-hints': to_string(x_rep_hints),
-                **extra_headers,
-            }
-        )
+        headers_map: Dict[str, str] = prepare_params({
+            'if-none-match': to_string(if_none_match),
+            'boxapi': to_string(boxapi),
+            'x-rep-hints': to_string(x_rep_hints),
+            **extra_headers,
+        })
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/files/',
-                        to_string(file_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/files/',
+                    to_string(file_id),
+                ]),
                 method='GET',
                 params=query_params_map,
                 headers=headers_map,
@@ -465,13 +459,11 @@ class FilesManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/files/',
-                        to_string(file_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/files/',
+                    to_string(file_id),
+                ]),
                 method='PUT',
                 params=query_params_map,
                 headers=headers_map,
@@ -529,13 +521,11 @@ class FilesManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/files/',
-                        to_string(file_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/files/',
+                    to_string(file_id),
+                ]),
                 method='DELETE',
                 headers=headers_map,
                 response_format=ResponseFormat.NO_CONTENT,
@@ -573,8 +563,8 @@ class FilesManager:
         There are some restrictions to the file name. Names containing
         non-printable ASCII characters, forward and backward slashes
         (`/`, `\`), and protected names like `.` and `..` are
-        automatically sanitized by removing the non-allowed
-        characters., defaults to None
+        automatically sanitized. For example, a forward slash is
+        replaced with an underscore (`_`)., defaults to None
                 :type name: Optional[str], optional
                 :param version: An optional ID of the specific file version to copy., defaults to None
                 :type version: Optional[str], optional
@@ -598,14 +588,12 @@ class FilesManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/files/',
-                        to_string(file_id),
-                        '/copy',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/files/',
+                    to_string(file_id),
+                    '/copy',
+                ]),
                 method='POST',
                 params=query_params_map,
                 headers=headers_map,
@@ -674,26 +662,22 @@ class FilesManager:
         """
         if extra_headers is None:
             extra_headers = {}
-        query_params_map: Dict[str, str] = prepare_params(
-            {
-                'min_height': to_string(min_height),
-                'min_width': to_string(min_width),
-                'max_height': to_string(max_height),
-                'max_width': to_string(max_width),
-            }
-        )
+        query_params_map: Dict[str, str] = prepare_params({
+            'min_height': to_string(min_height),
+            'min_width': to_string(min_width),
+            'max_height': to_string(max_height),
+            'max_width': to_string(max_width),
+        })
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/files/',
-                        to_string(file_id),
-                        '/thumbnail.',
-                        to_string(extension),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/files/',
+                    to_string(file_id),
+                    '/thumbnail.',
+                    to_string(extension),
+                ]),
                 method='GET',
                 params=query_params_map,
                 headers=headers_map,
@@ -765,26 +749,22 @@ class FilesManager:
         """
         if extra_headers is None:
             extra_headers = {}
-        query_params_map: Dict[str, str] = prepare_params(
-            {
-                'min_height': to_string(min_height),
-                'min_width': to_string(min_width),
-                'max_height': to_string(max_height),
-                'max_width': to_string(max_width),
-            }
-        )
+        query_params_map: Dict[str, str] = prepare_params({
+            'min_height': to_string(min_height),
+            'min_width': to_string(min_width),
+            'max_height': to_string(max_height),
+            'max_width': to_string(max_width),
+        })
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/files/',
-                        to_string(file_id),
-                        '/thumbnail.',
-                        to_string(extension),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/files/',
+                    to_string(file_id),
+                    '/thumbnail.',
+                    to_string(extension),
+                ]),
                 method='GET',
                 params=query_params_map,
                 headers=headers_map,

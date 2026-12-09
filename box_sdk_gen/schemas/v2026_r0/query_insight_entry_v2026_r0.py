@@ -6,9 +6,7 @@ from typing import Dict
 
 from box_sdk_gen.internal.base_object import BaseObject
 
-from box_sdk_gen.schemas.v2026_r0.query_insight_metric_result_v2026_r0 import (
-    QueryInsightMetricResultV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.query_insight_metric_result_v2026_r0 import QueryInsightMetricResultV2026R0
 
 from box_sdk_gen.box.errors import BoxSDKError
 

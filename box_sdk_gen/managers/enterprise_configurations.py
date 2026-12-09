@@ -10,15 +10,11 @@ from box_sdk_gen.serialization.json import deserialize
 
 from box_sdk_gen.networking.fetch_options import ResponseFormat
 
-from box_sdk_gen.schemas.v2025_r0.enterprise_configuration_v2025_r0 import (
-    EnterpriseConfigurationV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.enterprise_configuration_v2025_r0 import EnterpriseConfigurationV2025R0
 
 from box_sdk_gen.schemas.v2025_r0.client_error_v2025_r0 import ClientErrorV2025R0
 
-from box_sdk_gen.parameters.v2025_r0.box_version_header_v2025_r0 import (
-    BoxVersionHeaderV2025R0,
-)
+from box_sdk_gen.parameters.v2025_r0.box_version_header_v2025_r0 import BoxVersionHeaderV2025R0
 
 from box_sdk_gen.box.errors import BoxSDKError
 
@@ -84,13 +80,11 @@ class EnterpriseConfigurationsManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/enterprise_configurations/',
-                        to_string(enterprise_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/enterprise_configurations/',
+                    to_string(enterprise_id),
+                ]),
                 method='GET',
                 params=query_params_map,
                 headers=headers_map,

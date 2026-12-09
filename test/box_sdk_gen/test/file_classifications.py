@@ -4,29 +4,21 @@ import pytest
 
 from box_sdk_gen.client import BoxClient
 
-from box_sdk_gen.schemas.classification_template import (
-    ClassificationTemplateFieldsOptionsField,
-)
+from box_sdk_gen.schemas.classification_template import ClassificationTemplateFieldsOptionsField
 
 from box_sdk_gen.managers.classifications import AddClassificationRequestBody
 
 from box_sdk_gen.managers.classifications import AddClassificationRequestBodyDataField
 
-from box_sdk_gen.managers.classifications import (
-    AddClassificationRequestBodyDataStaticConfigField,
-)
+from box_sdk_gen.managers.classifications import AddClassificationRequestBodyDataStaticConfigField
 
-from box_sdk_gen.managers.classifications import (
-    AddClassificationRequestBodyDataStaticConfigClassificationField,
-)
+from box_sdk_gen.managers.classifications import AddClassificationRequestBodyDataStaticConfigClassificationField
 
 from box_sdk_gen.schemas.file_full import FileFull
 
 from box_sdk_gen.schemas.classification import Classification
 
-from box_sdk_gen.managers.file_classifications import (
-    UpdateClassificationOnFileRequestBody,
-)
+from box_sdk_gen.managers.file_classifications import UpdateClassificationOnFileRequestBody
 
 from box_sdk_gen.internal.utils import get_uuid
 
@@ -52,21 +44,19 @@ def get_or_create_second_classification(
     current_number_of_classifications: int = len(classifications)
     if current_number_of_classifications == 1:
         classification_template_with_new_classification: ClassificationTemplate = (
-            client.classifications.add_classification(
-                [
-                    AddClassificationRequestBody(
-                        data=AddClassificationRequestBodyDataField(
-                            key=get_uuid(),
-                            static_config=AddClassificationRequestBodyDataStaticConfigField(
-                                classification=AddClassificationRequestBodyDataStaticConfigClassificationField(
-                                    color_id=4,
-                                    classification_definition='Other description',
-                                )
-                            ),
-                        )
+            client.classifications.add_classification([
+                AddClassificationRequestBody(
+                    data=AddClassificationRequestBodyDataField(
+                        key=get_uuid(),
+                        static_config=AddClassificationRequestBodyDataStaticConfigField(
+                            classification=AddClassificationRequestBodyDataStaticConfigClassificationField(
+                                color_id=4,
+                                classification_definition='Other description',
+                            )
+                        ),
                     )
-                ]
-            )
+                )
+            ])
         )
         return classification_template_with_new_classification.fields[0].options[1]
     return classifications[1]

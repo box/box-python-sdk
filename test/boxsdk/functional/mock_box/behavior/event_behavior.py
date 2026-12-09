@@ -35,13 +35,11 @@ class EventBehavior:
         stream_position = request.params.get('stream_position', '0')
         limit = int(request.params.get('limit', '100'))
         if stream_position == 'now':
-            return json.dumps(
-                {
-                    'total_count': 0,
-                    'next_stream_position': self._ms_since_epoch(datetime.utcnow()),
-                    'entries': [],
-                }
-            )
+            return json.dumps({
+                'total_count': 0,
+                'next_stream_position': self._ms_since_epoch(datetime.utcnow()),
+                'entries': [],
+            })
         stream_position = int(stream_position)
         event_query = self._db_session.query(EventModel).filter(
             EventModel.stream_position >= self._ms_after_epoch(stream_position or 1),
@@ -91,29 +89,25 @@ class EventBehavior:
                 }
                 for e in results
             ]
-        return json.dumps(
-            {
-                'chunk_size': total_count,
-                'next_stream_position': self._ms_since_epoch(next_stream_position),
-                'entries': results,
-            }
-        )
+        return json.dumps({
+            'chunk_size': total_count,
+            'next_stream_position': self._ms_since_epoch(next_stream_position),
+            'entries': results,
+        })
 
     @staticmethod
     def get_long_poll_url():
         return {
             'chunk_size': 1,
-            'entries': [
-                {
-                    'type': 'realtime_server',
-                    'url': (
-                        'http://localhost:18089/subscribe?channel=cc807c9c4869ffb1c81a&stream_type=all'
-                    ),
-                    'ttl': 10,
-                    'max_retries': 10,
-                    'retry_timeout': 610,
-                }
-            ],
+            'entries': [{
+                'type': 'realtime_server',
+                'url': (
+                    'http://localhost:18089/subscribe?channel=cc807c9c4869ffb1c81a&stream_type=all'
+                ),
+                'ttl': 10,
+                'max_retries': 10,
+                'retry_timeout': 610,
+            }],
         }
 
     def subscribe(self):

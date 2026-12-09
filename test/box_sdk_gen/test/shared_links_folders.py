@@ -10,15 +10,11 @@ from box_sdk_gen.managers.folders import CreateFolderParent
 
 from box_sdk_gen.managers.shared_links_folders import AddShareLinkToFolderSharedLink
 
-from box_sdk_gen.managers.shared_links_folders import (
-    AddShareLinkToFolderSharedLinkAccessField,
-)
+from box_sdk_gen.managers.shared_links_folders import AddShareLinkToFolderSharedLinkAccessField
 
 from box_sdk_gen.managers.shared_links_folders import UpdateSharedLinkOnFolderSharedLink
 
-from box_sdk_gen.managers.shared_links_folders import (
-    UpdateSharedLinkOnFolderSharedLinkAccessField,
-)
+from box_sdk_gen.managers.shared_links_folders import UpdateSharedLinkOnFolderSharedLinkAccessField
 
 from box_sdk_gen.internal.utils import get_uuid
 
@@ -54,25 +50,21 @@ def testSharedLinksFolders():
     user_client: BoxClient = get_default_client_with_user_subject(user_id)
     folder_from_shared_link_password: FolderFull = (
         user_client.shared_links_folders.find_folder_for_shared_link(
-            ''.join(
-                [
-                    'shared_link=',
-                    folder_from_api.shared_link.url,
-                    '&shared_link_password=Secret123@',
-                ]
-            )
+            ''.join([
+                'shared_link=',
+                folder_from_api.shared_link.url,
+                '&shared_link_password=Secret123@',
+            ])
         )
     )
     assert folder.id == folder_from_shared_link_password.id
     with pytest.raises(Exception):
         user_client.shared_links_folders.find_folder_for_shared_link(
-            ''.join(
-                [
-                    'shared_link=',
-                    folder_from_api.shared_link.url,
-                    '&shared_link_password=incorrectPassword',
-                ]
-            )
+            ''.join([
+                'shared_link=',
+                folder_from_api.shared_link.url,
+                '&shared_link_password=incorrectPassword',
+            ])
         )
     updated_folder: FolderFull = (
         client.shared_links_folders.update_shared_link_on_folder(

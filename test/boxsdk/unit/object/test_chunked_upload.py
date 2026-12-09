@@ -127,13 +127,11 @@ def test_start(test_upload_session, mock_box_session):
         fourth_response_mock,
     ]
     mock_box_session.post.return_value.json.return_value = {
-        'entries': [
-            {
-                'type': 'file',
-                'id': '12345',
-                'description': 'This is a test description',
-            }
-        ]
+        'entries': [{
+            'type': 'file',
+            'id': '12345',
+            'description': 'This is a test description',
+        }]
     }
     flaky_stream = Mock()
     flaky_stream.read.side_effect = [b'ab', None, b'c', b'd', b'ef', b'g', b'']

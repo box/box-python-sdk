@@ -8,9 +8,7 @@ from box_sdk_gen.schemas.shield_information_barrier import ShieldInformationBarr
 
 from box_sdk_gen.schemas.shield_information_barriers import ShieldInformationBarriers
 
-from box_sdk_gen.managers.shield_information_barriers import (
-    UpdateShieldInformationBarrierStatusStatus,
-)
+from box_sdk_gen.managers.shield_information_barriers import UpdateShieldInformationBarrierStatusStatus
 
 from box_sdk_gen.internal.utils import get_env_var
 

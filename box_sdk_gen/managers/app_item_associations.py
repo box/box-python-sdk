@@ -91,24 +91,20 @@ class AppItemAssociationsManager:
         """
         if extra_headers is None:
             extra_headers = {}
-        query_params_map: Dict[str, str] = prepare_params(
-            {
-                'limit': to_string(limit),
-                'marker': to_string(marker),
-                'application_type': to_string(application_type),
-            }
-        )
+        query_params_map: Dict[str, str] = prepare_params({
+            'limit': to_string(limit),
+            'marker': to_string(marker),
+            'application_type': to_string(application_type),
+        })
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/files/',
-                        to_string(file_id),
-                        '/app_item_associations',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/files/',
+                    to_string(file_id),
+                    '/app_item_associations',
+                ]),
                 method='GET',
                 params=query_params_map,
                 headers=headers_map,
@@ -168,24 +164,20 @@ class AppItemAssociationsManager:
         """
         if extra_headers is None:
             extra_headers = {}
-        query_params_map: Dict[str, str] = prepare_params(
-            {
-                'limit': to_string(limit),
-                'marker': to_string(marker),
-                'application_type': to_string(application_type),
-            }
-        )
+        query_params_map: Dict[str, str] = prepare_params({
+            'limit': to_string(limit),
+            'marker': to_string(marker),
+            'application_type': to_string(application_type),
+        })
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/folders/',
-                        to_string(folder_id),
-                        '/app_item_associations',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/folders/',
+                    to_string(folder_id),
+                    '/app_item_associations',
+                ]),
                 method='GET',
                 params=query_params_map,
                 headers=headers_map,

@@ -20,21 +20,15 @@ from box_sdk_gen.managers.terms_of_services import CreateTermsOfServiceStatus
 
 from box_sdk_gen.managers.terms_of_services import CreateTermsOfServiceTosType
 
-from box_sdk_gen.schemas.classification_template import (
-    ClassificationTemplateFieldsOptionsField,
-)
+from box_sdk_gen.schemas.classification_template import ClassificationTemplateFieldsOptionsField
 
 from box_sdk_gen.managers.classifications import AddClassificationRequestBody
 
 from box_sdk_gen.managers.classifications import AddClassificationRequestBodyDataField
 
-from box_sdk_gen.managers.classifications import (
-    AddClassificationRequestBodyDataStaticConfigField,
-)
+from box_sdk_gen.managers.classifications import AddClassificationRequestBodyDataStaticConfigField
 
-from box_sdk_gen.managers.classifications import (
-    AddClassificationRequestBodyDataStaticConfigClassificationField,
-)
+from box_sdk_gen.managers.classifications import AddClassificationRequestBodyDataStaticConfigClassificationField
 
 from box_sdk_gen.managers.classifications import CreateClassificationTemplateFields
 
@@ -157,21 +151,18 @@ def get_or_create_classification(
     current_number_of_classifications: int = len(classifications)
     if current_number_of_classifications == 0:
         classification_template_with_new_classification: ClassificationTemplate = (
-            client.classifications.add_classification(
-                [
-                    AddClassificationRequestBody(
-                        data=AddClassificationRequestBodyDataField(
-                            key=get_uuid(),
-                            static_config=AddClassificationRequestBodyDataStaticConfigField(
-                                classification=AddClassificationRequestBodyDataStaticConfigClassificationField(
-                                    color_id=3,
-                                    classification_definition='Some description',
-                                )
-                            ),
-                        )
+            client.classifications.add_classification([
+                AddClassificationRequestBody(
+                    data=AddClassificationRequestBodyDataField(
+                        key=get_uuid(),
+                        static_config=AddClassificationRequestBodyDataStaticConfigField(
+                            classification=AddClassificationRequestBodyDataStaticConfigClassificationField(
+                                color_id=3, classification_definition='Some description'
+                            )
+                        ),
                     )
-                ]
-            )
+                )
+            ])
         )
         return classification_template_with_new_classification.fields[0].options[0]
     return classifications[0]

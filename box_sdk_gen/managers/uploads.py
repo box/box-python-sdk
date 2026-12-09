@@ -277,23 +277,19 @@ class UploadsManager:
             'file_content_type': file_content_type,
         }
         query_params_map: Dict[str, str] = prepare_params({'fields': to_string(fields)})
-        headers_map: Dict[str, str] = prepare_params(
-            {
-                'if-match': to_string(if_match),
-                'content-md5': to_string(content_md_5),
-                **extra_headers,
-            }
-        )
+        headers_map: Dict[str, str] = prepare_params({
+            'if-match': to_string(if_match),
+            'content-md5': to_string(content_md_5),
+            **extra_headers,
+        })
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.upload_url,
-                        '/2.0/files/',
-                        to_string(file_id),
-                        '/content',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.upload_url,
+                    '/2.0/files/',
+                    to_string(file_id),
+                    '/content',
+                ]),
                 method='POST',
                 params=query_params_map,
                 headers=headers_map,

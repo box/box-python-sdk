@@ -52,9 +52,7 @@ from box_sdk_gen.managers.metadata_templates import MetadataTemplatesManager
 
 from box_sdk_gen.managers.classifications import ClassificationsManager
 
-from box_sdk_gen.managers.metadata_cascade_policies import (
-    MetadataCascadePoliciesManager,
-)
+from box_sdk_gen.managers.metadata_cascade_policies import MetadataCascadePoliciesManager
 
 from box_sdk_gen.managers.search import SearchManager
 
@@ -100,61 +98,39 @@ from box_sdk_gen.managers.recent_items import RecentItemsManager
 
 from box_sdk_gen.managers.retention_policies import RetentionPoliciesManager
 
-from box_sdk_gen.managers.retention_policy_assignments import (
-    RetentionPolicyAssignmentsManager,
-)
+from box_sdk_gen.managers.retention_policy_assignments import RetentionPolicyAssignmentsManager
 
 from box_sdk_gen.managers.legal_hold_policies import LegalHoldPoliciesManager
 
-from box_sdk_gen.managers.legal_hold_policy_assignments import (
-    LegalHoldPolicyAssignmentsManager,
-)
+from box_sdk_gen.managers.legal_hold_policy_assignments import LegalHoldPolicyAssignmentsManager
 
 from box_sdk_gen.managers.file_version_retentions import FileVersionRetentionsManager
 
 from box_sdk_gen.managers.file_version_legal_holds import FileVersionLegalHoldsManager
 
-from box_sdk_gen.managers.shield_information_barriers import (
-    ShieldInformationBarriersManager,
-)
+from box_sdk_gen.managers.shield_information_barriers import ShieldInformationBarriersManager
 
-from box_sdk_gen.managers.shield_information_barrier_reports import (
-    ShieldInformationBarrierReportsManager,
-)
+from box_sdk_gen.managers.shield_information_barrier_reports import ShieldInformationBarrierReportsManager
 
-from box_sdk_gen.managers.shield_information_barrier_segments import (
-    ShieldInformationBarrierSegmentsManager,
-)
+from box_sdk_gen.managers.shield_information_barrier_segments import ShieldInformationBarrierSegmentsManager
 
-from box_sdk_gen.managers.shield_information_barrier_segment_members import (
-    ShieldInformationBarrierSegmentMembersManager,
-)
+from box_sdk_gen.managers.shield_information_barrier_segment_members import ShieldInformationBarrierSegmentMembersManager
 
-from box_sdk_gen.managers.shield_information_barrier_segment_restrictions import (
-    ShieldInformationBarrierSegmentRestrictionsManager,
-)
+from box_sdk_gen.managers.shield_information_barrier_segment_restrictions import ShieldInformationBarrierSegmentRestrictionsManager
 
 from box_sdk_gen.managers.device_pinners import DevicePinnersManager
 
 from box_sdk_gen.managers.terms_of_services import TermsOfServicesManager
 
-from box_sdk_gen.managers.terms_of_service_user_statuses import (
-    TermsOfServiceUserStatusesManager,
-)
+from box_sdk_gen.managers.terms_of_service_user_statuses import TermsOfServiceUserStatusesManager
 
-from box_sdk_gen.managers.collaboration_allowlist_entries import (
-    CollaborationAllowlistEntriesManager,
-)
+from box_sdk_gen.managers.collaboration_allowlist_entries import CollaborationAllowlistEntriesManager
 
-from box_sdk_gen.managers.collaboration_allowlist_exempt_targets import (
-    CollaborationAllowlistExemptTargetsManager,
-)
+from box_sdk_gen.managers.collaboration_allowlist_exempt_targets import CollaborationAllowlistExemptTargetsManager
 
 from box_sdk_gen.managers.storage_policies import StoragePoliciesManager
 
-from box_sdk_gen.managers.storage_policy_assignments import (
-    StoragePolicyAssignmentsManager,
-)
+from box_sdk_gen.managers.storage_policy_assignments import StoragePolicyAssignmentsManager
 
 from box_sdk_gen.managers.zip_downloads import ZipDownloadsManager
 
@@ -176,9 +152,7 @@ from box_sdk_gen.managers.docgen_template import DocgenTemplateManager
 
 from box_sdk_gen.managers.docgen import DocgenManager
 
-from box_sdk_gen.managers.enterprise_configurations import (
-    EnterpriseConfigurationsManager,
-)
+from box_sdk_gen.managers.enterprise_configurations import EnterpriseConfigurationsManager
 
 from box_sdk_gen.managers.hubs import HubsManager
 

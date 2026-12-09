@@ -4,19 +4,13 @@ import pytest
 
 from box_sdk_gen.client import BoxClient
 
-from box_sdk_gen.schemas.collaboration_allowlist_exempt_targets import (
-    CollaborationAllowlistExemptTargets,
-)
+from box_sdk_gen.schemas.collaboration_allowlist_exempt_targets import CollaborationAllowlistExemptTargets
 
 from box_sdk_gen.schemas.user_full import UserFull
 
-from box_sdk_gen.schemas.collaboration_allowlist_exempt_target import (
-    CollaborationAllowlistExemptTarget,
-)
+from box_sdk_gen.schemas.collaboration_allowlist_exempt_target import CollaborationAllowlistExemptTarget
 
-from box_sdk_gen.managers.collaboration_allowlist_exempt_targets import (
-    CreateCollaborationWhitelistExemptTargetUser,
-)
+from box_sdk_gen.managers.collaboration_allowlist_exempt_targets import CreateCollaborationWhitelistExemptTargetUser
 
 from box_sdk_gen.internal.utils import get_uuid
 

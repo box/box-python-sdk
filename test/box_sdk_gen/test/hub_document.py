@@ -4,41 +4,23 @@ from box_sdk_gen.client import BoxClient
 
 from box_sdk_gen.schemas.v2025_r0.hub_v2025_r0 import HubV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.hub_document_pages_v2025_r0 import (
-    HubDocumentPagesV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.hub_document_pages_v2025_r0 import HubDocumentPagesV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.hub_document_page_v2025_r0 import (
-    HubDocumentPageV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.hub_document_page_v2025_r0 import HubDocumentPageV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.hub_document_blocks_v2025_r0 import (
-    HubDocumentBlocksV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.hub_document_blocks_v2025_r0 import HubDocumentBlocksV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.hub_paragraph_text_block_v2025_r0 import (
-    HubParagraphTextBlockV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.hub_paragraph_text_block_v2025_r0 import HubParagraphTextBlockV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.hub_section_title_text_block_v2025_r0 import (
-    HubSectionTitleTextBlockV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.hub_section_title_text_block_v2025_r0 import HubSectionTitleTextBlockV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.hub_callout_box_text_block_v2025_r0 import (
-    HubCalloutBoxTextBlockV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.hub_callout_box_text_block_v2025_r0 import HubCalloutBoxTextBlockV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.hub_item_list_block_v2025_r0 import (
-    HubItemListBlockV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.hub_item_list_block_v2025_r0 import HubItemListBlockV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.hub_divider_block_v2025_r0 import (
-    HubDividerBlockV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.hub_divider_block_v2025_r0 import HubDividerBlockV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.hub_document_block_entry_v2025_r0 import (
-    HubDocumentBlockEntryV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.hub_document_block_entry_v2025_r0 import HubDocumentBlockEntryV2025R0
 
 from test.box_sdk_gen.test.commons import get_default_client_with_user_subject
 

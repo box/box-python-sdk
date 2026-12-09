@@ -18,9 +18,7 @@ from box_sdk_gen.schemas.folder_mini import FolderMini
 
 from box_sdk_gen.schemas.user_mini import UserMini
 
-from box_sdk_gen.schemas.shared_link_otp_allowlist_entry import (
-    SharedLinkOtpAllowlistEntry,
-)
+from box_sdk_gen.schemas.shared_link_otp_allowlist_entry import SharedLinkOtpAllowlistEntry
 
 from box_sdk_gen.box.errors import BoxSDKError
 

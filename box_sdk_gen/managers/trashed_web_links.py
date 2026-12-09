@@ -105,13 +105,11 @@ class TrashedWebLinksManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/web_links/',
-                        to_string(web_link_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/web_links/',
+                    to_string(web_link_id),
+                ]),
                 method='POST',
                 params=query_params_map,
                 headers=headers_map,
@@ -155,14 +153,12 @@ class TrashedWebLinksManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/web_links/',
-                        to_string(web_link_id),
-                        '/trash',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/web_links/',
+                    to_string(web_link_id),
+                    '/trash',
+                ]),
                 method='GET',
                 params=query_params_map,
                 headers=headers_map,
@@ -195,14 +191,12 @@ class TrashedWebLinksManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/web_links/',
-                        to_string(web_link_id),
-                        '/trash',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/web_links/',
+                    to_string(web_link_id),
+                    '/trash',
+                ]),
                 method='DELETE',
                 headers=headers_map,
                 response_format=ResponseFormat.NO_CONTENT,

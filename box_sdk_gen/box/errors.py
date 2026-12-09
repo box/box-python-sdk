@@ -21,13 +21,11 @@ class BoxSDKError(GeneratedCodeError):
         self.error = error
 
     def __str__(self):
-        return ''.join(
-            (
-                f'\nTimestamp: {self.timestamp}',
-                f'\nUnderlying error: {self.error}',
-                f'\nMessage: {self.message}',
-            )
-        )
+        return ''.join((
+            f'\nTimestamp: {self.timestamp}',
+            f'\nUnderlying error: {self.error}',
+            f'\nMessage: {self.message}',
+        ))
 
 
 class RequestInfo:
@@ -55,21 +53,17 @@ class RequestInfo:
             if isinstance(self.body, str)
             else self.body
         )
-        return ''.join(
-            (
-                f'\n\tMethod: {self.method}',
-                f'\n\tURL: {self.url}',
-                f'\n\tQuery params: \n{pprint.pformat(self.query_params, indent=8)}',
-                f'\n\tHeaders: \n{pprint.pformat(data_sanitizer.sanitize_headers(self.headers), indent=8)}',
-                ''.join(
-                    [
-                        '\n\tBody: ',
-                        '\n' if sanitized_body else '',
-                        pprint.pformat(sanitized_body, indent=8),
-                    ]
-                ),
-            )
-        )
+        return ''.join((
+            f'\n\tMethod: {self.method}',
+            f'\n\tURL: {self.url}',
+            f'\n\tQuery params: \n{pprint.pformat(self.query_params, indent=8)}',
+            f'\n\tHeaders: \n{pprint.pformat(data_sanitizer.sanitize_headers(self.headers), indent=8)}',
+            ''.join([
+                '\n\tBody: ',
+                '\n' if sanitized_body else '',
+                pprint.pformat(sanitized_body, indent=8),
+            ]),
+        ))
 
 
 class ResponseInfo:
@@ -94,25 +88,19 @@ class ResponseInfo:
         self.help_url = help_url
 
     def print(self, data_sanitizer: DataSanitizer):
-        return ''.join(
-            (
-                f'\n\tStatus code: {self.status_code}',
-                f'\n\tHeaders: \n{pprint.pformat(data_sanitizer.sanitize_headers(self.headers), indent=8)}',
-                f'\n\tCode: {self.code}',
-                f'\n\tContext Info: \n{pprint.pformat(self.context_info, indent=8)}',
-                f'\n\tRequest Id: {self.request_id}',
-                f'\n\tHelp Url: {self.help_url}',
-                ''.join(
-                    [
-                        '\n\tBody: ',
-                        '\n' if self.body else '',
-                        pprint.pformat(
-                            data_sanitizer.sanitize_body(self.body), indent=8
-                        ),
-                    ]
-                ),
-            )
-        )
+        return ''.join((
+            f'\n\tStatus code: {self.status_code}',
+            f'\n\tHeaders: \n{pprint.pformat(data_sanitizer.sanitize_headers(self.headers), indent=8)}',
+            f'\n\tCode: {self.code}',
+            f'\n\tContext Info: \n{pprint.pformat(self.context_info, indent=8)}',
+            f'\n\tRequest Id: {self.request_id}',
+            f'\n\tHelp Url: {self.help_url}',
+            ''.join([
+                '\n\tBody: ',
+                '\n' if self.body else '',
+                pprint.pformat(data_sanitizer.sanitize_body(self.body), indent=8),
+            ]),
+        ))
 
 
 class BoxAPIError(BoxSDKError):
@@ -136,10 +124,8 @@ class BoxAPIError(BoxSDKError):
         self.data_sanitizer = data_sanitizer
 
     def __str__(self):
-        return ''.join(
-            [
-                f'\t{super(BoxAPIError, self).__str__()}',
-                f'\nRequest: {self.request_info.print(self.data_sanitizer)}',
-                f'\nResponse: {self.response_info.print(self.data_sanitizer)}',
-            ]
-        )
+        return ''.join([
+            f'\t{super(BoxAPIError, self).__str__()}',
+            f'\nRequest: {self.request_info.print(self.data_sanitizer)}',
+            f'\nResponse: {self.response_info.print(self.data_sanitizer)}',
+        ])

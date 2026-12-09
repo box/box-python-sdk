@@ -49,14 +49,12 @@ def test_add_member(
     new_group_membership = test_group.add_member(
         mock_user, role, configurable_permissions={'can_run_reports': True}
     )
-    data = json.dumps(
-        {
-            'user': {'id': mock_user.object_id},
-            'group': {'id': test_group.object_id},
-            'role': role,
-            'configurable_permissions': {'can_run_reports': True},
-        }
-    )
+    data = json.dumps({
+        'user': {'id': mock_user.object_id},
+        'group': {'id': test_group.object_id},
+        'role': role,
+        'configurable_permissions': {'can_run_reports': True},
+    })
     mock_box_session.post.assert_called_once_with(expected_url, data=data)
     assert isinstance(new_group_membership, GroupMembership)
 
@@ -67,13 +65,11 @@ def test_add_member_default_permission(
     expected_url = f'{API.BASE_API_URL}/group_memberships'
     mock_box_session.post.return_value = mock_add_member_response
     new_group_membership = test_group.add_member(mock_user, 'member')
-    data = json.dumps(
-        {
-            'user': {'id': mock_user.object_id},
-            'group': {'id': test_group.object_id},
-            'role': 'member',
-        }
-    )
+    data = json.dumps({
+        'user': {'id': mock_user.object_id},
+        'group': {'id': test_group.object_id},
+        'role': 'member',
+    })
     mock_box_session.post.assert_called_once_with(expected_url, data=data)
     assert isinstance(new_group_membership, GroupMembership)
 
@@ -86,14 +82,12 @@ def test_add_member_none_permission(
     new_group_membership = test_group.add_member(
         mock_user, 'member', configurable_permissions=None
     )
-    data = json.dumps(
-        {
-            'user': {'id': mock_user.object_id},
-            'group': {'id': test_group.object_id},
-            'role': 'member',
-            'configurable_permissions': None,
-        }
-    )
+    data = json.dumps({
+        'user': {'id': mock_user.object_id},
+        'group': {'id': test_group.object_id},
+        'role': 'member',
+        'configurable_permissions': None,
+    })
     mock_box_session.post.assert_called_once_with(expected_url, data=data)
     assert isinstance(new_group_membership, GroupMembership)
 

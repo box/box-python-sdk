@@ -213,14 +213,12 @@ class BoxNetworkClient(NetworkClient):
             if part.data is not None:
                 fields.append((part.part_name, None, sd_to_json(part.data), None))
             elif part.file_stream is not None:
-                fields.append(
-                    (
-                        part.part_name,
-                        part.file_name or '',
-                        part.file_stream,
-                        part.content_type,
-                    )
-                )
+                fields.append((
+                    part.part_name,
+                    part.file_name or '',
+                    part.file_stream,
+                    part.content_type,
+                ))
             else:
                 raise BoxSDKError(
                     message=f'Multipart part "{part.part_name}" has neither data nor file_stream'

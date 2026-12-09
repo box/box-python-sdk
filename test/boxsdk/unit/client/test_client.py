@@ -548,12 +548,10 @@ def test_users_returns_correct_with_default_values(
         'limit': 100,
         'offset': 0,
         'total_count': 1,
-        'entries': [
-            {
-                'type': 'user',
-                'id': '12345',
-            }
-        ],
+        'entries': [{
+            'type': 'user',
+            'id': '12345',
+        }],
     }
     users = mock_client.users()
     user = users.next()
@@ -622,16 +620,14 @@ def test_create_group_returns_the_correct_group_object(
     # pylint:disable=redefined-outer-name
     expected_url = f'{API.BASE_API_URL}/groups'
     test_group_name = 'test_group_name'
-    value = json.dumps(
-        {
-            'name': test_group_name,
-            'provenance': 'Example',
-            'external_sync_identifier': 'Example-User',
-            'description': 'Description of group',
-            'invitability_level': 'admins_and_members',
-            'member_viewability_level': 'admins_only',
-        }
-    )
+    value = json.dumps({
+        'name': test_group_name,
+        'provenance': 'Example',
+        'external_sync_identifier': 'Example-User',
+        'description': 'Description of group',
+        'invitability_level': 'admins_and_members',
+        'member_viewability_level': 'admins_only',
+    })
     mock_box_session.post.return_value = create_group_response
     new_group = mock_client.create_group(
         name=test_group_name,
@@ -862,13 +858,11 @@ def test_create_terms_of_service(mock_client, mock_box_session):
     test_text = 'This is a test text'
     test_tos_type = 'external'
     test_status = 'enabled'
-    value = json.dumps(
-        {
-            'status': 'enabled',
-            'tos_type': 'external',
-            'text': 'This is a test text',
-        }
-    )
+    value = json.dumps({
+        'status': 'enabled',
+        'tos_type': 'external',
+        'text': 'This is a test text',
+    })
     mock_box_session.post.return_value.json.return_value = {
         'type': 'terms_of_service',
         'id': '12345',
@@ -1656,22 +1650,20 @@ def test_download_zip(mock_client, mock_box_session, mock_content_response):
         ),
         'status_url': 'https://api.box.com/2.0/zip_downloads/124hfiowk3fa8kmrwh/status',
         'expires_at': '2018-04-25T11:00:18-07:00',
-        'name_conflicts': [
-            [
-                {
-                    'id': '100',
-                    'type': 'file',
-                    'original_name': 'salary.pdf',
-                    'download_name': 'aqc823.pdf',
-                },
-                {
-                    'id': '200',
-                    'type': 'file',
-                    'original_name': 'salary.pdf',
-                    'download_name': 'aci23s.pdf',
-                },
-            ]
-        ],
+        'name_conflicts': [[
+            {
+                'id': '100',
+                'type': 'file',
+                'original_name': 'salary.pdf',
+                'download_name': 'aqc823.pdf',
+            },
+            {
+                'id': '200',
+                'type': 'file',
+                'original_name': 'salary.pdf',
+                'download_name': 'aci23s.pdf',
+            },
+        ]],
     }
 
     mock_box_session.get.side_effect = [mock_content_response, status_response_mock]
@@ -1719,58 +1711,50 @@ def mock_sign_request_response():
             'name': 'Contracts',
             'sequence_id': '3',
         },
-        'prefill_tags': [
-            {
+        'prefill_tags': [{
+            'document_tag_id': '1234',
+            'text_value': 'text',
+            'checkbox_value': 'true',
+            'date_value': '2021-04-26T08:12:13.982Z',
+        }],
+        'prepare_url': 'https://prepareurl.com',
+        'sign_files': {
+            'files': [{
+                'id': '12345',
+                'etag': '1',
+                'type': 'file',
+                'sequence_id': '3',
+                'name': 'Contract.pdf',
+                'sha1': '85136C79CBF9FE36BB9D05D0639C70C265C18D37',
+                'file_version': {
+                    'id': '12345',
+                    'type': 'file_version',
+                    'sha1': '134b65991ed521fcfe4724b7d814ab8ded5185dc',
+                },
+            }],
+            'is_ready_for_download': 'true',
+        },
+        'signers': [{
+            'email': 'example@gmail.com',
+            'role': 'signer',
+            'is_in_person': 'true',
+            'order': '2',
+            'embed_url_external_user_id': '1234',
+            'has_viewed_document': 'true',
+            'signer_decision': {
+                'type': 'signed',
+                'finalized_at': '2021-04-26T08:12:13.982Z',
+            },
+            'inputs': [{
                 'document_tag_id': '1234',
                 'text_value': 'text',
                 'checkbox_value': 'true',
                 'date_value': '2021-04-26T08:12:13.982Z',
-            }
-        ],
-        'prepare_url': 'https://prepareurl.com',
-        'sign_files': {
-            'files': [
-                {
-                    'id': '12345',
-                    'etag': '1',
-                    'type': 'file',
-                    'sequence_id': '3',
-                    'name': 'Contract.pdf',
-                    'sha1': '85136C79CBF9FE36BB9D05D0639C70C265C18D37',
-                    'file_version': {
-                        'id': '12345',
-                        'type': 'file_version',
-                        'sha1': '134b65991ed521fcfe4724b7d814ab8ded5185dc',
-                    },
-                }
-            ],
-            'is_ready_for_download': 'true',
-        },
-        'signers': [
-            {
-                'email': 'example@gmail.com',
-                'role': 'signer',
-                'is_in_person': 'true',
-                'order': '2',
-                'embed_url_external_user_id': '1234',
-                'has_viewed_document': 'true',
-                'signer_decision': {
-                    'type': 'signed',
-                    'finalized_at': '2021-04-26T08:12:13.982Z',
-                },
-                'inputs': [
-                    {
-                        'document_tag_id': '1234',
-                        'text_value': 'text',
-                        'checkbox_value': 'true',
-                        'date_value': '2021-04-26T08:12:13.982Z',
-                        'type': 'text',
-                        'page_index': '4',
-                    }
-                ],
-                'embed_url': 'https://example.com',
-            }
-        ],
+                'type': 'text',
+                'page_index': '4',
+            }],
+            'embed_url': 'https://example.com',
+        }],
         'signing_log': {
             'id': '12345',
             'type': 'file',
@@ -1784,21 +1768,19 @@ def mock_sign_request_response():
             'sequence_id': '3',
             'sha1': '85136C79CBF9FE36BB9D05D0639C70C265C18D37',
         },
-        'source_files': [
-            {
+        'source_files': [{
+            'id': '12345',
+            'etag': '1',
+            'type': 'file',
+            'sequence_id': '3',
+            'name': 'Contract.pdf',
+            'sha1': '85136C79CBF9FE36BB9D05D0639C70C265C18D37',
+            'file_version': {
                 'id': '12345',
-                'etag': '1',
-                'type': 'file',
-                'sequence_id': '3',
-                'name': 'Contract.pdf',
-                'sha1': '85136C79CBF9FE36BB9D05D0639C70C265C18D37',
-                'file_version': {
-                    'id': '12345',
-                    'type': 'file_version',
-                    'sha1': '134b65991ed521fcfe4724b7d814ab8ded5185dc',
-                },
-            }
-        ],
+                'type': 'file_version',
+                'sha1': '134b65991ed521fcfe4724b7d814ab8ded5185dc',
+            },
+        }],
         'status': 'converting',
         'template_id': '123075213-af2c8822-3ef2-4952-8557-52d69c2fe9cb',
     }
@@ -1823,20 +1805,18 @@ def mock_sign_template_response():
             "name": "My Sign Requests",
         },
         "auto_expire_days": "null",
-        "source_files": [
-            {
+        "source_files": [{
+            "id": "123456",
+            "etag": "0",
+            "type": "file",
+            "sequence_id": "0",
+            "sha1": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "file_version": {
                 "id": "123456",
-                "etag": "0",
-                "type": "file",
-                "sequence_id": "0",
+                "type": "file_version",
                 "sha1": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                "file_version": {
-                    "id": "123456",
-                    "type": "file_version",
-                    "sha1": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                },
-            }
-        ],
+            },
+        }],
         "are_email_settings_locked": "false",
         "are_fields_locked": "false",
         "are_files_locked": "false",
@@ -1859,31 +1839,29 @@ def mock_sign_template_response():
                 "role": "signer",
                 "is_in_person": "false",
                 "order": 1,
-                "inputs": [
-                    {
-                        "document_tag_id": None,
-                        "id": "0260f921-3b52-477f-ae74-0b0b0b0b0b0b",
-                        "type": "signature",
-                        "text_value": None,
-                        "is_required": True,
-                        "coordinates": {
-                            "x": 0.27038464059712,
-                            "y": 0.10051756244533624,
-                        },
-                        "dimensions": {
-                            "width": 0.23570031566618235,
-                            "height": 0.04781003891921971,
-                        },
-                        "date_value": None,
-                        "page_index": 0,
-                        "checkbox_value": None,
-                        "document_id": "2fdf9003-d798-40ee-be7f-0b0b0b0b0b0b",
-                        "content_type": "signature",
-                        "dropdown_choices": None,
-                        "group_id": None,
-                        "label": None,
-                    }
-                ],
+                "inputs": [{
+                    "document_tag_id": None,
+                    "id": "0260f921-3b52-477f-ae74-0b0b0b0b0b0b",
+                    "type": "signature",
+                    "text_value": None,
+                    "is_required": True,
+                    "coordinates": {
+                        "x": 0.27038464059712,
+                        "y": 0.10051756244533624,
+                    },
+                    "dimensions": {
+                        "width": 0.23570031566618235,
+                        "height": 0.04781003891921971,
+                    },
+                    "date_value": None,
+                    "page_index": 0,
+                    "checkbox_value": None,
+                    "document_id": "2fdf9003-d798-40ee-be7f-0b0b0b0b0b0b",
+                    "content_type": "signature",
+                    "dropdown_choices": None,
+                    "group_id": None,
+                    "label": None,
+                }],
             },
         ],
         "ready_sign_link": None,
@@ -1973,19 +1951,17 @@ def test_create_sign_request(mock_client, mock_box_session, mock_sign_request_re
     signers = [signer]
     parent_folder_id = '12345'
 
-    data = json.dumps(
-        {
-            'signers': [{'email': signer['email']}],
-            'source_files': [
-                {'id': source_file['id'], 'type': source_file['type']},
-                {'id': source_file2['id'], 'type': source_file2['type']},
-            ],
-            'parent_folder': {'id': parent_folder_id, 'type': 'folder'},
-            'redirect_url': redirect_url,
-            'declined_redirect_url': declined_redirect_url,
-            'template_id': template_id,
-        }
-    )
+    data = json.dumps({
+        'signers': [{'email': signer['email']}],
+        'source_files': [
+            {'id': source_file['id'], 'type': source_file['type']},
+            {'id': source_file2['id'], 'type': source_file2['type']},
+        ],
+        'parent_folder': {'id': parent_folder_id, 'type': 'folder'},
+        'redirect_url': redirect_url,
+        'declined_redirect_url': declined_redirect_url,
+        'template_id': template_id,
+    })
     mock_box_session.post.return_value.json.return_value = mock_sign_request_response
 
     new_sign_request = mock_client.create_sign_request(
@@ -2018,14 +1994,12 @@ def test_create_sign_request_v2(
     signer = {'email': 'example@gmail.com'}
     signers = [signer]
 
-    data = json.dumps(
-        {
-            'signers': [{'email': signer['email']}],
-            'redirect_url': redirect_url,
-            'declined_redirect_url': declined_redirect_url,
-            'template_id': template_id,
-        }
-    )
+    data = json.dumps({
+        'signers': [{'email': signer['email']}],
+        'redirect_url': redirect_url,
+        'declined_redirect_url': declined_redirect_url,
+        'template_id': template_id,
+    })
     mock_box_session.post.return_value.json.return_value = mock_sign_request_response
 
     new_sign_request = mock_client.create_sign_request_v2(
@@ -2122,17 +2096,15 @@ def test_send_ai_question(mock_client, mock_box_session, mock_ai_question_respon
 
     mock_box_session.post.assert_called_once_with(
         expected_url,
-        data=json.dumps(
-            {
-                'items': items,
-                'prompt': question,
-                'mode': mode,
-                'ai_agent': {
-                    'type': 'ai_agent_ask',
-                    'basic_text_multi': {'model': 'openai__gpt_3_5_turbo'},
-                },
-            }
-        ),
+        data=json.dumps({
+            'items': items,
+            'prompt': question,
+            'mode': mode,
+            'ai_agent': {
+                'type': 'ai_agent_ask',
+                'basic_text_multi': {'model': 'openai__gpt_3_5_turbo'},
+            },
+        }),
     )
     assert (
         answer['answer']
@@ -2176,16 +2148,12 @@ def test_send_ai_text_gen(mock_client, mock_box_session, mock_ai_question_respon
 
     mock_box_session.post.assert_called_once_with(
         expected_url,
-        data=json.dumps(
-            {
-                'dialogue_history': dialogue_history,
-                'items': items,
-                'prompt': (
-                    "Write an email to a client about the importance of public APIs."
-                ),
-                'ai_agent': ai_agent,
-            }
-        ),
+        data=json.dumps({
+            'dialogue_history': dialogue_history,
+            'items': items,
+            'prompt': "Write an email to a client about the importance of public APIs.",
+            'ai_agent': ai_agent,
+        }),
     )
     assert (
         answer['answer']

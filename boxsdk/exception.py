@@ -66,18 +66,16 @@ class BoxAPIException(BoxException):
     network_response: 'NetworkResponse' = attr.ib(default=None, repr=False)
 
     def __str__(self):
-        return '\n'.join(
-            (
-                f'Message: {self.message}',
-                f'Status: {self.status}',
-                f'Code: {self.code}',
-                f'Request ID: {self.request_id}',
-                f'Headers: {sanitize_dictionary(self.headers)}',
-                f'URL: {self.url}',
-                f'Method: {self.method}',
-                f'Context Info: {self.context_info}',
-            )
-        )
+        return '\n'.join((
+            f'Message: {self.message}',
+            f'Status: {self.status}',
+            f'Code: {self.code}',
+            f'Request ID: {self.request_id}',
+            f'Headers: {sanitize_dictionary(self.headers)}',
+            f'URL: {self.url}',
+            f'Method: {self.method}',
+            f'Context Info: {self.context_info}',
+        ))
 
 
 @attr.s(repr=True, slots=True, frozen=True)

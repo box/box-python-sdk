@@ -8,17 +8,11 @@ from box_sdk_gen.schemas.user_full import UserFull
 
 from box_sdk_gen.schemas.terms_of_service_user_status import TermsOfServiceUserStatus
 
-from box_sdk_gen.managers.terms_of_service_user_statuses import (
-    CreateTermsOfServiceStatusForUserTos,
-)
+from box_sdk_gen.managers.terms_of_service_user_statuses import CreateTermsOfServiceStatusForUserTos
 
-from box_sdk_gen.managers.terms_of_service_user_statuses import (
-    CreateTermsOfServiceStatusForUserUser,
-)
+from box_sdk_gen.managers.terms_of_service_user_statuses import CreateTermsOfServiceStatusForUserUser
 
-from box_sdk_gen.schemas.terms_of_service_user_statuses import (
-    TermsOfServiceUserStatuses,
-)
+from box_sdk_gen.schemas.terms_of_service_user_statuses import TermsOfServiceUserStatuses
 
 from test.box_sdk_gen.test.commons import get_default_client_with_user_subject
 

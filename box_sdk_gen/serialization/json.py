@@ -82,12 +82,10 @@ def sanitized_value() -> str:
 def sanitize_form_encoded_body_from_string(
     body: str, keys_to_sanitize: Dict[str, str]
 ) -> str:
-    return '&'.join(
-        [
-            _sanitize_form_encoded_parameter(parameter, keys_to_sanitize)
-            for parameter in body.split('&')
-        ]
-    )
+    return '&'.join([
+        _sanitize_form_encoded_parameter(parameter, keys_to_sanitize)
+        for parameter in body.split('&')
+    ])
 
 
 def _sanitize_form_encoded_parameter(

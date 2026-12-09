@@ -2,17 +2,11 @@ from typing import Optional
 
 from box_sdk_gen.internal.base_object import BaseObject
 
-from box_sdk_gen.schemas.integration_mapping_partner_item_slack import (
-    IntegrationMappingPartnerItemSlack,
-)
+from box_sdk_gen.schemas.integration_mapping_partner_item_slack import IntegrationMappingPartnerItemSlack
 
-from box_sdk_gen.schemas.integration_mapping_box_item_slack import (
-    IntegrationMappingBoxItemSlack,
-)
+from box_sdk_gen.schemas.integration_mapping_box_item_slack import IntegrationMappingBoxItemSlack
 
-from box_sdk_gen.schemas.integration_mapping_slack_options import (
-    IntegrationMappingSlackOptions,
-)
+from box_sdk_gen.schemas.integration_mapping_slack_options import IntegrationMappingSlackOptions
 
 from box_sdk_gen.box.errors import BoxSDKError
 

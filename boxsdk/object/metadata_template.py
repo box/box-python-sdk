@@ -26,15 +26,13 @@ class MetadataTemplateUpdate:
         :param option_key:
             The option to add
         """
-        self.add_operation(
-            {
-                'op': 'addEnumOption',
-                'fieldKey': field_key,
-                'data': {
-                    'key': option_key,
-                },
-            }
-        )
+        self.add_operation({
+            'op': 'addEnumOption',
+            'fieldKey': field_key,
+            'data': {
+                'key': option_key,
+            },
+        })
 
     def add_field(self, field: 'MetadataField') -> None:
         """
@@ -43,12 +41,10 @@ class MetadataTemplateUpdate:
         :param field:
             The new field to add
         """
-        self.add_operation(
-            {
-                'op': 'addField',
-                'data': field.json(),
-            }
-        )
+        self.add_operation({
+            'op': 'addField',
+            'data': field.json(),
+        })
 
     def edit_template(self, data: dict) -> None:
         """
@@ -57,12 +53,10 @@ class MetadataTemplateUpdate:
         :param data:
             The properties to modify
         """
-        self.add_operation(
-            {
-                'op': 'editTemplate',
-                'data': data,
-            }
-        )
+        self.add_operation({
+            'op': 'editTemplate',
+            'data': data,
+        })
 
     def reorder_enum_options(self, field_key: str, option_keys: List[str]) -> None:
         """
@@ -73,13 +67,11 @@ class MetadataTemplateUpdate:
         :param option_keys:
             The option keys in the desired order
         """
-        self.add_operation(
-            {
-                'op': 'reorderEnumOptions',
-                'fieldKey': field_key,
-                'enumOptionKeys': option_keys,
-            }
-        )
+        self.add_operation({
+            'op': 'reorderEnumOptions',
+            'fieldKey': field_key,
+            'enumOptionKeys': option_keys,
+        })
 
     def reorder_fields(self, field_keys: List[str]) -> None:
         """
@@ -88,12 +80,10 @@ class MetadataTemplateUpdate:
         :param field_keys:
             The field keys in the desired order
         """
-        self.add_operation(
-            {
-                'op': 'reorderFields',
-                'fieldKeys': field_keys,
-            }
-        )
+        self.add_operation({
+            'op': 'reorderFields',
+            'fieldKeys': field_keys,
+        })
 
     def edit_field(self, field_key: str, field: 'MetadataField') -> None:
         """
@@ -104,13 +94,11 @@ class MetadataTemplateUpdate:
         :param field:
             The updated field values
         """
-        self.add_operation(
-            {
-                'op': 'editField',
-                'fieldKey': field_key,
-                'data': field.json(),
-            }
-        )
+        self.add_operation({
+            'op': 'editField',
+            'fieldKey': field_key,
+            'data': field.json(),
+        })
 
     def edit_enum_option_key(
         self, field_key: str, old_option_key: str, new_option_key: str
@@ -125,16 +113,14 @@ class MetadataTemplateUpdate:
         :param new_option_key:
             The new option key
         """
-        self.add_operation(
-            {
-                'op': 'editEnumOption',
-                'fieldKey': field_key,
-                'enumOptionKey': old_option_key,
-                'data': {
-                    'key': new_option_key,
-                },
-            }
-        )
+        self.add_operation({
+            'op': 'editEnumOption',
+            'fieldKey': field_key,
+            'enumOptionKey': old_option_key,
+            'data': {
+                'key': new_option_key,
+            },
+        })
 
     def remove_enum_option(self, field_key: str, option_key: str) -> None:
         """
@@ -145,13 +131,11 @@ class MetadataTemplateUpdate:
         :param option_key:
             The key of the enum option to remove
         """
-        self.add_operation(
-            {
-                'op': 'removeEnumOption',
-                'fieldKey': field_key,
-                'enumOptionKey': option_key,
-            }
-        )
+        self.add_operation({
+            'op': 'removeEnumOption',
+            'fieldKey': field_key,
+            'enumOptionKey': option_key,
+        })
 
     def remove_field(self, field_key: str) -> None:
         """
@@ -160,12 +144,10 @@ class MetadataTemplateUpdate:
         :param field_key:
             The key of the field to remove
         """
-        self.add_operation(
-            {
-                'op': 'removeField',
-                'fieldKey': field_key,
-            }
-        )
+        self.add_operation({
+            'op': 'removeField',
+            'fieldKey': field_key,
+        })
 
     def add_operation(self, operation: dict) -> None:
         """

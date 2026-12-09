@@ -18,35 +18,23 @@ from box_sdk_gen.networking.fetch_options import ResponseFormat
 
 from box_sdk_gen.schemas.v2025_r0.file_reference_v2025_r0 import FileReferenceV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.file_version_base_v2025_r0 import (
-    FileVersionBaseV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.file_version_base_v2025_r0 import FileVersionBaseV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.doc_gen_document_generation_data_v2025_r0 import (
-    DocGenDocumentGenerationDataV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.doc_gen_document_generation_data_v2025_r0 import DocGenDocumentGenerationDataV2025R0
 
 from box_sdk_gen.schemas.v2025_r0.doc_gen_job_v2025_r0 import DocGenJobV2025R0
 
 from box_sdk_gen.schemas.v2025_r0.client_error_v2025_r0 import ClientErrorV2025R0
 
-from box_sdk_gen.parameters.v2025_r0.box_version_header_v2025_r0 import (
-    BoxVersionHeaderV2025R0,
-)
+from box_sdk_gen.parameters.v2025_r0.box_version_header_v2025_r0 import BoxVersionHeaderV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.doc_gen_jobs_full_v2025_r0 import (
-    DocGenJobsFullV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.doc_gen_jobs_full_v2025_r0 import DocGenJobsFullV2025R0
 
 from box_sdk_gen.schemas.v2025_r0.doc_gen_jobs_v2025_r0 import DocGenJobsV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.doc_gen_batch_base_v2025_r0 import (
-    DocGenBatchBaseV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.doc_gen_batch_base_v2025_r0 import DocGenBatchBaseV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.doc_gen_batch_create_request_v2025_r0 import (
-    DocGenBatchCreateRequestV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.doc_gen_batch_create_request_v2025_r0 import DocGenBatchCreateRequestV2025R0
 
 from box_sdk_gen.box.errors import BoxSDKError
 
@@ -130,13 +118,11 @@ class DocgenManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/docgen_jobs/',
-                        to_string(job_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/docgen_jobs/',
+                    to_string(job_id),
+                ]),
                 method='GET',
                 headers=headers_map,
                 response_format=ResponseFormat.JSON,
@@ -227,13 +213,11 @@ class DocgenManager:
         )
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/docgen_batch_jobs/',
-                        to_string(batch_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/docgen_batch_jobs/',
+                    to_string(batch_id),
+                ]),
                 method='GET',
                 params=query_params_map,
                 headers=headers_map,

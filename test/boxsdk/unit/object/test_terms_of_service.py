@@ -58,19 +58,17 @@ def test_accept_terms_of_service(
     # pylint:disable=redefined-outer-name
     expected_url = f"{API.BASE_API_URL}/terms_of_service_user_statuses"
     created_at = '2016-05-18T17:38:03-07:00'
-    value = json.dumps(
-        {
-            'tos': {
-                'type': 'terms_of_service',
-                'id': test_terms_of_service.object_id,
-            },
-            'is_accepted': True,
-            'user': {
-                'type': mock_user.object_type,
-                'id': mock_user.object_id,
-            },
-        }
-    )
+    value = json.dumps({
+        'tos': {
+            'type': 'terms_of_service',
+            'id': test_terms_of_service.object_id,
+        },
+        'is_accepted': True,
+        'user': {
+            'type': mock_user.object_type,
+            'id': mock_user.object_id,
+        },
+    })
     mock_box_session.post.return_value.json.return_value = {
         'type': 'terms_of_service_user_status',
         'id': test_terms_of_service_user_status.object_id,
@@ -99,19 +97,17 @@ def test_reject_terms_of_service(
     # pylint:disable=redefined-outer-name
     expected_url = f"{API.BASE_API_URL}/terms_of_service_user_statuses"
     created_at = '2016-05-18T17:38:03-07:00'
-    value = json.dumps(
-        {
-            'tos': {
-                'type': 'terms_of_service',
-                'id': test_terms_of_service.object_id,
-            },
-            'is_accepted': False,
-            'user': {
-                'type': mock_user.object_type,
-                'id': mock_user.object_id,
-            },
-        }
-    )
+    value = json.dumps({
+        'tos': {
+            'type': 'terms_of_service',
+            'id': test_terms_of_service.object_id,
+        },
+        'is_accepted': False,
+        'user': {
+            'type': mock_user.object_type,
+            'id': mock_user.object_id,
+        },
+    })
     mock_box_session.post.return_value.json.return_value = {
         'type': 'terms_of_service_user_status',
         'id': test_terms_of_service_user_status.object_id,
@@ -179,19 +175,17 @@ def test_get_empty_user_status(test_terms_of_service, mock_user, mock_box_sessio
 def test_set_user_status(test_terms_of_service, mock_user, mock_box_session):
     expected_post_url = f"{API.BASE_API_URL}/terms_of_service_user_statuses"
     expected_put_url = f"{API.BASE_API_URL}/terms_of_service_user_statuses/{test_terms_of_service.object_id}"
-    post_value = json.dumps(
-        {
-            'tos': {
-                'type': test_terms_of_service.object_type,
-                'id': test_terms_of_service.object_id,
-            },
-            'is_accepted': True,
-            'user': {
-                'type': mock_user.object_type,
-                'id': mock_user.object_id,
-            },
-        }
-    )
+    post_value = json.dumps({
+        'tos': {
+            'type': test_terms_of_service.object_type,
+            'id': test_terms_of_service.object_id,
+        },
+        'is_accepted': True,
+        'user': {
+            'type': mock_user.object_type,
+            'id': mock_user.object_id,
+        },
+    })
     put_value = json.dumps({'is_accepted': True})
     mock_box_session.post.side_effect = [
         BoxAPIException(status=409, message="Conflict")

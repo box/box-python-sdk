@@ -6,13 +6,9 @@ from typing import Dict
 
 from box_sdk_gen.internal.base_object import BaseObject
 
-from box_sdk_gen.schemas.metadata_field_filter_float_range import (
-    MetadataFieldFilterFloatRange,
-)
+from box_sdk_gen.schemas.metadata_field_filter_float_range import MetadataFieldFilterFloatRange
 
-from box_sdk_gen.schemas.metadata_field_filter_date_range import (
-    MetadataFieldFilterDateRange,
-)
+from box_sdk_gen.schemas.metadata_field_filter_date_range import MetadataFieldFilterDateRange
 
 from box_sdk_gen.schemas.metadata_filter_value import MetadataFilterValue
 

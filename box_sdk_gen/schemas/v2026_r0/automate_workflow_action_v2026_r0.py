@@ -6,9 +6,7 @@ from box_sdk_gen.internal.base_object import BaseObject
 
 from box_sdk_gen.schemas.v2026_r0.user_mini_v2026_r0 import UserMiniV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.automate_workflow_reference_v2026_r0 import (
-    AutomateWorkflowReferenceV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.automate_workflow_reference_v2026_r0 import AutomateWorkflowReferenceV2026R0
 
 from box_sdk_gen.box.errors import BoxSDKError
 

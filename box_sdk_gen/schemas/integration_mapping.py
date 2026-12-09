@@ -6,15 +6,11 @@ from box_sdk_gen.schemas.integration_mapping_base import IntegrationMappingBaseT
 
 from box_sdk_gen.schemas.integration_mapping_base import IntegrationMappingBase
 
-from box_sdk_gen.schemas.integration_mapping_slack_options import (
-    IntegrationMappingSlackOptions,
-)
+from box_sdk_gen.schemas.integration_mapping_slack_options import IntegrationMappingSlackOptions
 
 from box_sdk_gen.schemas.user_integration_mappings import UserIntegrationMappings
 
-from box_sdk_gen.schemas.integration_mapping_partner_item_slack import (
-    IntegrationMappingPartnerItemSlack,
-)
+from box_sdk_gen.schemas.integration_mapping_partner_item_slack import IntegrationMappingPartnerItemSlack
 
 from box_sdk_gen.schemas.folder_mini import FolderMini
 

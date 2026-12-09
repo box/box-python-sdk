@@ -10,9 +10,7 @@ from box_sdk_gen.schemas.watermark import Watermark
 
 from box_sdk_gen.managers.folder_watermarks import UpdateFolderWatermarkWatermark
 
-from box_sdk_gen.managers.folder_watermarks import (
-    UpdateFolderWatermarkWatermarkImprintField,
-)
+from box_sdk_gen.managers.folder_watermarks import UpdateFolderWatermarkWatermarkImprintField
 
 from box_sdk_gen.internal.utils import get_uuid
 

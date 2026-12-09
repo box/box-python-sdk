@@ -276,7 +276,7 @@ client.folders.copy_folder(folder_origin.id, CopyFolderParent(id='0'), name=copi
 - folder_id `str`
   - The unique identifier of the folder to copy. The ID for any folder can be determined by visiting this folder in the web application and copying the ID from the URL. For example, for the URL `https://*.app.box.com/folder/123` the `folder_id` is `123`. The root folder with the ID `0` can not be copied. Example: "0"
 - name `Optional[str]`
-  - An optional new name for the copied folder. There are some restrictions to the file name. Names containing non-printable ASCII characters, forward and backward slashes (`/`, `\`), as well as names with trailing spaces are prohibited. Additionally, the names `.` and `..` are not allowed either.
+  - An optional new name for the copied folder. There are some restrictions to the folder name. Forward and backward slashes (`/`, `\`) are automatically sanitized. For example, a forward slash is replaced with an underscore (`_`). Names containing non-printable ASCII characters, as well as names with trailing spaces, are prohibited. Additionally, the names `.` and `..` are not allowed either.
 - parent `CopyFolderParent`
   - The destination folder to copy the folder to.
 - fields `Optional[List[str]]`

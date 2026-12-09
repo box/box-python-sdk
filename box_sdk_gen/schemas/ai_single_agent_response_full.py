@@ -16,13 +16,9 @@ from box_sdk_gen.schemas.ai_single_agent_response import AiSingleAgentResponse
 
 from box_sdk_gen.schemas.ai_studio_agent_ask_response import AiStudioAgentAskResponse
 
-from box_sdk_gen.schemas.ai_studio_agent_text_gen_response import (
-    AiStudioAgentTextGenResponse,
-)
+from box_sdk_gen.schemas.ai_studio_agent_text_gen_response import AiStudioAgentTextGenResponse
 
-from box_sdk_gen.schemas.ai_studio_agent_extract_response import (
-    AiStudioAgentExtractResponse,
-)
+from box_sdk_gen.schemas.ai_studio_agent_extract_response import AiStudioAgentExtractResponse
 
 from box_sdk_gen.box.errors import BoxSDKError
 

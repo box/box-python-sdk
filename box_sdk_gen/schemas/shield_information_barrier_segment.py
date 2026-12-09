@@ -4,9 +4,7 @@ from typing import Optional
 
 from box_sdk_gen.internal.base_object import BaseObject
 
-from box_sdk_gen.schemas.shield_information_barrier_base import (
-    ShieldInformationBarrierBase,
-)
+from box_sdk_gen.schemas.shield_information_barrier_base import ShieldInformationBarrierBase
 
 from box_sdk_gen.schemas.user_base import UserBase
 

@@ -2,9 +2,7 @@ from typing import Optional
 
 from box_sdk_gen.schemas.v2025_r0.file_reference_v2025_r0 import FileReferenceV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.doc_gen_template_base_v2025_r0 import (
-    DocGenTemplateBaseV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.doc_gen_template_base_v2025_r0 import DocGenTemplateBaseV2025R0
 
 from box_sdk_gen.box.errors import BoxSDKError
 

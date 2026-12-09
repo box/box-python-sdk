@@ -22,9 +22,7 @@ from box_sdk_gen.schemas.client_error import ClientError
 
 from box_sdk_gen.schemas.legal_hold_policy_assignment import LegalHoldPolicyAssignment
 
-from box_sdk_gen.schemas.legal_hold_policy_assignment_filter_field import (
-    LegalHoldPolicyAssignmentFilterField,
-)
+from box_sdk_gen.schemas.legal_hold_policy_assignment_filter_field import LegalHoldPolicyAssignmentFilterField
 
 from box_sdk_gen.schemas.files_on_hold import FilesOnHold
 
@@ -149,25 +147,21 @@ class LegalHoldPolicyAssignmentsManager:
         """
         if extra_headers is None:
             extra_headers = {}
-        query_params_map: Dict[str, str] = prepare_params(
-            {
-                'policy_id': to_string(policy_id),
-                'assign_to_type': to_string(assign_to_type),
-                'assign_to_id': to_string(assign_to_id),
-                'marker': to_string(marker),
-                'limit': to_string(limit),
-                'fields': to_string(fields),
-            }
-        )
+        query_params_map: Dict[str, str] = prepare_params({
+            'policy_id': to_string(policy_id),
+            'assign_to_type': to_string(assign_to_type),
+            'assign_to_id': to_string(assign_to_id),
+            'marker': to_string(marker),
+            'limit': to_string(limit),
+            'fields': to_string(fields),
+        })
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/legal_hold_policy_assignments',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/legal_hold_policy_assignments',
+                ]),
                 method='GET',
                 params=query_params_map,
                 headers=headers_map,
@@ -207,12 +201,10 @@ class LegalHoldPolicyAssignmentsManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/legal_hold_policy_assignments',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/legal_hold_policy_assignments',
+                ]),
                 method='POST',
                 headers=headers_map,
                 data=serialize(request_body),
@@ -243,13 +235,11 @@ class LegalHoldPolicyAssignmentsManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/legal_hold_policy_assignments/',
-                        to_string(legal_hold_policy_assignment_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/legal_hold_policy_assignments/',
+                    to_string(legal_hold_policy_assignment_id),
+                ]),
                 method='GET',
                 headers=headers_map,
                 response_format=ResponseFormat.JSON,
@@ -284,13 +274,11 @@ class LegalHoldPolicyAssignmentsManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/legal_hold_policy_assignments/',
-                        to_string(legal_hold_policy_assignment_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/legal_hold_policy_assignments/',
+                    to_string(legal_hold_policy_assignment_id),
+                ]),
                 method='DELETE',
                 headers=headers_map,
                 response_format=ResponseFormat.NO_CONTENT,
@@ -378,24 +366,20 @@ class LegalHoldPolicyAssignmentsManager:
         """
         if extra_headers is None:
             extra_headers = {}
-        query_params_map: Dict[str, str] = prepare_params(
-            {
-                'marker': to_string(marker),
-                'limit': to_string(limit),
-                'fields': to_string(fields),
-            }
-        )
+        query_params_map: Dict[str, str] = prepare_params({
+            'marker': to_string(marker),
+            'limit': to_string(limit),
+            'fields': to_string(fields),
+        })
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/legal_hold_policy_assignments/',
-                        to_string(legal_hold_policy_assignment_id),
-                        '/files_on_hold',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/legal_hold_policy_assignments/',
+                    to_string(legal_hold_policy_assignment_id),
+                    '/files_on_hold',
+                ]),
                 method='GET',
                 params=query_params_map,
                 headers=headers_map,

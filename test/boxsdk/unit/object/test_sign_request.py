@@ -27,58 +27,50 @@ def mock_sign_request_response():
             'name': 'Contracts',
             'sequence_id': '3',
         },
-        'prefill_tags': [
-            {
+        'prefill_tags': [{
+            'document_tag_id': '1234',
+            'text_value': 'text',
+            'checkbox_value': 'true',
+            'date_value': '2021-04-26T08:12:13.982Z',
+        }],
+        'prepare_url': 'https://prepareurl.com',
+        'sign_files': {
+            'files': [{
+                'id': '12345',
+                'etag': '1',
+                'type': 'file',
+                'sequence_id': '3',
+                'name': 'Contract.pdf',
+                'sha1': '85136C79CBF9FE36BB9D05D0639C70C265C18D37',
+                'file_version': {
+                    'id': '12345',
+                    'type': 'file_version',
+                    'sha1': '134b65991ed521fcfe4724b7d814ab8ded5185dc',
+                },
+            }],
+            'is_ready_for_download': 'true',
+        },
+        'signers': [{
+            'email': 'example@gmail.com',
+            'role': 'signer',
+            'is_in_person': 'true',
+            'order': '2',
+            'embed_url_external_user_id': '1234',
+            'has_viewed_document': 'true',
+            'signer_decision': {
+                'type': 'signed',
+                'finalized_at': '2021-04-26T08:12:13.982Z',
+            },
+            'inputs': [{
                 'document_tag_id': '1234',
                 'text_value': 'text',
                 'checkbox_value': 'true',
                 'date_value': '2021-04-26T08:12:13.982Z',
-            }
-        ],
-        'prepare_url': 'https://prepareurl.com',
-        'sign_files': {
-            'files': [
-                {
-                    'id': '12345',
-                    'etag': '1',
-                    'type': 'file',
-                    'sequence_id': '3',
-                    'name': 'Contract.pdf',
-                    'sha1': '85136C79CBF9FE36BB9D05D0639C70C265C18D37',
-                    'file_version': {
-                        'id': '12345',
-                        'type': 'file_version',
-                        'sha1': '134b65991ed521fcfe4724b7d814ab8ded5185dc',
-                    },
-                }
-            ],
-            'is_ready_for_download': 'true',
-        },
-        'signers': [
-            {
-                'email': 'example@gmail.com',
-                'role': 'signer',
-                'is_in_person': 'true',
-                'order': '2',
-                'embed_url_external_user_id': '1234',
-                'has_viewed_document': 'true',
-                'signer_decision': {
-                    'type': 'signed',
-                    'finalized_at': '2021-04-26T08:12:13.982Z',
-                },
-                'inputs': [
-                    {
-                        'document_tag_id': '1234',
-                        'text_value': 'text',
-                        'checkbox_value': 'true',
-                        'date_value': '2021-04-26T08:12:13.982Z',
-                        'type': 'text',
-                        'page_index': '4',
-                    }
-                ],
-                'embed_url': 'https://example.com',
-            }
-        ],
+                'type': 'text',
+                'page_index': '4',
+            }],
+            'embed_url': 'https://example.com',
+        }],
         'signing_log': {
             'id': '12345',
             'type': 'file',
@@ -92,21 +84,19 @@ def mock_sign_request_response():
             'sequence_id': '3',
             'sha1': '85136C79CBF9FE36BB9D05D0639C70C265C18D37',
         },
-        'source_files': [
-            {
+        'source_files': [{
+            'id': '12345',
+            'etag': '1',
+            'type': 'file',
+            'sequence_id': '3',
+            'name': 'Contract.pdf',
+            'sha1': '85136C79CBF9FE36BB9D05D0639C70C265C18D37',
+            'file_version': {
                 'id': '12345',
-                'etag': '1',
-                'type': 'file',
-                'sequence_id': '3',
-                'name': 'Contract.pdf',
-                'sha1': '85136C79CBF9FE36BB9D05D0639C70C265C18D37',
-                'file_version': {
-                    'id': '12345',
-                    'type': 'file_version',
-                    'sha1': '134b65991ed521fcfe4724b7d814ab8ded5185dc',
-                },
-            }
-        ],
+                'type': 'file_version',
+                'sha1': '134b65991ed521fcfe4724b7d814ab8ded5185dc',
+            },
+        }],
         'status': 'cancelled',
         'template_id': '123075213-af2c8822-3ef2-4952-8557-52d69c2fe9cb',
     }

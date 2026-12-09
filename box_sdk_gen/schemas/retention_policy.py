@@ -10,17 +10,11 @@ from box_sdk_gen.schemas.retention_policy_base import RetentionPolicyBaseTypeFie
 
 from box_sdk_gen.schemas.retention_policy_base import RetentionPolicyBase
 
-from box_sdk_gen.schemas.retention_policy_mini import (
-    RetentionPolicyMiniDispositionActionField,
-)
+from box_sdk_gen.schemas.retention_policy_mini import RetentionPolicyMiniDispositionActionField
 
-from box_sdk_gen.schemas.retention_policy_max_extension_length_response import (
-    RetentionPolicyMaxExtensionLengthResponseEnum,
-)
+from box_sdk_gen.schemas.retention_policy_max_extension_length_response import RetentionPolicyMaxExtensionLengthResponseEnum
 
-from box_sdk_gen.schemas.retention_policy_max_extension_length_response import (
-    RetentionPolicyMaxExtensionLengthResponse,
-)
+from box_sdk_gen.schemas.retention_policy_max_extension_length_response import RetentionPolicyMaxExtensionLengthResponse
 
 from box_sdk_gen.schemas.retention_policy_mini import RetentionPolicyMini
 

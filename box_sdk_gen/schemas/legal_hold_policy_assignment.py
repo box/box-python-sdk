@@ -2,25 +2,17 @@ from typing import Optional
 
 from typing import List
 
-from box_sdk_gen.schemas.legal_hold_policy_assignment_base import (
-    LegalHoldPolicyAssignmentBaseTypeField,
-)
+from box_sdk_gen.schemas.legal_hold_policy_assignment_base import LegalHoldPolicyAssignmentBaseTypeField
 
-from box_sdk_gen.schemas.legal_hold_policy_assignment_base import (
-    LegalHoldPolicyAssignmentBase,
-)
+from box_sdk_gen.schemas.legal_hold_policy_assignment_base import LegalHoldPolicyAssignmentBase
 
 from box_sdk_gen.schemas.legal_hold_policy_mini import LegalHoldPolicyMini
 
-from box_sdk_gen.schemas.legal_hold_policy_assigned_item import (
-    LegalHoldPolicyAssignedItem,
-)
+from box_sdk_gen.schemas.legal_hold_policy_assigned_item import LegalHoldPolicyAssignedItem
 
 from box_sdk_gen.schemas.user_mini import UserMini
 
-from box_sdk_gen.schemas.legal_hold_policy_assignment_filter_field import (
-    LegalHoldPolicyAssignmentFilterField,
-)
+from box_sdk_gen.schemas.legal_hold_policy_assignment_filter_field import LegalHoldPolicyAssignmentFilterField
 
 from box_sdk_gen.box.errors import BoxSDKError
 

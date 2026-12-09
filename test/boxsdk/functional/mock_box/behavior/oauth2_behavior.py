@@ -172,13 +172,11 @@ class OAuth2Behavior:
         else:
             abort(400, f'Invalid grant type: {grant_type}')
 
-        return json.dumps(
-            {
-                'access_token': access_token,
-                'refresh_token': refresh_token,
-                'expires_in': self.ACCESS_TOKEN_DURATION_SECONDS,
-            }
-        )
+        return json.dumps({
+            'access_token': access_token,
+            'refresh_token': refresh_token,
+            'expires_in': self.ACCESS_TOKEN_DURATION_SECONDS,
+        })
 
     def expire_token(self, token):
         token_record = get_token_record_by_token(self._db_session, token)

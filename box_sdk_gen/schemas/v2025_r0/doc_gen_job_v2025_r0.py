@@ -6,21 +6,15 @@ from box_sdk_gen.internal.base_object import BaseObject
 
 from typing import Optional
 
-from box_sdk_gen.schemas.v2025_r0.doc_gen_job_base_v2025_r0 import (
-    DocGenJobBaseV2025R0TypeField,
-)
+from box_sdk_gen.schemas.v2025_r0.doc_gen_job_base_v2025_r0 import DocGenJobBaseV2025R0TypeField
 
 from box_sdk_gen.schemas.v2025_r0.doc_gen_job_base_v2025_r0 import DocGenJobBaseV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.doc_gen_batch_base_v2025_r0 import (
-    DocGenBatchBaseV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.doc_gen_batch_base_v2025_r0 import DocGenBatchBaseV2025R0
 
 from box_sdk_gen.schemas.v2025_r0.file_reference_v2025_r0 import FileReferenceV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.file_version_base_v2025_r0 import (
-    FileVersionBaseV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.file_version_base_v2025_r0 import FileVersionBaseV2025R0
 
 from box_sdk_gen.box.errors import BoxSDKError
 

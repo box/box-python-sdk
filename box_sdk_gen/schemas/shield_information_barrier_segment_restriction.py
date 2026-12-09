@@ -1,28 +1,16 @@
 from typing import Optional
 
-from box_sdk_gen.schemas.shield_information_barrier_segment_restriction_base import (
-    ShieldInformationBarrierSegmentRestrictionBaseTypeField,
-)
+from box_sdk_gen.schemas.shield_information_barrier_segment_restriction_base import ShieldInformationBarrierSegmentRestrictionBaseTypeField
 
-from box_sdk_gen.schemas.shield_information_barrier_segment_restriction_base import (
-    ShieldInformationBarrierSegmentRestrictionBase,
-)
+from box_sdk_gen.schemas.shield_information_barrier_segment_restriction_base import ShieldInformationBarrierSegmentRestrictionBase
 
-from box_sdk_gen.schemas.shield_information_barrier_segment_restriction_mini import (
-    ShieldInformationBarrierSegmentRestrictionMiniShieldInformationBarrierSegmentField,
-)
+from box_sdk_gen.schemas.shield_information_barrier_segment_restriction_mini import ShieldInformationBarrierSegmentRestrictionMiniShieldInformationBarrierSegmentField
 
-from box_sdk_gen.schemas.shield_information_barrier_segment_restriction_mini import (
-    ShieldInformationBarrierSegmentRestrictionMiniRestrictedSegmentField,
-)
+from box_sdk_gen.schemas.shield_information_barrier_segment_restriction_mini import ShieldInformationBarrierSegmentRestrictionMiniRestrictedSegmentField
 
-from box_sdk_gen.schemas.shield_information_barrier_segment_restriction_mini import (
-    ShieldInformationBarrierSegmentRestrictionMini,
-)
+from box_sdk_gen.schemas.shield_information_barrier_segment_restriction_mini import ShieldInformationBarrierSegmentRestrictionMini
 
-from box_sdk_gen.schemas.shield_information_barrier_base import (
-    ShieldInformationBarrierBase,
-)
+from box_sdk_gen.schemas.shield_information_barrier_base import ShieldInformationBarrierBase
 
 from box_sdk_gen.schemas.user_base import UserBase
 

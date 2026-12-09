@@ -4,29 +4,17 @@ from typing import List
 
 from box_sdk_gen.internal.base_object import BaseObject
 
-from box_sdk_gen.schemas.v2025_r0.enterprise_feature_settings_item_v2025_r0 import (
-    EnterpriseFeatureSettingsItemV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.enterprise_feature_settings_item_v2025_r0 import EnterpriseFeatureSettingsItemV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.enterprise_configuration_item_string_v2025_r0 import (
-    EnterpriseConfigurationItemStringV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.enterprise_configuration_item_string_v2025_r0 import EnterpriseConfigurationItemStringV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.enterprise_configuration_item_boolean_v2025_r0 import (
-    EnterpriseConfigurationItemBooleanV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.enterprise_configuration_item_boolean_v2025_r0 import EnterpriseConfigurationItemBooleanV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.enterprise_configuration_item_integer_v2025_r0 import (
-    EnterpriseConfigurationItemIntegerV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.enterprise_configuration_item_integer_v2025_r0 import EnterpriseConfigurationItemIntegerV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.enterprise_configuration_item_v2025_r0 import (
-    EnterpriseConfigurationItemV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.enterprise_configuration_item_v2025_r0 import EnterpriseConfigurationItemV2025R0
 
-from box_sdk_gen.schemas.v2025_r0.user_tracking_code_v2025_r0 import (
-    UserTrackingCodeV2025R0,
-)
+from box_sdk_gen.schemas.v2025_r0.user_tracking_code_v2025_r0 import UserTrackingCodeV2025R0
 
 from box_sdk_gen.box.errors import BoxSDKError
 

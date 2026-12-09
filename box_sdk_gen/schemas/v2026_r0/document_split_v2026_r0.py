@@ -4,41 +4,25 @@ from typing import Optional
 
 from box_sdk_gen.internal.base_object import BaseObject
 
-from box_sdk_gen.schemas.v2026_r0.document_split_create_request_manual_v2026_r0 import (
-    DocumentSplitCreateRequestManualV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.document_split_create_request_manual_v2026_r0 import DocumentSplitCreateRequestManualV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.document_split_create_request_page_selection_v2026_r0 import (
-    DocumentSplitCreateRequestPageSelectionV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.document_split_create_request_page_selection_v2026_r0 import DocumentSplitCreateRequestPageSelectionV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.document_split_create_request_smart_v2026_r0 import (
-    DocumentSplitCreateRequestSmartV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.document_split_create_request_smart_v2026_r0 import DocumentSplitCreateRequestSmartV2026R0
 
 from box_sdk_gen.schemas.v2026_r0.file_reference_v2026_r0 import FileReferenceV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.document_split_create_request_type_v2026_r0 import (
-    DocumentSplitCreateRequestTypeV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.document_split_create_request_type_v2026_r0 import DocumentSplitCreateRequestTypeV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.document_split_output_v2026_r0 import (
-    DocumentSplitOutputV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.document_split_output_v2026_r0 import DocumentSplitOutputV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.folder_reference_v2026_r0 import (
-    FolderReferenceV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.folder_reference_v2026_r0 import FolderReferenceV2026R0
 
 from box_sdk_gen.schemas.v2026_r0.user_mini_v2026_r0 import UserMiniV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.enterprise_reference_v2026_r0 import (
-    EnterpriseReferenceV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.enterprise_reference_v2026_r0 import EnterpriseReferenceV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.document_split_failures_v2026_r0 import (
-    DocumentSplitFailuresV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.document_split_failures_v2026_r0 import DocumentSplitFailuresV2026R0
 
 from box_sdk_gen.box.errors import BoxSDKError
 

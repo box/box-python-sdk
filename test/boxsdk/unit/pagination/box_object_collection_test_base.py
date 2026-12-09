@@ -23,15 +23,13 @@ class BoxObjectCollectionTestBase(ABC):
     def entries(self):
         all_entries = []
         for i in range(self.NUM_ENTRIES):
-            all_entries.append(
-                {
-                    "type": "file",
-                    "id": str(1000 + i),
-                    "sequence_id": str(i),
-                    "etag": str(10 + i),
-                    "name": f"file_{i}.txt",
-                }
-            )
+            all_entries.append({
+                "type": "file",
+                "id": str(1000 + i),
+                "sequence_id": str(i),
+                "etag": str(10 + i),
+                "name": f"file_{i}.txt",
+            })
         return all_entries
 
     @abstractmethod

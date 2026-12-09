@@ -4,21 +4,13 @@ from typing import Optional
 
 from box_sdk_gen.internal.base_object import BaseObject
 
-from box_sdk_gen.schemas.v2026_r0.document_split_create_request_manual_v2026_r0 import (
-    DocumentSplitCreateRequestManualV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.document_split_create_request_manual_v2026_r0 import DocumentSplitCreateRequestManualV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.document_split_create_request_page_selection_v2026_r0 import (
-    DocumentSplitCreateRequestPageSelectionV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.document_split_create_request_page_selection_v2026_r0 import DocumentSplitCreateRequestPageSelectionV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.document_split_create_request_smart_v2026_r0 import (
-    DocumentSplitCreateRequestSmartV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.document_split_create_request_smart_v2026_r0 import DocumentSplitCreateRequestSmartV2026R0
 
-from box_sdk_gen.schemas.v2026_r0.document_split_create_request_type_v2026_r0 import (
-    DocumentSplitCreateRequestTypeV2026R0,
-)
+from box_sdk_gen.schemas.v2026_r0.document_split_create_request_type_v2026_r0 import DocumentSplitCreateRequestTypeV2026R0
 
 from box_sdk_gen.box.errors import BoxSDKError
 

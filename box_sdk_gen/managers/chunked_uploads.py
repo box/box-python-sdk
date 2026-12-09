@@ -135,12 +135,10 @@ class ChunkedUploadsManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.upload_url,
-                        '/2.0/files/upload_sessions',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.upload_url,
+                    '/2.0/files/upload_sessions',
+                ]),
                 method='POST',
                 headers=headers_map,
                 data=serialize(request_body),
@@ -184,14 +182,12 @@ class ChunkedUploadsManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.upload_url,
-                        '/2.0/files/',
-                        to_string(file_id),
-                        '/upload_sessions',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.upload_url,
+                    '/2.0/files/',
+                    to_string(file_id),
+                    '/upload_sessions',
+                ]),
                 method='POST',
                 headers=headers_map,
                 data=serialize(request_body),
@@ -259,13 +255,11 @@ class ChunkedUploadsManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.upload_url,
-                        '/2.0/files/upload_sessions/',
-                        to_string(upload_session_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.upload_url,
+                    '/2.0/files/upload_sessions/',
+                    to_string(upload_session_id),
+                ]),
                 method='GET',
                 headers=headers_map,
                 response_format=ResponseFormat.JSON,
@@ -336,13 +330,11 @@ class ChunkedUploadsManager:
         """
         if extra_headers is None:
             extra_headers = {}
-        headers_map: Dict[str, str] = prepare_params(
-            {
-                'digest': to_string(digest),
-                'content-range': to_string(content_range),
-                **extra_headers,
-            }
-        )
+        headers_map: Dict[str, str] = prepare_params({
+            'digest': to_string(digest),
+            'content-range': to_string(content_range),
+            **extra_headers,
+        })
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
                 url=url,
@@ -413,22 +405,18 @@ class ChunkedUploadsManager:
         """
         if extra_headers is None:
             extra_headers = {}
-        headers_map: Dict[str, str] = prepare_params(
-            {
-                'digest': to_string(digest),
-                'content-range': to_string(content_range),
-                **extra_headers,
-            }
-        )
+        headers_map: Dict[str, str] = prepare_params({
+            'digest': to_string(digest),
+            'content-range': to_string(content_range),
+            **extra_headers,
+        })
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.upload_url,
-                        '/2.0/files/upload_sessions/',
-                        to_string(upload_session_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.upload_url,
+                    '/2.0/files/upload_sessions/',
+                    to_string(upload_session_id),
+                ]),
                 method='PUT',
                 headers=headers_map,
                 file_stream=request_body,
@@ -508,13 +496,11 @@ class ChunkedUploadsManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.upload_url,
-                        '/2.0/files/upload_sessions/',
-                        to_string(upload_session_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.upload_url,
+                    '/2.0/files/upload_sessions/',
+                    to_string(upload_session_id),
+                ]),
                 method='DELETE',
                 headers=headers_map,
                 response_format=ResponseFormat.NO_CONTENT,
@@ -616,14 +602,12 @@ class ChunkedUploadsManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.upload_url,
-                        '/2.0/files/upload_sessions/',
-                        to_string(upload_session_id),
-                        '/parts',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.upload_url,
+                    '/2.0/files/upload_sessions/',
+                    to_string(upload_session_id),
+                    '/parts',
+                ]),
                 method='GET',
                 params=query_params_map,
                 headers=headers_map,
@@ -721,14 +705,12 @@ class ChunkedUploadsManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.upload_url,
-                        '/2.0/files/upload_sessions/',
-                        to_string(upload_session_id),
-                        '/plan',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.upload_url,
+                    '/2.0/files/upload_sessions/',
+                    to_string(upload_session_id),
+                    '/plan',
+                ]),
                 method='POST',
                 headers=headers_map,
                 data=serialize(request_body),
@@ -811,14 +793,12 @@ class ChunkedUploadsManager:
         if extra_headers is None:
             extra_headers = {}
         request_body: Dict = {'parts': parts}
-        headers_map: Dict[str, str] = prepare_params(
-            {
-                'digest': to_string(digest),
-                'if-match': to_string(if_match),
-                'if-none-match': to_string(if_none_match),
-                **extra_headers,
-            }
-        )
+        headers_map: Dict[str, str] = prepare_params({
+            'digest': to_string(digest),
+            'if-match': to_string(if_match),
+            'if-none-match': to_string(if_none_match),
+            **extra_headers,
+        })
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
                 url=url,
@@ -901,24 +881,20 @@ class ChunkedUploadsManager:
         if extra_headers is None:
             extra_headers = {}
         request_body: Dict = {'parts': parts}
-        headers_map: Dict[str, str] = prepare_params(
-            {
-                'digest': to_string(digest),
-                'if-match': to_string(if_match),
-                'if-none-match': to_string(if_none_match),
-                **extra_headers,
-            }
-        )
+        headers_map: Dict[str, str] = prepare_params({
+            'digest': to_string(digest),
+            'if-match': to_string(if_match),
+            'if-none-match': to_string(if_none_match),
+            **extra_headers,
+        })
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.upload_url,
-                        '/2.0/files/upload_sessions/',
-                        to_string(upload_session_id),
-                        '/commit',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.upload_url,
+                    '/2.0/files/upload_sessions/',
+                    to_string(upload_session_id),
+                    '/commit',
+                ]),
                 method='POST',
                 headers=headers_map,
                 data=serialize(request_body),
@@ -943,16 +919,14 @@ class ChunkedUploadsManager:
         chunk_size: int = buffer_length(chunk_buffer)
         bytes_start: int = last_index + 1
         bytes_end: int = last_index + chunk_size
-        content_range: str = ''.join(
-            [
-                'bytes ',
-                to_string(bytes_start),
-                '-',
-                to_string(bytes_end),
-                '/',
-                to_string(acc.file_size),
-            ]
-        )
+        content_range: str = ''.join([
+            'bytes ',
+            to_string(bytes_start),
+            '-',
+            to_string(bytes_end),
+            '/',
+            to_string(acc.file_size),
+        ])
         uploaded_part: UploadedPart = self.upload_file_part_by_url(
             acc.upload_part_url,
             generate_byte_stream_from_buffer(chunk_buffer),
@@ -1047,16 +1021,14 @@ class ChunkedUploadsManager:
         chunk_size: int = buffer_length(chunk_buffer)
         bytes_start: int = last_index + 1
         bytes_end: int = last_index + chunk_size
-        content_range: str = ''.join(
-            [
-                'bytes ',
-                to_string(bytes_start),
-                '-',
-                to_string(bytes_end),
-                '/',
-                to_string(acc.file_size),
-            ]
-        )
+        content_range: str = ''.join([
+            'bytes ',
+            to_string(bytes_start),
+            '-',
+            to_string(bytes_end),
+            '/',
+            to_string(acc.file_size),
+        ])
         sha_512_hash: Hash = Hash(algorithm=HashName.SHA512)
         sha_512_hash.update_hash(chunk_buffer)
         sha_512: str = sha_512_hash.digest_hash('hex')

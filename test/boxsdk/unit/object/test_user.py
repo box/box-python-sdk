@@ -145,11 +145,9 @@ def test_add_email_alias_returns_the_correct_email_alias_object(
     # pylint:disable=redefined-outer-name
     test_email_alias = 'test@example.com'
     expected_url = f'{API.BASE_API_URL}/users/{mock_user.object_id}/email_aliases'
-    expected_body = json.dumps(
-        {
-            'email': test_email_alias,
-        }
-    )
+    expected_body = json.dumps({
+        'email': test_email_alias,
+    })
     mock_box_session.post.return_value.json.return_value = {
         'type': 'email_alias',
         'id': '1234',
@@ -190,11 +188,9 @@ def test_remove_email_alias(mock_user, mock_box_session, test_email_alias):
 def test_transfer_content(mock_user, mock_box_session, notify, fields, expected_params):
     # pylint:disable=redefined-outer-name
     expected_url = f"{API.BASE_API_URL}/users/{mock_user.object_id}/folders/0"
-    expected_body = json.dumps(
-        {
-            'owned_by': {'id': mock_user.object_id},
-        }
-    )
+    expected_body = json.dumps({
+        'owned_by': {'id': mock_user.object_id},
+    })
     move_items_response = {
         'type': 'folder',
         'id': '12345',

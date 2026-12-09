@@ -14,9 +14,7 @@ from box_sdk_gen.serialization.json import serialize
 
 from box_sdk_gen.networking.fetch_options import ResponseFormat
 
-from box_sdk_gen.schemas.terms_of_service_user_statuses import (
-    TermsOfServiceUserStatuses,
-)
+from box_sdk_gen.schemas.terms_of_service_user_statuses import TermsOfServiceUserStatuses
 
 from box_sdk_gen.schemas.client_error import ClientError
 
@@ -135,12 +133,10 @@ class TermsOfServiceUserStatusesManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/terms_of_service_user_statuses',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/terms_of_service_user_statuses',
+                ]),
                 method='GET',
                 params=query_params_map,
                 headers=headers_map,
@@ -176,12 +172,10 @@ class TermsOfServiceUserStatusesManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/terms_of_service_user_statuses',
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/terms_of_service_user_statuses',
+                ]),
                 method='POST',
                 headers=headers_map,
                 data=serialize(request_body),
@@ -216,13 +210,11 @@ class TermsOfServiceUserStatusesManager:
         headers_map: Dict[str, str] = prepare_params({**extra_headers})
         response: FetchResponse = self.network_session.network_client.fetch(
             FetchOptions(
-                url=''.join(
-                    [
-                        self.network_session.base_urls.base_url,
-                        '/2.0/terms_of_service_user_statuses/',
-                        to_string(terms_of_service_user_status_id),
-                    ]
-                ),
+                url=''.join([
+                    self.network_session.base_urls.base_url,
+                    '/2.0/terms_of_service_user_statuses/',
+                    to_string(terms_of_service_user_status_id),
+                ]),
                 method='PUT',
                 headers=headers_map,
                 data=serialize(request_body),
