@@ -2,6 +2,17 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [10.22.0](https://github.com/box/box-python-sdk/compare/v10.21.0...v10.22.0) (2026-12-11)
+
+
+### ⚠ BREAKING CHANGES
+
+* Require `access` in shared link schemas (box/box-openapi#634) (#1712)
+
+### Bug Fixes
+
+* Require `access` in shared link schemas (box/box-openapi[#634](https://github.com/box/box-python-sdk/issues/634)) ([#1712](https://github.com/box/box-python-sdk/issues/1712)) ([834e1e9](https://github.com/box/box-python-sdk/commit/834e1e9edc33a542a466b29b96fec1b48be6a6de))
+
 ## [10.21.0](https://github.com/box/box-python-sdk/compare/v10.20.0...v10.21.0) (2026-12-03)
 
 
