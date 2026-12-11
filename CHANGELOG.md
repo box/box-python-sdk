@@ -2,6 +2,17 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [4.23.0](https://github.com/box/box-python-sdk/compare/v4.22.0...v4.23.0) (2026-12-11)
+
+
+### ⚠ BREAKING CHANGES
+
+* **boxsdkgen:** Make shared-link access fields required in schemas (box/box-openapi#634) (#1713)
+
+### Bug Fixes:
+
+* **boxsdkgen:** Make shared-link access fields required in schemas (box/box-openapi[#634](https://github.com/box/box-python-sdk/issues/634)) ([#1713](https://github.com/box/box-python-sdk/issues/1713)) ([3ada1a4](https://github.com/box/box-python-sdk/commit/3ada1a43b29626f8126ce3a9d2370cb642cdf9e7))
+
 ## [4.22.0](https://github.com/box/box-python-sdk/compare/v4.21.0...v4.22.0) (2026-12-02)
 
 
