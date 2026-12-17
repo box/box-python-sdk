@@ -303,7 +303,7 @@ client.ai.create_ai_extract_structured(
 - ai_agent `Optional[AiExtractStructuredAgent]`
 
 - include_confidence_score `Optional[bool]`
-  - A flag to indicate whether confidence scores for every extracted field should be returned. Estimates the likelihood that an extracted metadata field value is accurate and correct. Displays a numerical and categorical confidence score to help users and automated systems quickly determine extraction reliability.
+  - A flag to indicate whether confidence scores for every extracted field should be returned. Estimates the likelihood that an extracted metadata field value is accurate and correct. Displays a numerical and categorical confidence score to help users and automated systems quickly determine extraction reliability. Confidence scores are supported only for Gemini models. If you use `ai_agent` to override the model, choose a Gemini model to receive confidence scores.
 - include_reference `Optional[bool]`
   - A flag to indicate whether references for every extracted field should be returned. References and bounding boxes show where the agent extracted the metadata from. They help you check for accuracy and fix any mistakes. References are short, exact quotes from the original document used to verify results. Bounding boxes highlight the specific areas on the page where that text is found.
 - taxonomy_sources `Optional[List[AiTaxonomySource]]`

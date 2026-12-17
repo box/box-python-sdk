@@ -47,9 +47,9 @@ class ShuttleJobScheduleV2026R0(BaseObject):
         **kwargs
     ):
         """
-                :param id: The unique identifier for the shuttle job schedule.
+                :param id: The unique identifier for the Shuttle job schedule.
                 :type id: str
-                :param job_id: The unique identifier of the shuttle job this schedule belongs to.
+                :param job_id: The unique identifier of the Shuttle job this schedule belongs to.
                 :type job_id: str
                 :param state: Whether the schedule is active.
                 :type state: ShuttleJobScheduleV2026R0StateField
