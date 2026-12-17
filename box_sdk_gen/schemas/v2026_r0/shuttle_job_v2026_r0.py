@@ -62,7 +62,7 @@ class ShuttleJobV2026R0AccountMappingField(BaseObject):
         **kwargs
     ):
         """
-                :param is_enabled: Whether account mapping is enabled for the shuttle job.
+                :param is_enabled: Whether account mapping is enabled for the Shuttle job.
                 :type is_enabled: bool
                 :param permission_conflict_strategy: The strategy used to resolve permission conflicts. `null` when
         unset., defaults to None
@@ -156,13 +156,13 @@ class ShuttleJobV2026R0(BaseObject):
         **kwargs
     ):
         """
-                :param id: The unique identifier for the shuttle job.
+                :param id: The unique identifier for the Shuttle job.
                 :type id: str
-                :param name: The human-readable name of the shuttle job.
+                :param name: The human-readable name of the Shuttle job.
                 :type name: str
-                :param job_type: The type of work the shuttle job performs.
+                :param job_type: The type of work the Shuttle job performs.
                 :type job_type: ShuttleJobV2026R0JobTypeField
-                :param state: The current state of the shuttle job. This is an open string whose set
+                :param state: The current state of the Shuttle job. This is an open string whose set
         of values is expected to grow; the currently documented values include
         `created`, `started`, `stopped`, `completed`, `failed`, `invalid`, and
         `unknown`. Clients should treat any value they do not recognize as
@@ -184,18 +184,18 @@ class ShuttleJobV2026R0(BaseObject):
         since; it clears on the next import or the next manual subject-mapping
         change.
                 :type mapping_state: str
-                :param source_system: The source system the shuttle job migrates content from.
+                :param source_system: The source system the Shuttle job migrates content from.
                 :type source_system: ShuttleJobV2026R0SourceSystemField
                 :param type: The value will always be `shuttle_job`., defaults to ShuttleJobV2026R0TypeField.SHUTTLE_JOB
                 :type type: ShuttleJobV2026R0TypeField, optional
-                :param comment: An optional free-form comment describing the shuttle job., defaults to None
+                :param comment: An optional free-form comment describing the Shuttle job., defaults to None
                 :type comment: Optional[str], optional
                 :param account_mapping: The account mapping configuration that controls how source identities
         and permissions are translated into Box., defaults to None
                 :type account_mapping: Optional[ShuttleJobV2026R0AccountMappingField], optional
-                :param tags: A list of free-form tags associated with the shuttle job., defaults to None
+                :param tags: A list of free-form tags associated with the Shuttle job., defaults to None
                 :type tags: Optional[List[str]], optional
-                :param settings: The tunable settings that control how the shuttle job runs., defaults to None
+                :param settings: The tunable settings that control how the Shuttle job runs., defaults to None
                 :type settings: Optional[ShuttleJobV2026R0SettingsField], optional
         """
         super().__init__(**kwargs)

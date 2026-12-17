@@ -28,7 +28,7 @@ class AiExtractStructuredResponse(BaseObject):
         :type created_at: DateTime
         :param completion_reason: The reason the response finishes., defaults to None
         :type completion_reason: Optional[str], optional
-        :param confidence_score: The confidence score levels and numeric values for each extracted field as a JSON dictionary. This can be empty if no field could be extracted., defaults to None
+        :param confidence_score: The confidence score levels and numeric values for each extracted field as a JSON dictionary. This can be empty if no field could be extracted. Confidence scores are supported only for Gemini models., defaults to None
         :type confidence_score: Optional[Dict], optional
         :param reference: The reference for each extracted field as a JSON dictionary. This can be empty if no field could be extracted., defaults to None
         :type reference: Optional[Dict], optional

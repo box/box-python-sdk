@@ -29,7 +29,7 @@ class ShuttleJobCreateRequestV2026R0AccountMappingField(BaseObject):
         **kwargs
     ):
         """
-                :param is_enabled: Whether account mapping is enabled for the shuttle job. Defaults to
+                :param is_enabled: Whether account mapping is enabled for the Shuttle job. Defaults to
         `false` when `account_mapping` is omitted on create., defaults to None
                 :type is_enabled: Optional[bool], optional
                 :param permission_conflict_strategy: The strategy used to resolve permission conflicts. `null` when
@@ -120,21 +120,21 @@ class ShuttleJobCreateRequestV2026R0(BaseObject):
         **kwargs
     ):
         """
-                :param name: The human-readable name of the shuttle job.
+                :param name: The human-readable name of the Shuttle job.
                 :type name: str
-                :param job_type: The type of work the shuttle job performs.
+                :param job_type: The type of work the Shuttle job performs.
                 :type job_type: ShuttleJobCreateRequestV2026R0JobTypeField
                 :param source_system_id: The unique identifier of the source system to migrate from.
                 :type source_system_id: str
-                :param comment: An optional free-form comment describing the shuttle job., defaults to None
+                :param comment: An optional free-form comment describing the Shuttle job., defaults to None
                 :type comment: Optional[str], optional
-                :param tags: A list of free-form tags associated with the shuttle job., defaults to None
+                :param tags: A list of free-form tags associated with the Shuttle job., defaults to None
                 :type tags: Optional[List[str]], optional
                 :param account_mapping: The account mapping configuration that controls how source identities
         and permissions are translated into Box. When this object is omitted,
         the job is created with `is_enabled` set to `false`., defaults to None
                 :type account_mapping: Optional[ShuttleJobCreateRequestV2026R0AccountMappingField], optional
-                :param settings: The tunable settings that control how the shuttle job runs., defaults to None
+                :param settings: The tunable settings that control how the Shuttle job runs., defaults to None
                 :type settings: Optional[ShuttleJobCreateRequestV2026R0SettingsField], optional
         """
         super().__init__(**kwargs)

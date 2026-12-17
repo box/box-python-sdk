@@ -18,9 +18,9 @@ class ShuttleSystemCreateRequestV2026R0(BaseObject):
         **kwargs
     ):
         """
-                :param name: The display name for the new shuttle system.
+                :param name: The display name for the new Shuttle system.
                 :type name: str
-                :param system_type: The public system type identifier for the new shuttle system. Only
+                :param system_type: The public system type identifier for the new Shuttle system. Only
         `windows` is currently supported through the public API., defaults to ShuttleSystemCreateRequestV2026R0SystemTypeField.WINDOWS
                 :type system_type: ShuttleSystemCreateRequestV2026R0SystemTypeField, optional
         """

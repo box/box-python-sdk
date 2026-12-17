@@ -20,7 +20,7 @@ class ShuttleJobSchedulesV2026R0(BaseObject):
         **kwargs
     ):
         """
-                :param entries: A list of shuttle job schedules.
+                :param entries: A list of Shuttle job schedules.
                 :type entries: List[ShuttleJobScheduleV2026R0]
                 :param limit: The limit that was used for these entries. This will be the same as the
         `limit` query parameter unless that value exceeded the maximum value
