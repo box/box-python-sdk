@@ -27,7 +27,7 @@ class ShuttleJobScheduleTriggerByJobV2026R0(BaseObject):
         **kwargs
     ):
         """
-                :param triggered_by_job_id: The unique identifier of the shuttle job whose run starts this
+                :param triggered_by_job_id: The unique identifier of the Shuttle job whose run starts this
         schedule.
                 :type triggered_by_job_id: str
                 :param last_run_condition: When this schedule should start a run relative to the last run of

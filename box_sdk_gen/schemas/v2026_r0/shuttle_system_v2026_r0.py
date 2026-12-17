@@ -32,16 +32,16 @@ class ShuttleSystemV2026R0(BaseObject):
         **kwargs
     ):
         """
-                :param id: The unique identifier for the shuttle system.
+                :param id: The unique identifier for the Shuttle system.
                 :type id: str
-                :param name: The display name of the shuttle system.
+                :param name: The display name of the Shuttle system.
                 :type name: str
                 :param system_type: Identifies the kind of source or destination this system represents, for
         example `box`, `windows`, `sharepoint`, or `amazon_s3`. New system types
         are added over time, so clients must tolerate values they do not
         recognize rather than treating this as a fixed set.
                 :type system_type: str
-                :param state: The current connection state of the shuttle system.
+                :param state: The current connection state of the Shuttle system.
                 :type state: ShuttleSystemV2026R0StateField
                 :param type: The value will always be `shuttle_system`., defaults to ShuttleSystemV2026R0TypeField.SHUTTLE_SYSTEM
                 :type type: ShuttleSystemV2026R0TypeField, optional

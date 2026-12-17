@@ -153,7 +153,7 @@ class CreateShuttleJobV2026R0AccountMapping(BaseObject):
         **kwargs
     ):
         """
-                :param is_enabled: Whether account mapping is enabled for the shuttle job. Defaults to
+                :param is_enabled: Whether account mapping is enabled for the Shuttle job. Defaults to
         `false` when `account_mapping` is omitted on create., defaults to None
                 :type is_enabled: Optional[bool], optional
                 :param permission_conflict_strategy: The strategy used to resolve permission conflicts. `null` when
@@ -241,7 +241,7 @@ class UpdateShuttleJobByIdV2026R0AccountMapping(BaseObject):
         **kwargs
     ):
         """
-                :param is_enabled: Whether account mapping is enabled for the shuttle job., defaults to None
+                :param is_enabled: Whether account mapping is enabled for the Shuttle job., defaults to None
                 :type is_enabled: Optional[bool], optional
                 :param permission_conflict_strategy: The strategy used to resolve permission conflicts. `null` when
         unset., defaults to None
@@ -380,7 +380,7 @@ class ShuttleManager:
         extra_headers: Optional[Dict[str, Optional[str]]] = None
     ) -> ShuttleSystemsV2026R0:
         """
-                Returns a paginated list of shuttle systems accessible to the
+                Returns a paginated list of Shuttle systems accessible to the
 
                 authenticated user.
 
@@ -428,16 +428,16 @@ class ShuttleManager:
         extra_headers: Optional[Dict[str, Optional[str]]] = None
     ) -> ShuttleSystemV2026R0:
         """
-                Creates a new shuttle system. Only Windows agent systems can be created
+                Creates a new Shuttle system. Only Windows agent systems can be created
 
                 through the public API; other system types must be configured through the
 
 
                 Shuttle application.
 
-                :param name: The display name for the new shuttle system.
+                :param name: The display name for the new Shuttle system.
                 :type name: str
-                :param system_type: The public system type identifier for the new shuttle system. Only
+                :param system_type: The public system type identifier for the new Shuttle system. Only
         `windows` is currently supported through the public API., defaults to CreateShuttleSystemV2026R0SystemType.WINDOWS
                 :type system_type: CreateShuttleSystemV2026R0SystemType, optional
                 :param box_version: Version header., defaults to BoxVersionHeaderV2026R0._2026_0
@@ -475,11 +475,11 @@ class ShuttleManager:
         extra_headers: Optional[Dict[str, Optional[str]]] = None
     ) -> ShuttleSystemV2026R0:
         """
-                Returns details for a single shuttle system identified by its ID,
+                Returns details for a single Shuttle system identified by its ID,
 
                 including its type and connection state.
 
-                :param shuttle_system_id: The unique identifier for the shuttle system.
+                :param shuttle_system_id: The unique identifier for the Shuttle system.
         Example: "6a315c0754833bfc5df067bf"
                 :type shuttle_system_id: str
                 :param box_version: Version header., defaults to BoxVersionHeaderV2026R0._2026_0
@@ -517,14 +517,14 @@ class ShuttleManager:
         extra_headers: Optional[Dict[str, Optional[str]]] = None
     ) -> ShuttleSystemV2026R0:
         """
-                Updates the mutable properties of an existing shuttle system identified by
+                Updates the mutable properties of an existing Shuttle system identified by
 
                 its ID. Only the fields supplied in the request body are changed.
 
-                :param shuttle_system_id: The unique identifier for the shuttle system.
+                :param shuttle_system_id: The unique identifier for the Shuttle system.
         Example: "6a315c0754833bfc5df067bf"
                 :type shuttle_system_id: str
-                :param name: The updated display name for the shuttle system., defaults to None
+                :param name: The updated display name for the Shuttle system., defaults to None
                 :type name: Optional[str], optional
                 :param box_version: Version header., defaults to BoxVersionHeaderV2026R0._2026_0
                 :type box_version: BoxVersionHeaderV2026R0, optional
@@ -563,11 +563,11 @@ class ShuttleManager:
         extra_headers: Optional[Dict[str, Optional[str]]] = None
     ) -> None:
         """
-                Permanently deletes the shuttle system identified by its ID. This does not
+                Permanently deletes the Shuttle system identified by its ID. This does not
 
                 affect content that has already been migrated.
 
-                :param shuttle_system_id: The unique identifier for the shuttle system.
+                :param shuttle_system_id: The unique identifier for the Shuttle system.
         Example: "6a315c0754833bfc5df067bf"
                 :type shuttle_system_id: str
                 :param box_version: Version header., defaults to BoxVersionHeaderV2026R0._2026_0
@@ -604,14 +604,14 @@ class ShuttleManager:
         extra_headers: Optional[Dict[str, Optional[str]]] = None
     ) -> ShuttleAgentCredentialsV2026R0:
         """
-                Issues a new installation token for the Windows shuttle system identified
+                Issues a new installation token for the Windows Shuttle system identified
 
                 by its ID. Paste the returned token into the Windows agent installer to
 
 
                 register the agent with this system.
 
-                :param shuttle_system_id: The unique identifier for the shuttle system.
+                :param shuttle_system_id: The unique identifier for the Shuttle system.
         Example: "6a315c0754833bfc5df067bf"
                 :type shuttle_system_id: str
                 :param box_version: Version header., defaults to BoxVersionHeaderV2026R0._2026_0
@@ -650,7 +650,7 @@ class ShuttleManager:
         extra_headers: Optional[Dict[str, Optional[str]]] = None
     ) -> ShuttleJobsV2026R0:
         """
-                Returns a paginated list of shuttle jobs accessible to the authenticated
+                Returns a paginated list of Shuttle jobs accessible to the authenticated
 
                 user.
 
@@ -703,25 +703,25 @@ class ShuttleManager:
         extra_headers: Optional[Dict[str, Optional[str]]] = None
     ) -> ShuttleJobV2026R0:
         """
-                Creates a new shuttle job that describes a migration from the given source
+                Creates a new Shuttle job that describes a migration from the given source
 
                 system into Box.
 
-                :param name: The human-readable name of the shuttle job.
+                :param name: The human-readable name of the Shuttle job.
                 :type name: str
-                :param job_type: The type of work the shuttle job performs.
+                :param job_type: The type of work the Shuttle job performs.
                 :type job_type: CreateShuttleJobV2026R0JobType
                 :param source_system_id: The unique identifier of the source system to migrate from.
                 :type source_system_id: str
-                :param comment: An optional free-form comment describing the shuttle job., defaults to None
+                :param comment: An optional free-form comment describing the Shuttle job., defaults to None
                 :type comment: Optional[str], optional
-                :param tags: A list of free-form tags associated with the shuttle job., defaults to None
+                :param tags: A list of free-form tags associated with the Shuttle job., defaults to None
                 :type tags: Optional[List[str]], optional
                 :param account_mapping: The account mapping configuration that controls how source identities
         and permissions are translated into Box. When this object is omitted,
         the job is created with `is_enabled` set to `false`., defaults to None
                 :type account_mapping: Optional[CreateShuttleJobV2026R0AccountMapping], optional
-                :param settings: The tunable settings that control how the shuttle job runs., defaults to None
+                :param settings: The tunable settings that control how the Shuttle job runs., defaults to None
                 :type settings: Optional[CreateShuttleJobV2026R0Settings], optional
                 :param box_version: Version header., defaults to BoxVersionHeaderV2026R0._2026_0
                 :type box_version: BoxVersionHeaderV2026R0, optional
@@ -766,11 +766,11 @@ class ShuttleManager:
         extra_headers: Optional[Dict[str, Optional[str]]] = None
     ) -> ShuttleJobV2026R0:
         """
-                Returns details for a single shuttle job identified by its ID, including
+                Returns details for a single Shuttle job identified by its ID, including
 
                 its current state, mapping-preparation state, and configured source system.
 
-                :param shuttle_job_id: The unique identifier for the shuttle job.
+                :param shuttle_job_id: The unique identifier for the Shuttle job.
         Example: "6a3ba68e810d9156194530a1"
                 :type shuttle_job_id: str
                 :param box_version: Version header., defaults to BoxVersionHeaderV2026R0._2026_0
@@ -812,23 +812,23 @@ class ShuttleManager:
         extra_headers: Optional[Dict[str, Optional[str]]] = None
     ) -> ShuttleJobV2026R0:
         """
-                Updates the mutable properties of an existing shuttle job identified by its
+                Updates the mutable properties of an existing Shuttle job identified by its
 
                 ID. Only the fields supplied in the request body are changed.
 
-                :param shuttle_job_id: The unique identifier for the shuttle job.
+                :param shuttle_job_id: The unique identifier for the Shuttle job.
         Example: "6a3ba68e810d9156194530a1"
                 :type shuttle_job_id: str
-                :param name: The human-readable name of the shuttle job., defaults to None
+                :param name: The human-readable name of the Shuttle job., defaults to None
                 :type name: Optional[str], optional
-                :param comment: An optional free-form comment describing the shuttle job., defaults to None
+                :param comment: An optional free-form comment describing the Shuttle job., defaults to None
                 :type comment: Union[Optional[str], NullValue], optional
-                :param tags: A list of free-form tags associated with the shuttle job., defaults to None
+                :param tags: A list of free-form tags associated with the Shuttle job., defaults to None
                 :type tags: Optional[List[str]], optional
                 :param account_mapping: The account mapping configuration that controls how source identities
         and permissions are translated into Box., defaults to None
                 :type account_mapping: Optional[UpdateShuttleJobByIdV2026R0AccountMapping], optional
-                :param settings: The tunable settings that control how the shuttle job runs., defaults to None
+                :param settings: The tunable settings that control how the Shuttle job runs., defaults to None
                 :type settings: Optional[UpdateShuttleJobByIdV2026R0Settings], optional
                 :param box_version: Version header., defaults to BoxVersionHeaderV2026R0._2026_0
                 :type box_version: BoxVersionHeaderV2026R0, optional
@@ -873,11 +873,11 @@ class ShuttleManager:
         extra_headers: Optional[Dict[str, Optional[str]]] = None
     ) -> None:
         """
-                Permanently deletes the shuttle job identified by its ID. This does not
+                Permanently deletes the Shuttle job identified by its ID. This does not
 
                 affect content that has already been migrated.
 
-                :param shuttle_job_id: The unique identifier for the shuttle job.
+                :param shuttle_job_id: The unique identifier for the Shuttle job.
         Example: "6a3ba68e810d9156194530a1"
                 :type shuttle_job_id: str
                 :param box_version: Version header., defaults to BoxVersionHeaderV2026R0._2026_0
@@ -919,7 +919,7 @@ class ShuttleManager:
 
                 simulation mode.
 
-                :param shuttle_job_id: The unique identifier for the shuttle job.
+                :param shuttle_job_id: The unique identifier for the Shuttle job.
         Example: "6a3ba68e810d9156194530a1"
                 :type shuttle_job_id: str
                 :param mode: The run mode. Defaults to simulation when omitted., defaults to None
@@ -962,14 +962,14 @@ class ShuttleManager:
         extra_headers: Optional[Dict[str, Optional[str]]] = None
     ) -> None:
         """
-                Stops a running shuttle job identified by its ID. Any work already in
+                Stops a running Shuttle job identified by its ID. Any work already in
 
                 progress is allowed to finish before the job transitions to a stopped
 
 
                 state.
 
-                :param shuttle_job_id: The unique identifier for the shuttle job.
+                :param shuttle_job_id: The unique identifier for the Shuttle job.
         Example: "6a3ba68e810d9156194530a1"
                 :type shuttle_job_id: str
                 :param box_version: Version header., defaults to BoxVersionHeaderV2026R0._2026_0
@@ -1011,7 +1011,7 @@ class ShuttleManager:
 
                 relevant when account mapping is enabled.
 
-                :param shuttle_job_id: The unique identifier for the shuttle job.
+                :param shuttle_job_id: The unique identifier for the Shuttle job.
         Example: "6a3ba68e810d9156194530a1"
                 :type shuttle_job_id: str
                 :param box_version: Version header., defaults to BoxVersionHeaderV2026R0._2026_0
@@ -1051,11 +1051,11 @@ class ShuttleManager:
         extra_headers: Optional[Dict[str, Optional[str]]] = None
     ) -> ShuttleRunsV2026R0:
         """
-                Returns a paginated list of runs for the shuttle job identified by
+                Returns a paginated list of runs for the Shuttle job identified by
 
                 `job_id`.
 
-                :param job_id: The unique identifier of the shuttle job whose runs to list.
+                :param job_id: The unique identifier of the Shuttle job whose runs to list.
                 :type job_id: str
                 :param marker: Defines the position marker at which to begin returning results. This is
         used when paginating using marker-based pagination.
@@ -1102,11 +1102,11 @@ class ShuttleManager:
         extra_headers: Optional[Dict[str, Optional[str]]] = None
     ) -> ShuttleRunV2026R0:
         """
-                Returns details for a single shuttle run identified by its ID, including
+                Returns details for a single Shuttle run identified by its ID, including
 
                 its mode, state, timing, and transfer statistics.
 
-                :param shuttle_run_id: The unique identifier for the shuttle run, in the form
+                :param shuttle_run_id: The unique identifier for the Shuttle run, in the form
         `{job_id}:{run_number}`.
         Example: "6a3ba68e810d9156194530a1:42"
                 :type shuttle_run_id: str
@@ -1146,11 +1146,11 @@ class ShuttleManager:
         extra_headers: Optional[Dict[str, Optional[str]]] = None
     ) -> ShuttleJobSchedulesV2026R0:
         """
-                Returns a paginated list of schedules for the shuttle job identified by
+                Returns a paginated list of schedules for the Shuttle job identified by
 
                 `job_id`.
 
-                :param job_id: The unique identifier of the shuttle job whose schedules to list.
+                :param job_id: The unique identifier of the Shuttle job whose schedules to list.
                 :type job_id: str
                 :param marker: Defines the position marker at which to begin returning results. This is
         used when paginating using marker-based pagination.
@@ -1202,7 +1202,7 @@ class ShuttleManager:
         extra_headers: Optional[Dict[str, Optional[str]]] = None
     ) -> ShuttleJobScheduleV2026R0:
         """
-                Creates a schedule that starts runs of the shuttle job identified by
+                Creates a schedule that starts runs of the Shuttle job identified by
 
                 `job_id`. The schedule starts a run either at a wall-clock time or after
 
@@ -1212,7 +1212,7 @@ class ShuttleManager:
 
                 `scan` mode.
 
-                :param job_id: The unique identifier of the shuttle job this schedule belongs to.
+                :param job_id: The unique identifier of the Shuttle job this schedule belongs to.
                 :type job_id: str
                 :param run_mode: The kind of run the schedule starts. `scan` is not a valid schedule
         run mode.
@@ -1263,8 +1263,8 @@ class ShuttleManager:
         extra_headers: Optional[Dict[str, Optional[str]]] = None
     ) -> ShuttleJobScheduleV2026R0:
         """
-                Retrieves the shuttle job schedule identified by its ID.
-                :param shuttle_job_schedule_id: The unique identifier for the shuttle job schedule.
+                Retrieves the Shuttle job schedule identified by its ID.
+                :param shuttle_job_schedule_id: The unique identifier for the Shuttle job schedule.
         Example: "7c1ba68e810d9156194530b2"
                 :type shuttle_job_schedule_id: str
                 :param box_version: Version header., defaults to BoxVersionHeaderV2026R0._2026_0
@@ -1305,14 +1305,14 @@ class ShuttleManager:
         extra_headers: Optional[Dict[str, Optional[str]]] = None
     ) -> ShuttleJobScheduleV2026R0:
         """
-                Updates the mutable properties of an existing shuttle job schedule
+                Updates the mutable properties of an existing Shuttle job schedule
 
                 identified by its ID. Only the fields supplied in the request body are
 
 
                 changed. The owning job cannot be changed.
 
-                :param shuttle_job_schedule_id: The unique identifier for the shuttle job schedule.
+                :param shuttle_job_schedule_id: The unique identifier for the Shuttle job schedule.
         Example: "7c1ba68e810d9156194530b2"
                 :type shuttle_job_schedule_id: str
                 :param state: Whether the schedule is active., defaults to None
@@ -1364,11 +1364,11 @@ class ShuttleManager:
         extra_headers: Optional[Dict[str, Optional[str]]] = None
     ) -> None:
         """
-                Permanently deletes the shuttle job schedule identified by its ID. This
+                Permanently deletes the Shuttle job schedule identified by its ID. This
 
                 does not affect runs that have already started.
 
-                :param shuttle_job_schedule_id: The unique identifier for the shuttle job schedule.
+                :param shuttle_job_schedule_id: The unique identifier for the Shuttle job schedule.
         Example: "7c1ba68e810d9156194530b2"
                 :type shuttle_job_schedule_id: str
                 :param box_version: Version header., defaults to BoxVersionHeaderV2026R0._2026_0
@@ -1407,11 +1407,11 @@ class ShuttleManager:
         extra_headers: Optional[Dict[str, Optional[str]]] = None
     ) -> ShuttlePathMappingsV2026R0:
         """
-                Returns a paginated list of path mappings for the shuttle job identified
+                Returns a paginated list of path mappings for the Shuttle job identified
 
                 by `job_id`.
 
-                :param job_id: The unique identifier of the shuttle job whose path mappings to list.
+                :param job_id: The unique identifier of the Shuttle job whose path mappings to list.
                 :type job_id: str
                 :param marker: Defines the position marker at which to begin returning results. This is
         used when paginating using marker-based pagination.
@@ -1464,9 +1464,9 @@ class ShuttleManager:
         """
                 Creates a path mapping that connects a source location on the migrated
 
-                system to a destination in Box for the given shuttle job.
+                system to a destination in Box for the given Shuttle job.
 
-                :param job_id: The unique identifier of the shuttle job this mapping belongs to.
+                :param job_id: The unique identifier of the Shuttle job this mapping belongs to.
                 :type job_id: str
                 :param is_path_skipped: Whether this source path should be skipped during the migration.
         Defaults to `false`., defaults to None
@@ -1515,11 +1515,11 @@ class ShuttleManager:
         extra_headers: Optional[Dict[str, Optional[str]]] = None
     ) -> ShuttlePathMappingV2026R0:
         """
-                Returns details for a single shuttle path mapping identified by its ID,
+                Returns details for a single Shuttle path mapping identified by its ID,
 
                 including the source location and destination, if any.
 
-                :param shuttle_path_mapping_id: The unique identifier for the shuttle path mapping.
+                :param shuttle_path_mapping_id: The unique identifier for the Shuttle path mapping.
         Example: "6a3ba7a24ea17bc9461eeacd"
                 :type shuttle_path_mapping_id: str
                 :param box_version: Version header., defaults to BoxVersionHeaderV2026R0._2026_0
@@ -1559,14 +1559,14 @@ class ShuttleManager:
         extra_headers: Optional[Dict[str, Optional[str]]] = None
     ) -> ShuttlePathMappingV2026R0:
         """
-                Updates the mutable properties of an existing shuttle path mapping
+                Updates the mutable properties of an existing Shuttle path mapping
 
                 identified by its ID. Only the fields supplied in the request body are
 
 
                 changed.
 
-                :param shuttle_path_mapping_id: The unique identifier for the shuttle path mapping.
+                :param shuttle_path_mapping_id: The unique identifier for the Shuttle path mapping.
         Example: "6a3ba7a24ea17bc9461eeacd"
                 :type shuttle_path_mapping_id: str
                 :param is_path_skipped: Whether this source path should be skipped during the migration., defaults to None
@@ -1615,11 +1615,11 @@ class ShuttleManager:
         extra_headers: Optional[Dict[str, Optional[str]]] = None
     ) -> None:
         """
-                Permanently deletes the shuttle path mapping identified by its ID. This
+                Permanently deletes the Shuttle path mapping identified by its ID. This
 
                 does not affect content that has already been migrated.
 
-                :param shuttle_path_mapping_id: The unique identifier for the shuttle path mapping.
+                :param shuttle_path_mapping_id: The unique identifier for the Shuttle path mapping.
         Example: "6a3ba7a24ea17bc9461eeacd"
                 :type shuttle_path_mapping_id: str
                 :param box_version: Version header., defaults to BoxVersionHeaderV2026R0._2026_0
@@ -1700,7 +1700,7 @@ class ShuttleManager:
 
                 `importing_paths`. Only one import may be in flight per job.
 
-                :param job_id: The unique identifier of the shuttle job whose path mappings are
+                :param job_id: The unique identifier of the Shuttle job whose path mappings are
         replaced.
                 :type job_id: str
                 :param file_id: The unique identifier of the Box file holding the mapping workbook. The
@@ -1826,7 +1826,7 @@ class ShuttleManager:
 
                 `GET /shuttle_discovered_subjects`.
 
-                :param job_id: The unique identifier of the shuttle job whose subject mappings are
+                :param job_id: The unique identifier of the Shuttle job whose subject mappings are
         replaced.
                 :type job_id: str
                 :param file_id: The unique identifier of the Box file holding the mapping workbook. The
@@ -1871,11 +1871,11 @@ class ShuttleManager:
         extra_headers: Optional[Dict[str, Optional[str]]] = None
     ) -> ShuttleSubjectMappingsV2026R0:
         """
-                Returns a paginated list of subject mappings for the shuttle job identified
+                Returns a paginated list of subject mappings for the Shuttle job identified
 
                 by `job_id`.
 
-                :param job_id: The unique identifier of the shuttle job whose subject mappings to list.
+                :param job_id: The unique identifier of the Shuttle job whose subject mappings to list.
                 :type job_id: str
                 :param marker: Defines the position marker at which to begin returning results. This is
         used when paginating using marker-based pagination.
@@ -1929,9 +1929,9 @@ class ShuttleManager:
         """
                 Creates a subject mapping that connects a discovered source subject to a
 
-                Box user or group for the given shuttle job.
+                Box user or group for the given Shuttle job.
 
-                :param job_id: The unique identifier of the shuttle job this mapping belongs to.
+                :param job_id: The unique identifier of the Shuttle job this mapping belongs to.
                 :type job_id: str
                 :param discovered_subject_id: The unique identifier of the discovered subject to map.
                 :type discovered_subject_id: str
@@ -1986,11 +1986,11 @@ class ShuttleManager:
         extra_headers: Optional[Dict[str, Optional[str]]] = None
     ) -> ShuttleSubjectMappingV2026R0:
         """
-                Returns details for a single shuttle subject mapping identified by its ID,
+                Returns details for a single Shuttle subject mapping identified by its ID,
 
                 including the source subject and Box target, if any.
 
-                :param shuttle_subject_mapping_id: The unique identifier for the shuttle subject mapping.
+                :param shuttle_subject_mapping_id: The unique identifier for the Shuttle subject mapping.
         Example: "6a3ba7b12ea17bc9461eeace"
                 :type shuttle_subject_mapping_id: str
                 :param box_version: Version header., defaults to BoxVersionHeaderV2026R0._2026_0
@@ -2029,14 +2029,14 @@ class ShuttleManager:
         extra_headers: Optional[Dict[str, Optional[str]]] = None
     ) -> ShuttleSubjectMappingV2026R0:
         """
-                Updates the mutable properties of an existing shuttle subject mapping
+                Updates the mutable properties of an existing Shuttle subject mapping
 
                 identified by its ID. Only the fields supplied in the request body are
 
 
                 changed.
 
-                :param shuttle_subject_mapping_id: The unique identifier for the shuttle subject mapping.
+                :param shuttle_subject_mapping_id: The unique identifier for the Shuttle subject mapping.
         Example: "6a3ba7b12ea17bc9461eeace"
                 :type shuttle_subject_mapping_id: str
                 :param is_subject_skipped: Whether this subject should be skipped during the migration., defaults to None
@@ -2085,8 +2085,8 @@ class ShuttleManager:
         extra_headers: Optional[Dict[str, Optional[str]]] = None
     ) -> None:
         """
-                Permanently deletes the shuttle subject mapping identified by its ID.
-                :param shuttle_subject_mapping_id: The unique identifier for the shuttle subject mapping.
+                Permanently deletes the Shuttle subject mapping identified by its ID.
+                :param shuttle_subject_mapping_id: The unique identifier for the Shuttle subject mapping.
         Example: "6a3ba7b12ea17bc9461eeace"
                 :type shuttle_subject_mapping_id: str
                 :param box_version: Version header., defaults to BoxVersionHeaderV2026R0._2026_0
@@ -2127,9 +2127,9 @@ class ShuttleManager:
         """
                 Returns a paginated list of subjects discovered on the source system for
 
-                the shuttle job identified by `job_id`.
+                the Shuttle job identified by `job_id`.
 
-                :param job_id: The unique identifier of the shuttle job whose discovered subjects to list.
+                :param job_id: The unique identifier of the Shuttle job whose discovered subjects to list.
                 :type job_id: str
                 :param marker: Defines the position marker at which to begin returning results. This is
         used when paginating using marker-based pagination.
@@ -2183,7 +2183,7 @@ class ShuttleManager:
         extra_headers: Optional[Dict[str, Optional[str]]] = None
     ) -> ShuttlePathEntriesV2026R0:
         """
-                Returns a paginated list of source or target path entries for a shuttle
+                Returns a paginated list of source or target path entries for a Shuttle
 
                 job. Call with only `job_id` and `side` to list the roots, then browse one
 
@@ -2199,7 +2199,7 @@ class ShuttleManager:
 
                 browse state. Valid values depend on the selected system.
 
-                :param job_id: The unique identifier of the shuttle job whose path entries to list.
+                :param job_id: The unique identifier of the Shuttle job whose path entries to list.
                 :type job_id: str
                 :param side: The side of the migration to browse.
                 :type side: GetShuttlePathEntriesV2026R0Side
@@ -2266,14 +2266,14 @@ class ShuttleManager:
         extra_headers: Optional[Dict[str, Optional[str]]] = None
     ) -> ShuttleMappingErrorsV2026R0:
         """
-                Returns a paginated list of mapping errors for a shuttle job. Only the latest
+                Returns a paginated list of mapping errors for a Shuttle job. Only the latest
 
                 record for each error is returned. The revision field identifies the mapping
 
 
                 revision in which that error was generated.
 
-                :param job_id: The unique identifier of the shuttle job whose mapping errors to list.
+                :param job_id: The unique identifier of the Shuttle job whose mapping errors to list.
                 :type job_id: str
                 :param marker: Defines the position marker at which to begin returning results. This is
         used when paginating using marker-based pagination.
@@ -2323,11 +2323,11 @@ class ShuttleManager:
         extra_headers: Optional[Dict[str, Optional[str]]] = None
     ) -> ShuttleReportsV2026R0:
         """
-                Returns a paginated list of reports generated for the shuttle run
+                Returns a paginated list of reports generated for the Shuttle run
 
                 identified by `run_id`.
 
-                :param run_id: The unique identifier of the shuttle run whose reports to list.
+                :param run_id: The unique identifier of the Shuttle run whose reports to list.
                 :type run_id: str
                 :param marker: Defines the position marker at which to begin returning results. This is
         used when paginating using marker-based pagination.
@@ -2377,7 +2377,7 @@ class ShuttleManager:
         extra_headers: Optional[Dict[str, Optional[str]]] = None
     ) -> ShuttleReportV2026R0:
         """
-                Requests asynchronous generation of a report for a shuttle run. The
+                Requests asynchronous generation of a report for a Shuttle run. The
 
                 report is returned immediately in `pending` or `processing` status.
 
@@ -2393,7 +2393,7 @@ class ShuttleManager:
 
                 parameters reuses the existing report instead of creating a duplicate.
 
-                :param run_id: The unique identifier of the shuttle run to generate a report for.
+                :param run_id: The unique identifier of the Shuttle run to generate a report for.
                 :type run_id: str
                 :param format: The output file format of the report.
                 :type format: CreateShuttleReportV2026R0Format
@@ -2447,14 +2447,14 @@ class ShuttleManager:
         extra_headers: Optional[Dict[str, Optional[str]]] = None
     ) -> ShuttleReportV2026R0:
         """
-                Returns details for a single shuttle report identified by its ID,
+                Returns details for a single Shuttle report identified by its ID,
 
                 including generation status and, once generation finishes, the Box
 
 
                 output reference.
 
-                :param shuttle_report_id: The unique identifier for the shuttle report.
+                :param shuttle_report_id: The unique identifier for the Shuttle report.
         Example: "6a3ba8d14f2c91e8370b4d12"
                 :type shuttle_report_id: str
                 :param box_version: Version header., defaults to BoxVersionHeaderV2026R0._2026_0
