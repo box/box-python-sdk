@@ -20,7 +20,7 @@ class ShuttleSubjectMappingsV2026R0(BaseObject):
         **kwargs
     ):
         """
-                :param entries: A list of shuttle subject mappings.
+                :param entries: A list of Shuttle subject mappings.
                 :type entries: List[ShuttleSubjectMappingV2026R0]
                 :param limit: The limit that was used for these entries. This will be the same as the
         `limit` query parameter unless that value exceeded the maximum value
