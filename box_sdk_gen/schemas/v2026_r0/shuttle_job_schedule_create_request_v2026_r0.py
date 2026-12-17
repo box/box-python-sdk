@@ -36,7 +36,7 @@ class ShuttleJobScheduleCreateRequestV2026R0(BaseObject):
         **kwargs
     ):
         """
-                :param job_id: The unique identifier of the shuttle job this schedule belongs to.
+                :param job_id: The unique identifier of the Shuttle job this schedule belongs to.
                 :type job_id: str
                 :param run_mode: The kind of run the schedule starts. `scan` is not a valid schedule
         run mode.
