@@ -30,7 +30,7 @@ class ShuttleReportCreateRequestV2026R0(BaseObject):
         **kwargs
     ):
         """
-                :param run_id: The unique identifier of the shuttle run to generate a report for.
+                :param run_id: The unique identifier of the Shuttle run to generate a report for.
                 :type run_id: str
                 :param format: The output file format of the report.
                 :type format: ShuttleReportCreateRequestV2026R0FormatField

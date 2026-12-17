@@ -1,48 +1,48 @@
 # ShuttleManager
 
-- [List shuttle systems](#list-shuttle-systems)
-- [Create shuttle system](#create-shuttle-system)
-- [Get shuttle system by ID](#get-shuttle-system-by-id)
-- [Update shuttle system](#update-shuttle-system)
-- [Delete shuttle system](#delete-shuttle-system)
+- [List Shuttle systems](#list-shuttle-systems)
+- [Create Shuttle system](#create-shuttle-system)
+- [Get Shuttle system by ID](#get-shuttle-system-by-id)
+- [Update Shuttle system](#update-shuttle-system)
+- [Delete Shuttle system](#delete-shuttle-system)
 - [Issue registration token for Windows system](#issue-registration-token-for-windows-system)
-- [List shuttle jobs](#list-shuttle-jobs)
-- [Create shuttle job](#create-shuttle-job)
-- [Get shuttle job by ID](#get-shuttle-job-by-id)
-- [Update shuttle job](#update-shuttle-job)
-- [Delete shuttle job](#delete-shuttle-job)
-- [Start shuttle job](#start-shuttle-job)
-- [Stop shuttle job](#stop-shuttle-job)
+- [List Shuttle jobs](#list-shuttle-jobs)
+- [Create Shuttle job](#create-shuttle-job)
+- [Get Shuttle job by ID](#get-shuttle-job-by-id)
+- [Update Shuttle job](#update-shuttle-job)
+- [Delete Shuttle job](#delete-shuttle-job)
+- [Start Shuttle job](#start-shuttle-job)
+- [Stop Shuttle job](#stop-shuttle-job)
 - [Prepare migration](#prepare-migration)
-- [List shuttle runs](#list-shuttle-runs)
-- [Get shuttle run by ID](#get-shuttle-run-by-id)
-- [List shuttle job schedules](#list-shuttle-job-schedules)
-- [Create shuttle job schedule](#create-shuttle-job-schedule)
-- [Get shuttle job schedule](#get-shuttle-job-schedule)
-- [Update shuttle job schedule](#update-shuttle-job-schedule)
-- [Delete shuttle job schedule](#delete-shuttle-job-schedule)
-- [List shuttle path mappings](#list-shuttle-path-mappings)
-- [Create shuttle path mapping](#create-shuttle-path-mapping)
-- [Get shuttle path mapping by ID](#get-shuttle-path-mapping-by-id)
-- [Update shuttle path mapping](#update-shuttle-path-mapping)
-- [Delete shuttle path mapping](#delete-shuttle-path-mapping)
-- [Create shuttle path mapping import](#create-shuttle-path-mapping-import)
-- [Create shuttle subject mapping import](#create-shuttle-subject-mapping-import)
-- [List shuttle subject mappings](#list-shuttle-subject-mappings)
-- [Create shuttle subject mapping](#create-shuttle-subject-mapping)
-- [Get shuttle subject mapping by ID](#get-shuttle-subject-mapping-by-id)
-- [Update shuttle subject mapping](#update-shuttle-subject-mapping)
-- [Delete shuttle subject mapping](#delete-shuttle-subject-mapping)
-- [List shuttle discovered subjects](#list-shuttle-discovered-subjects)
-- [List shuttle path entries](#list-shuttle-path-entries)
-- [List shuttle mapping errors](#list-shuttle-mapping-errors)
-- [List shuttle reports](#list-shuttle-reports)
-- [Create shuttle report](#create-shuttle-report)
-- [Get shuttle report by ID](#get-shuttle-report-by-id)
+- [List Shuttle runs](#list-shuttle-runs)
+- [Get Shuttle run by ID](#get-shuttle-run-by-id)
+- [List Shuttle job schedules](#list-shuttle-job-schedules)
+- [Create Shuttle job schedule](#create-shuttle-job-schedule)
+- [Get Shuttle job schedule](#get-shuttle-job-schedule)
+- [Update Shuttle job schedule](#update-shuttle-job-schedule)
+- [Delete Shuttle job schedule](#delete-shuttle-job-schedule)
+- [List Shuttle path mappings](#list-shuttle-path-mappings)
+- [Create Shuttle path mapping](#create-shuttle-path-mapping)
+- [Get Shuttle path mapping by ID](#get-shuttle-path-mapping-by-id)
+- [Update Shuttle path mapping](#update-shuttle-path-mapping)
+- [Delete Shuttle path mapping](#delete-shuttle-path-mapping)
+- [Create Shuttle path mapping import](#create-shuttle-path-mapping-import)
+- [Create Shuttle subject mapping import](#create-shuttle-subject-mapping-import)
+- [List Shuttle subject mappings](#list-shuttle-subject-mappings)
+- [Create Shuttle subject mapping](#create-shuttle-subject-mapping)
+- [Get Shuttle subject mapping by ID](#get-shuttle-subject-mapping-by-id)
+- [Update Shuttle subject mapping](#update-shuttle-subject-mapping)
+- [Delete Shuttle subject mapping](#delete-shuttle-subject-mapping)
+- [List Shuttle discovered subjects](#list-shuttle-discovered-subjects)
+- [List Shuttle path entries](#list-shuttle-path-entries)
+- [List Shuttle mapping errors](#list-shuttle-mapping-errors)
+- [List Shuttle reports](#list-shuttle-reports)
+- [Create Shuttle report](#create-shuttle-report)
+- [Get Shuttle report by ID](#get-shuttle-report-by-id)
 
-## List shuttle systems
+## List Shuttle systems
 
-Returns a paginated list of shuttle systems accessible to the
+Returns a paginated list of Shuttle systems accessible to the
 authenticated user.
 
 This operation is performed by calling function `get_shuttle_systems_v2026_r0`.
@@ -71,11 +71,11 @@ client.shuttle.get_shuttle_systems_v2026_r0()
 
 This function returns a value of type `ShuttleSystemsV2026R0`.
 
-Returns a paginated list of shuttle systems.
+Returns a paginated list of Shuttle systems.
 
-## Create shuttle system
+## Create Shuttle system
 
-Creates a new shuttle system. Only Windows agent systems can be created
+Creates a new Shuttle system. Only Windows agent systems can be created
 through the public API; other system types must be configured through the
 Shuttle application.
 
@@ -93,9 +93,9 @@ client.shuttle.create_shuttle_system_v2026_r0(system_name, system_type=CreateShu
 ### Arguments
 
 - name `str`
-  - The display name for the new shuttle system.
+  - The display name for the new Shuttle system.
 - system_type `CreateShuttleSystemV2026R0SystemType`
-  - The public system type identifier for the new shuttle system. Only `windows` is currently supported through the public API.
+  - The public system type identifier for the new Shuttle system. Only `windows` is currently supported through the public API.
 - box_version `BoxVersionHeaderV2026R0`
   - Version header.
 - extra_headers `Optional[Dict[str, Optional[str]]]`
@@ -105,11 +105,11 @@ client.shuttle.create_shuttle_system_v2026_r0(system_name, system_type=CreateShu
 
 This function returns a value of type `ShuttleSystemV2026R0`.
 
-Returns the newly created shuttle system.
+Returns the newly created Shuttle system.
 
-## Get shuttle system by ID
+## Get Shuttle system by ID
 
-Returns details for a single shuttle system identified by its ID,
+Returns details for a single Shuttle system identified by its ID,
 including its type and connection state.
 
 This operation is performed by calling function `get_shuttle_system_by_id_v2026_r0`.
@@ -126,7 +126,7 @@ client.shuttle.get_shuttle_system_by_id_v2026_r0(created_system.id)
 ### Arguments
 
 - shuttle_system_id `str`
-  - The unique identifier for the shuttle system. Example: "6a315c0754833bfc5df067bf"
+  - The unique identifier for the Shuttle system. Example: "6a315c0754833bfc5df067bf"
 - box_version `BoxVersionHeaderV2026R0`
   - Version header.
 - extra_headers `Optional[Dict[str, Optional[str]]]`
@@ -136,11 +136,11 @@ client.shuttle.get_shuttle_system_by_id_v2026_r0(created_system.id)
 
 This function returns a value of type `ShuttleSystemV2026R0`.
 
-Returns the shuttle system.
+Returns the Shuttle system.
 
-## Update shuttle system
+## Update Shuttle system
 
-Updates the mutable properties of an existing shuttle system identified by
+Updates the mutable properties of an existing Shuttle system identified by
 its ID. Only the fields supplied in the request body are changed.
 
 This operation is performed by calling function `update_shuttle_system_by_id_v2026_r0`.
@@ -157,9 +157,9 @@ client.shuttle.update_shuttle_system_by_id_v2026_r0(created_system.id, name=upda
 ### Arguments
 
 - shuttle_system_id `str`
-  - The unique identifier for the shuttle system. Example: "6a315c0754833bfc5df067bf"
+  - The unique identifier for the Shuttle system. Example: "6a315c0754833bfc5df067bf"
 - name `Optional[str]`
-  - The updated display name for the shuttle system.
+  - The updated display name for the Shuttle system.
 - box_version `BoxVersionHeaderV2026R0`
   - Version header.
 - extra_headers `Optional[Dict[str, Optional[str]]]`
@@ -169,11 +169,11 @@ client.shuttle.update_shuttle_system_by_id_v2026_r0(created_system.id, name=upda
 
 This function returns a value of type `ShuttleSystemV2026R0`.
 
-Returns the updated shuttle system.
+Returns the updated Shuttle system.
 
-## Delete shuttle system
+## Delete Shuttle system
 
-Permanently deletes the shuttle system identified by its ID. This does not
+Permanently deletes the Shuttle system identified by its ID. This does not
 affect content that has already been migrated.
 
 This operation is performed by calling function `delete_shuttle_system_by_id_v2026_r0`.
@@ -190,7 +190,7 @@ client.shuttle.delete_shuttle_system_by_id_v2026_r0(created_system.id)
 ### Arguments
 
 - shuttle_system_id `str`
-  - The unique identifier for the shuttle system. Example: "6a315c0754833bfc5df067bf"
+  - The unique identifier for the Shuttle system. Example: "6a315c0754833bfc5df067bf"
 - box_version `BoxVersionHeaderV2026R0`
   - Version header.
 - extra_headers `Optional[Dict[str, Optional[str]]]`
@@ -200,12 +200,12 @@ client.shuttle.delete_shuttle_system_by_id_v2026_r0(created_system.id)
 
 This function returns a value of type `None`.
 
-Returns an empty response when the shuttle system was successfully
+Returns an empty response when the Shuttle system was successfully
 deleted.
 
 ## Issue registration token for Windows system
 
-Issues a new installation token for the Windows shuttle system identified
+Issues a new installation token for the Windows Shuttle system identified
 by its ID. Paste the returned token into the Windows agent installer to
 register the agent with this system.
 
@@ -223,7 +223,7 @@ client.shuttle.create_shuttle_system_issue_registration_token_v2026_r0(created_s
 ### Arguments
 
 - shuttle_system_id `str`
-  - The unique identifier for the shuttle system. Example: "6a315c0754833bfc5df067bf"
+  - The unique identifier for the Shuttle system. Example: "6a315c0754833bfc5df067bf"
 - box_version `BoxVersionHeaderV2026R0`
   - Version header.
 - extra_headers `Optional[Dict[str, Optional[str]]]`
@@ -235,9 +235,9 @@ This function returns a value of type `ShuttleAgentCredentialsV2026R0`.
 
 Returns the agent installation credentials for the Windows system.
 
-## List shuttle jobs
+## List Shuttle jobs
 
-Returns a paginated list of shuttle jobs accessible to the authenticated
+Returns a paginated list of Shuttle jobs accessible to the authenticated
 user.
 
 This operation is performed by calling function `get_shuttle_jobs_v2026_r0`.
@@ -266,11 +266,11 @@ client.shuttle.get_shuttle_jobs_v2026_r0()
 
 This function returns a value of type `ShuttleJobsV2026R0`.
 
-Returns a paginated list of shuttle jobs.
+Returns a paginated list of Shuttle jobs.
 
-## Create shuttle job
+## Create Shuttle job
 
-Creates a new shuttle job that describes a migration from the given source
+Creates a new Shuttle job that describes a migration from the given source
 system into Box.
 
 This operation is performed by calling function `create_shuttle_job_v2026_r0`.
@@ -287,19 +287,19 @@ client.shuttle.create_shuttle_job_v2026_r0(get_uuid(), CreateShuttleJobV2026R0Jo
 ### Arguments
 
 - name `str`
-  - The human-readable name of the shuttle job.
+  - The human-readable name of the Shuttle job.
 - job_type `CreateShuttleJobV2026R0JobType`
-  - The type of work the shuttle job performs.
+  - The type of work the Shuttle job performs.
 - source_system_id `str`
   - The unique identifier of the source system to migrate from.
 - comment `Optional[str]`
-  - An optional free-form comment describing the shuttle job.
+  - An optional free-form comment describing the Shuttle job.
 - tags `Optional[List[str]]`
-  - A list of free-form tags associated with the shuttle job.
+  - A list of free-form tags associated with the Shuttle job.
 - account_mapping `Optional[CreateShuttleJobV2026R0AccountMapping]`
   - The account mapping configuration that controls how source identities and permissions are translated into Box. When this object is omitted, the job is created with `is_enabled` set to `false`.
 - settings `Optional[CreateShuttleJobV2026R0Settings]`
-  - The tunable settings that control how the shuttle job runs.
+  - The tunable settings that control how the Shuttle job runs.
 - box_version `BoxVersionHeaderV2026R0`
   - Version header.
 - extra_headers `Optional[Dict[str, Optional[str]]]`
@@ -309,11 +309,11 @@ client.shuttle.create_shuttle_job_v2026_r0(get_uuid(), CreateShuttleJobV2026R0Jo
 
 This function returns a value of type `ShuttleJobV2026R0`.
 
-Returns the newly created shuttle job.
+Returns the newly created Shuttle job.
 
-## Get shuttle job by ID
+## Get Shuttle job by ID
 
-Returns details for a single shuttle job identified by its ID, including
+Returns details for a single Shuttle job identified by its ID, including
 its current state, mapping-preparation state, and configured source system.
 
 This operation is performed by calling function `get_shuttle_job_by_id_v2026_r0`.
@@ -330,7 +330,7 @@ client.shuttle.get_shuttle_job_by_id_v2026_r0(resource_id)
 ### Arguments
 
 - shuttle_job_id `str`
-  - The unique identifier for the shuttle job. Example: "6a3ba68e810d9156194530a1"
+  - The unique identifier for the Shuttle job. Example: "6a3ba68e810d9156194530a1"
 - box_version `BoxVersionHeaderV2026R0`
   - Version header.
 - extra_headers `Optional[Dict[str, Optional[str]]]`
@@ -340,11 +340,11 @@ client.shuttle.get_shuttle_job_by_id_v2026_r0(resource_id)
 
 This function returns a value of type `ShuttleJobV2026R0`.
 
-Returns the shuttle job.
+Returns the Shuttle job.
 
-## Update shuttle job
+## Update Shuttle job
 
-Updates the mutable properties of an existing shuttle job identified by its
+Updates the mutable properties of an existing Shuttle job identified by its
 ID. Only the fields supplied in the request body are changed.
 
 This operation is performed by calling function `update_shuttle_job_by_id_v2026_r0`.
@@ -361,17 +361,17 @@ client.shuttle.update_shuttle_job_by_id_v2026_r0(resource_id, name=get_uuid())
 ### Arguments
 
 - shuttle_job_id `str`
-  - The unique identifier for the shuttle job. Example: "6a3ba68e810d9156194530a1"
+  - The unique identifier for the Shuttle job. Example: "6a3ba68e810d9156194530a1"
 - name `Optional[str]`
-  - The human-readable name of the shuttle job.
+  - The human-readable name of the Shuttle job.
 - comment `Optional[str]`
-  - An optional free-form comment describing the shuttle job.
+  - An optional free-form comment describing the Shuttle job.
 - tags `Optional[List[str]]`
-  - A list of free-form tags associated with the shuttle job.
+  - A list of free-form tags associated with the Shuttle job.
 - account_mapping `Optional[UpdateShuttleJobByIdV2026R0AccountMapping]`
   - The account mapping configuration that controls how source identities and permissions are translated into Box.
 - settings `Optional[UpdateShuttleJobByIdV2026R0Settings]`
-  - The tunable settings that control how the shuttle job runs.
+  - The tunable settings that control how the Shuttle job runs.
 - box_version `BoxVersionHeaderV2026R0`
   - Version header.
 - extra_headers `Optional[Dict[str, Optional[str]]]`
@@ -381,11 +381,11 @@ client.shuttle.update_shuttle_job_by_id_v2026_r0(resource_id, name=get_uuid())
 
 This function returns a value of type `ShuttleJobV2026R0`.
 
-Returns the updated shuttle job.
+Returns the updated Shuttle job.
 
-## Delete shuttle job
+## Delete Shuttle job
 
-Permanently deletes the shuttle job identified by its ID. This does not
+Permanently deletes the Shuttle job identified by its ID. This does not
 affect content that has already been migrated.
 
 This operation is performed by calling function `delete_shuttle_job_by_id_v2026_r0`.
@@ -402,7 +402,7 @@ client.shuttle.delete_shuttle_job_by_id_v2026_r0(resource_id)
 ### Arguments
 
 - shuttle_job_id `str`
-  - The unique identifier for the shuttle job. Example: "6a3ba68e810d9156194530a1"
+  - The unique identifier for the Shuttle job. Example: "6a3ba68e810d9156194530a1"
 - box_version `BoxVersionHeaderV2026R0`
   - Version header.
 - extra_headers `Optional[Dict[str, Optional[str]]]`
@@ -412,9 +412,9 @@ client.shuttle.delete_shuttle_job_by_id_v2026_r0(resource_id)
 
 This function returns a value of type `None`.
 
-Returns an empty response when the shuttle job was successfully deleted.
+Returns an empty response when the Shuttle job was successfully deleted.
 
-## Start shuttle job
+## Start Shuttle job
 
 Starts the job in the given mode. When no body is provided the job runs in
 simulation mode.
@@ -433,7 +433,7 @@ client.shuttle.create_shuttle_job_start_v2026_r0(resource_id)
 ### Arguments
 
 - shuttle_job_id `str`
-  - The unique identifier for the shuttle job. Example: "6a3ba68e810d9156194530a1"
+  - The unique identifier for the Shuttle job. Example: "6a3ba68e810d9156194530a1"
 - mode `Optional[CreateShuttleJobStartV2026R0Mode]`
   - The run mode. Defaults to simulation when omitted.
 - box_version `BoxVersionHeaderV2026R0`
@@ -445,11 +445,11 @@ client.shuttle.create_shuttle_job_start_v2026_r0(resource_id)
 
 This function returns a value of type `None`.
 
-The shuttle job was accepted and is being started.
+The Shuttle job was accepted and is being started.
 
-## Stop shuttle job
+## Stop Shuttle job
 
-Stops a running shuttle job identified by its ID. Any work already in
+Stops a running Shuttle job identified by its ID. Any work already in
 progress is allowed to finish before the job transitions to a stopped
 state.
 
@@ -467,7 +467,7 @@ client.shuttle.create_shuttle_job_stop_v2026_r0(resource_id)
 ### Arguments
 
 - shuttle_job_id `str`
-  - The unique identifier for the shuttle job. Example: "6a3ba68e810d9156194530a1"
+  - The unique identifier for the Shuttle job. Example: "6a3ba68e810d9156194530a1"
 - box_version `BoxVersionHeaderV2026R0`
   - Version header.
 - extra_headers `Optional[Dict[str, Optional[str]]]`
@@ -477,7 +477,7 @@ client.shuttle.create_shuttle_job_stop_v2026_r0(resource_id)
 
 This function returns a value of type `None`.
 
-The shuttle job was accepted and is being stopped.
+The Shuttle job was accepted and is being stopped.
 
 ## Prepare migration
 
@@ -498,7 +498,7 @@ client.shuttle.create_shuttle_job_prepare_migration_v2026_r0(resource_id)
 ### Arguments
 
 - shuttle_job_id `str`
-  - The unique identifier for the shuttle job. Example: "6a3ba68e810d9156194530a1"
+  - The unique identifier for the Shuttle job. Example: "6a3ba68e810d9156194530a1"
 - box_version `BoxVersionHeaderV2026R0`
   - Version header.
 - extra_headers `Optional[Dict[str, Optional[str]]]`
@@ -510,9 +510,9 @@ This function returns a value of type `None`.
 
 The migration preparation was accepted and is being processed.
 
-## List shuttle runs
+## List Shuttle runs
 
-Returns a paginated list of runs for the shuttle job identified by
+Returns a paginated list of runs for the Shuttle job identified by
 `job_id`.
 
 This operation is performed by calling function `get_shuttle_runs_v2026_r0`.
@@ -529,7 +529,7 @@ client.shuttle.get_shuttle_runs_v2026_r0(resource_id)
 ### Arguments
 
 - job_id `str`
-  - The unique identifier of the shuttle job whose runs to list.
+  - The unique identifier of the Shuttle job whose runs to list.
 - marker `Optional[str]`
   - Defines the position marker at which to begin returning results. This is used when paginating using marker-based pagination. This requires `usemarker` to be set to `true`.
 - limit `Optional[int]`
@@ -543,11 +543,11 @@ client.shuttle.get_shuttle_runs_v2026_r0(resource_id)
 
 This function returns a value of type `ShuttleRunsV2026R0`.
 
-Returns a paginated list of shuttle runs.
+Returns a paginated list of Shuttle runs.
 
-## Get shuttle run by ID
+## Get Shuttle run by ID
 
-Returns details for a single shuttle run identified by its ID, including
+Returns details for a single Shuttle run identified by its ID, including
 its mode, state, timing, and transfer statistics.
 
 This operation is performed by calling function `get_shuttle_run_by_id_v2026_r0`.
@@ -564,7 +564,7 @@ client.shuttle.get_shuttle_run_by_id_v2026_r0(resource_id)
 ### Arguments
 
 - shuttle_run_id `str`
-  - The unique identifier for the shuttle run, in the form `{job_id}:{run_number}`. Example: "6a3ba68e810d9156194530a1:42"
+  - The unique identifier for the Shuttle run, in the form `{job_id}:{run_number}`. Example: "6a3ba68e810d9156194530a1:42"
 - box_version `BoxVersionHeaderV2026R0`
   - Version header.
 - extra_headers `Optional[Dict[str, Optional[str]]]`
@@ -574,11 +574,11 @@ client.shuttle.get_shuttle_run_by_id_v2026_r0(resource_id)
 
 This function returns a value of type `ShuttleRunV2026R0`.
 
-Returns the shuttle run.
+Returns the Shuttle run.
 
-## List shuttle job schedules
+## List Shuttle job schedules
 
-Returns a paginated list of schedules for the shuttle job identified by
+Returns a paginated list of schedules for the Shuttle job identified by
 `job_id`.
 
 This operation is performed by calling function `get_shuttle_job_schedules_v2026_r0`.
@@ -595,7 +595,7 @@ client.shuttle.get_shuttle_job_schedules_v2026_r0(resource_id)
 ### Arguments
 
 - job_id `str`
-  - The unique identifier of the shuttle job whose schedules to list.
+  - The unique identifier of the Shuttle job whose schedules to list.
 - marker `Optional[str]`
   - Defines the position marker at which to begin returning results. This is used when paginating using marker-based pagination. This requires `usemarker` to be set to `true`.
 - limit `Optional[int]`
@@ -609,11 +609,11 @@ client.shuttle.get_shuttle_job_schedules_v2026_r0(resource_id)
 
 This function returns a value of type `ShuttleJobSchedulesV2026R0`.
 
-Returns a paginated list of shuttle job schedules.
+Returns a paginated list of Shuttle job schedules.
 
-## Create shuttle job schedule
+## Create Shuttle job schedule
 
-Creates a schedule that starts runs of the shuttle job identified by
+Creates a schedule that starts runs of the Shuttle job identified by
 `job_id`. The schedule starts a run either at a wall-clock time or after
 another job's run meets a condition. Schedules cannot start a run in
 `scan` mode.
@@ -632,7 +632,7 @@ client.shuttle.create_shuttle_job_schedule_v2026_r0(resource_id, CreateShuttleJo
 ### Arguments
 
 - job_id `str`
-  - The unique identifier of the shuttle job this schedule belongs to.
+  - The unique identifier of the Shuttle job this schedule belongs to.
 - run_mode `CreateShuttleJobScheduleV2026R0RunMode`
   - The kind of run the schedule starts. `scan` is not a valid schedule run mode.
 - state `Optional[CreateShuttleJobScheduleV2026R0State]`
@@ -650,11 +650,11 @@ client.shuttle.create_shuttle_job_schedule_v2026_r0(resource_id, CreateShuttleJo
 
 This function returns a value of type `ShuttleJobScheduleV2026R0`.
 
-Returns the newly created shuttle job schedule.
+Returns the newly created Shuttle job schedule.
 
-## Get shuttle job schedule
+## Get Shuttle job schedule
 
-Retrieves the shuttle job schedule identified by its ID.
+Retrieves the Shuttle job schedule identified by its ID.
 
 This operation is performed by calling function `get_shuttle_job_schedule_by_id_v2026_r0`.
 
@@ -670,7 +670,7 @@ client.shuttle.get_shuttle_job_schedule_by_id_v2026_r0(resource_id)
 ### Arguments
 
 - shuttle_job_schedule_id `str`
-  - The unique identifier for the shuttle job schedule. Example: "7c1ba68e810d9156194530b2"
+  - The unique identifier for the Shuttle job schedule. Example: "7c1ba68e810d9156194530b2"
 - box_version `BoxVersionHeaderV2026R0`
   - Version header.
 - extra_headers `Optional[Dict[str, Optional[str]]]`
@@ -680,11 +680,11 @@ client.shuttle.get_shuttle_job_schedule_by_id_v2026_r0(resource_id)
 
 This function returns a value of type `ShuttleJobScheduleV2026R0`.
 
-Returns the shuttle job schedule.
+Returns the Shuttle job schedule.
 
-## Update shuttle job schedule
+## Update Shuttle job schedule
 
-Updates the mutable properties of an existing shuttle job schedule
+Updates the mutable properties of an existing Shuttle job schedule
 identified by its ID. Only the fields supplied in the request body are
 changed. The owning job cannot be changed.
 
@@ -702,7 +702,7 @@ client.shuttle.update_shuttle_job_schedule_by_id_v2026_r0(resource_id, run_mode=
 ### Arguments
 
 - shuttle_job_schedule_id `str`
-  - The unique identifier for the shuttle job schedule. Example: "7c1ba68e810d9156194530b2"
+  - The unique identifier for the Shuttle job schedule. Example: "7c1ba68e810d9156194530b2"
 - state `Optional[UpdateShuttleJobScheduleByIdV2026R0State]`
   - Whether the schedule is active.
 - run_mode `Optional[UpdateShuttleJobScheduleByIdV2026R0RunMode]`
@@ -720,11 +720,11 @@ client.shuttle.update_shuttle_job_schedule_by_id_v2026_r0(resource_id, run_mode=
 
 This function returns a value of type `ShuttleJobScheduleV2026R0`.
 
-Returns the updated shuttle job schedule.
+Returns the updated Shuttle job schedule.
 
-## Delete shuttle job schedule
+## Delete Shuttle job schedule
 
-Permanently deletes the shuttle job schedule identified by its ID. This
+Permanently deletes the Shuttle job schedule identified by its ID. This
 does not affect runs that have already started.
 
 This operation is performed by calling function `delete_shuttle_job_schedule_by_id_v2026_r0`.
@@ -741,7 +741,7 @@ client.shuttle.delete_shuttle_job_schedule_by_id_v2026_r0(resource_id)
 ### Arguments
 
 - shuttle_job_schedule_id `str`
-  - The unique identifier for the shuttle job schedule. Example: "7c1ba68e810d9156194530b2"
+  - The unique identifier for the Shuttle job schedule. Example: "7c1ba68e810d9156194530b2"
 - box_version `BoxVersionHeaderV2026R0`
   - Version header.
 - extra_headers `Optional[Dict[str, Optional[str]]]`
@@ -751,12 +751,12 @@ client.shuttle.delete_shuttle_job_schedule_by_id_v2026_r0(resource_id)
 
 This function returns a value of type `None`.
 
-Returns an empty response when the shuttle job schedule was
+Returns an empty response when the Shuttle job schedule was
 successfully deleted.
 
-## List shuttle path mappings
+## List Shuttle path mappings
 
-Returns a paginated list of path mappings for the shuttle job identified
+Returns a paginated list of path mappings for the Shuttle job identified
 by `job_id`.
 
 This operation is performed by calling function `get_shuttle_path_mappings_v2026_r0`.
@@ -773,7 +773,7 @@ client.shuttle.get_shuttle_path_mappings_v2026_r0(resource_id)
 ### Arguments
 
 - job_id `str`
-  - The unique identifier of the shuttle job whose path mappings to list.
+  - The unique identifier of the Shuttle job whose path mappings to list.
 - marker `Optional[str]`
   - Defines the position marker at which to begin returning results. This is used when paginating using marker-based pagination. This requires `usemarker` to be set to `true`.
 - limit `Optional[int]`
@@ -787,12 +787,12 @@ client.shuttle.get_shuttle_path_mappings_v2026_r0(resource_id)
 
 This function returns a value of type `ShuttlePathMappingsV2026R0`.
 
-Returns a paginated list of shuttle path mappings.
+Returns a paginated list of Shuttle path mappings.
 
-## Create shuttle path mapping
+## Create Shuttle path mapping
 
 Creates a path mapping that connects a source location on the migrated
-system to a destination in Box for the given shuttle job.
+system to a destination in Box for the given Shuttle job.
 
 This operation is performed by calling function `create_shuttle_path_mapping_v2026_r0`.
 
@@ -808,7 +808,7 @@ client.shuttle.create_shuttle_path_mapping_v2026_r0(resource_id, ShuttlePathMapp
 ### Arguments
 
 - job_id `str`
-  - The unique identifier of the shuttle job this mapping belongs to.
+  - The unique identifier of the Shuttle job this mapping belongs to.
 - is_path_skipped `Optional[bool]`
   - Whether this source path should be skipped during the migration. Defaults to `false`.
 - source `ShuttlePathMappingLocationInputV2026R0`
@@ -824,11 +824,11 @@ client.shuttle.create_shuttle_path_mapping_v2026_r0(resource_id, ShuttlePathMapp
 
 This function returns a value of type `ShuttlePathMappingV2026R0`.
 
-Returns the newly created shuttle path mapping.
+Returns the newly created Shuttle path mapping.
 
-## Get shuttle path mapping by ID
+## Get Shuttle path mapping by ID
 
-Returns details for a single shuttle path mapping identified by its ID,
+Returns details for a single Shuttle path mapping identified by its ID,
 including the source location and destination, if any.
 
 This operation is performed by calling function `get_shuttle_path_mapping_by_id_v2026_r0`.
@@ -845,7 +845,7 @@ client.shuttle.get_shuttle_path_mapping_by_id_v2026_r0(resource_id)
 ### Arguments
 
 - shuttle_path_mapping_id `str`
-  - The unique identifier for the shuttle path mapping. Example: "6a3ba7a24ea17bc9461eeacd"
+  - The unique identifier for the Shuttle path mapping. Example: "6a3ba7a24ea17bc9461eeacd"
 - box_version `BoxVersionHeaderV2026R0`
   - Version header.
 - extra_headers `Optional[Dict[str, Optional[str]]]`
@@ -855,11 +855,11 @@ client.shuttle.get_shuttle_path_mapping_by_id_v2026_r0(resource_id)
 
 This function returns a value of type `ShuttlePathMappingV2026R0`.
 
-Returns the shuttle path mapping.
+Returns the Shuttle path mapping.
 
-## Update shuttle path mapping
+## Update Shuttle path mapping
 
-Updates the mutable properties of an existing shuttle path mapping
+Updates the mutable properties of an existing Shuttle path mapping
 identified by its ID. Only the fields supplied in the request body are
 changed.
 
@@ -877,7 +877,7 @@ client.shuttle.update_shuttle_path_mapping_by_id_v2026_r0(resource_id, is_path_s
 ### Arguments
 
 - shuttle_path_mapping_id `str`
-  - The unique identifier for the shuttle path mapping. Example: "6a3ba7a24ea17bc9461eeacd"
+  - The unique identifier for the Shuttle path mapping. Example: "6a3ba7a24ea17bc9461eeacd"
 - is_path_skipped `Optional[bool]`
   - Whether this source path should be skipped during the migration.
 - source `Optional[ShuttlePathMappingLocationInputV2026R0]`
@@ -893,11 +893,11 @@ client.shuttle.update_shuttle_path_mapping_by_id_v2026_r0(resource_id, is_path_s
 
 This function returns a value of type `ShuttlePathMappingV2026R0`.
 
-Returns the updated shuttle path mapping.
+Returns the updated Shuttle path mapping.
 
-## Delete shuttle path mapping
+## Delete Shuttle path mapping
 
-Permanently deletes the shuttle path mapping identified by its ID. This
+Permanently deletes the Shuttle path mapping identified by its ID. This
 does not affect content that has already been migrated.
 
 This operation is performed by calling function `delete_shuttle_path_mapping_by_id_v2026_r0`.
@@ -914,7 +914,7 @@ client.shuttle.delete_shuttle_path_mapping_by_id_v2026_r0(resource_id)
 ### Arguments
 
 - shuttle_path_mapping_id `str`
-  - The unique identifier for the shuttle path mapping. Example: "6a3ba7a24ea17bc9461eeacd"
+  - The unique identifier for the Shuttle path mapping. Example: "6a3ba7a24ea17bc9461eeacd"
 - box_version `BoxVersionHeaderV2026R0`
   - Version header.
 - extra_headers `Optional[Dict[str, Optional[str]]]`
@@ -924,10 +924,10 @@ client.shuttle.delete_shuttle_path_mapping_by_id_v2026_r0(resource_id)
 
 This function returns a value of type `None`.
 
-Returns an empty response when the shuttle path mapping was
+Returns an empty response when the Shuttle path mapping was
 successfully deleted.
 
-## Create shuttle path mapping import
+## Create Shuttle path mapping import
 
 Accepts a spreadsheet of path mappings, already stored in Box, and replaces
 the job's path mappings.
@@ -959,7 +959,7 @@ client.shuttle.create_shuttle_path_mapping_import_v2026_r0(resource_id, resource
 ### Arguments
 
 - job_id `str`
-  - The unique identifier of the shuttle job whose path mappings are replaced.
+  - The unique identifier of the Shuttle job whose path mappings are replaced.
 - file_id `str`
   - The unique identifier of the Box file holding the mapping workbook. The file is read as the calling user, so it must live somewhere that user can download from.
 - box_version `BoxVersionHeaderV2026R0`
@@ -978,7 +978,7 @@ with `mapping_state` `paths_import_rejected` and an empty path-mapping
 list; a successful import moves on to a later mapping-preparation state
 such as `paths_ready` or `ready`.
 
-## Create shuttle subject mapping import
+## Create Shuttle subject mapping import
 
 Accepts a spreadsheet of subject (user and group) mappings, already stored
 in Box, and replaces the job's subject mappings.
@@ -1025,7 +1025,7 @@ client.shuttle.create_shuttle_subject_mapping_import_v2026_r0(resource_id, resou
 ### Arguments
 
 - job_id `str`
-  - The unique identifier of the shuttle job whose subject mappings are replaced.
+  - The unique identifier of the Shuttle job whose subject mappings are replaced.
 - file_id `str`
   - The unique identifier of the Box file holding the mapping workbook. The file is read as the calling user, so it must live somewhere that user can download from.
 - box_version `BoxVersionHeaderV2026R0`
@@ -1044,9 +1044,9 @@ ends with `mapping_state` `subjects_import_rejected` and an empty
 subject-mapping list; a successful import moves on to a later
 mapping-preparation state such as `mapping_complete` or `ready`.
 
-## List shuttle subject mappings
+## List Shuttle subject mappings
 
-Returns a paginated list of subject mappings for the shuttle job identified
+Returns a paginated list of subject mappings for the Shuttle job identified
 by `job_id`.
 
 This operation is performed by calling function `get_shuttle_subject_mappings_v2026_r0`.
@@ -1063,7 +1063,7 @@ client.shuttle.get_shuttle_subject_mappings_v2026_r0(resource_id)
 ### Arguments
 
 - job_id `str`
-  - The unique identifier of the shuttle job whose subject mappings to list.
+  - The unique identifier of the Shuttle job whose subject mappings to list.
 - marker `Optional[str]`
   - Defines the position marker at which to begin returning results. This is used when paginating using marker-based pagination. This requires `usemarker` to be set to `true`.
 - limit `Optional[int]`
@@ -1077,12 +1077,12 @@ client.shuttle.get_shuttle_subject_mappings_v2026_r0(resource_id)
 
 This function returns a value of type `ShuttleSubjectMappingsV2026R0`.
 
-Returns a paginated list of shuttle subject mappings.
+Returns a paginated list of Shuttle subject mappings.
 
-## Create shuttle subject mapping
+## Create Shuttle subject mapping
 
 Creates a subject mapping that connects a discovered source subject to a
-Box user or group for the given shuttle job.
+Box user or group for the given Shuttle job.
 
 This operation is performed by calling function `create_shuttle_subject_mapping_v2026_r0`.
 
@@ -1098,7 +1098,7 @@ client.shuttle.create_shuttle_subject_mapping_v2026_r0(resource_id, resource_id)
 ### Arguments
 
 - job_id `str`
-  - The unique identifier of the shuttle job this mapping belongs to.
+  - The unique identifier of the Shuttle job this mapping belongs to.
 - discovered_subject_id `str`
   - The unique identifier of the discovered subject to map.
 - revision `Optional[int]`
@@ -1116,11 +1116,11 @@ client.shuttle.create_shuttle_subject_mapping_v2026_r0(resource_id, resource_id)
 
 This function returns a value of type `ShuttleSubjectMappingV2026R0`.
 
-Returns the newly created shuttle subject mapping.
+Returns the newly created Shuttle subject mapping.
 
-## Get shuttle subject mapping by ID
+## Get Shuttle subject mapping by ID
 
-Returns details for a single shuttle subject mapping identified by its ID,
+Returns details for a single Shuttle subject mapping identified by its ID,
 including the source subject and Box target, if any.
 
 This operation is performed by calling function `get_shuttle_subject_mapping_by_id_v2026_r0`.
@@ -1137,7 +1137,7 @@ client.shuttle.get_shuttle_subject_mapping_by_id_v2026_r0(resource_id)
 ### Arguments
 
 - shuttle_subject_mapping_id `str`
-  - The unique identifier for the shuttle subject mapping. Example: "6a3ba7b12ea17bc9461eeace"
+  - The unique identifier for the Shuttle subject mapping. Example: "6a3ba7b12ea17bc9461eeace"
 - box_version `BoxVersionHeaderV2026R0`
   - Version header.
 - extra_headers `Optional[Dict[str, Optional[str]]]`
@@ -1147,11 +1147,11 @@ client.shuttle.get_shuttle_subject_mapping_by_id_v2026_r0(resource_id)
 
 This function returns a value of type `ShuttleSubjectMappingV2026R0`.
 
-Returns the shuttle subject mapping.
+Returns the Shuttle subject mapping.
 
-## Update shuttle subject mapping
+## Update Shuttle subject mapping
 
-Updates the mutable properties of an existing shuttle subject mapping
+Updates the mutable properties of an existing Shuttle subject mapping
 identified by its ID. Only the fields supplied in the request body are
 changed.
 
@@ -1169,7 +1169,7 @@ client.shuttle.update_shuttle_subject_mapping_by_id_v2026_r0(resource_id, is_sub
 ### Arguments
 
 - shuttle_subject_mapping_id `str`
-  - The unique identifier for the shuttle subject mapping. Example: "6a3ba7b12ea17bc9461eeace"
+  - The unique identifier for the Shuttle subject mapping. Example: "6a3ba7b12ea17bc9461eeace"
 - is_subject_skipped `Optional[bool]`
   - Whether this subject should be skipped during the migration.
 - target `Optional[ShuttleTargetSubjectInputV2026R0]`
@@ -1183,11 +1183,11 @@ client.shuttle.update_shuttle_subject_mapping_by_id_v2026_r0(resource_id, is_sub
 
 This function returns a value of type `ShuttleSubjectMappingV2026R0`.
 
-Returns the updated shuttle subject mapping.
+Returns the updated Shuttle subject mapping.
 
-## Delete shuttle subject mapping
+## Delete Shuttle subject mapping
 
-Permanently deletes the shuttle subject mapping identified by its ID.
+Permanently deletes the Shuttle subject mapping identified by its ID.
 
 This operation is performed by calling function `delete_shuttle_subject_mapping_by_id_v2026_r0`.
 
@@ -1203,7 +1203,7 @@ client.shuttle.delete_shuttle_subject_mapping_by_id_v2026_r0(resource_id)
 ### Arguments
 
 - shuttle_subject_mapping_id `str`
-  - The unique identifier for the shuttle subject mapping. Example: "6a3ba7b12ea17bc9461eeace"
+  - The unique identifier for the Shuttle subject mapping. Example: "6a3ba7b12ea17bc9461eeace"
 - box_version `BoxVersionHeaderV2026R0`
   - Version header.
 - extra_headers `Optional[Dict[str, Optional[str]]]`
@@ -1213,13 +1213,13 @@ client.shuttle.delete_shuttle_subject_mapping_by_id_v2026_r0(resource_id)
 
 This function returns a value of type `None`.
 
-Returns an empty response when the shuttle subject mapping was
+Returns an empty response when the Shuttle subject mapping was
 successfully deleted.
 
-## List shuttle discovered subjects
+## List Shuttle discovered subjects
 
 Returns a paginated list of subjects discovered on the source system for
-the shuttle job identified by `job_id`.
+the Shuttle job identified by `job_id`.
 
 This operation is performed by calling function `get_shuttle_discovered_subjects_v2026_r0`.
 
@@ -1235,7 +1235,7 @@ client.shuttle.get_shuttle_discovered_subjects_v2026_r0(resource_id)
 ### Arguments
 
 - job_id `str`
-  - The unique identifier of the shuttle job whose discovered subjects to list.
+  - The unique identifier of the Shuttle job whose discovered subjects to list.
 - marker `Optional[str]`
   - Defines the position marker at which to begin returning results. This is used when paginating using marker-based pagination. This requires `usemarker` to be set to `true`.
 - limit `Optional[int]`
@@ -1251,9 +1251,9 @@ This function returns a value of type `ShuttleDiscoveredSubjectsV2026R0`.
 
 Returns a paginated list of discovered subjects.
 
-## List shuttle path entries
+## List Shuttle path entries
 
-Returns a paginated list of source or target path entries for a shuttle
+Returns a paginated list of source or target path entries for a Shuttle
 job. Call with only `job_id` and `side` to list the roots, then browse one
 level at a time using `path`, `path_id`, or both. Each entry includes
 `path`, `path_id`, `is_directory`, and a `scope` object (`account` or
@@ -1274,7 +1274,7 @@ client.shuttle.get_shuttle_path_entries_v2026_r0(resource_id, GetShuttlePathEntr
 ### Arguments
 
 - job_id `str`
-  - The unique identifier of the shuttle job whose path entries to list.
+  - The unique identifier of the Shuttle job whose path entries to list.
 - side `GetShuttlePathEntriesV2026R0Side`
   - The side of the migration to browse.
 - path `Optional[str]`
@@ -1296,11 +1296,11 @@ client.shuttle.get_shuttle_path_entries_v2026_r0(resource_id, GetShuttlePathEntr
 
 This function returns a value of type `ShuttlePathEntriesV2026R0`.
 
-Returns a paginated list of shuttle path entries.
+Returns a paginated list of Shuttle path entries.
 
-## List shuttle mapping errors
+## List Shuttle mapping errors
 
-Returns a paginated list of mapping errors for a shuttle job. Only the latest
+Returns a paginated list of mapping errors for a Shuttle job. Only the latest
 record for each error is returned. The revision field identifies the mapping
 revision in which that error was generated.
 
@@ -1318,7 +1318,7 @@ client.shuttle.get_shuttle_mapping_errors_v2026_r0(resource_id)
 ### Arguments
 
 - job_id `str`
-  - The unique identifier of the shuttle job whose mapping errors to list.
+  - The unique identifier of the Shuttle job whose mapping errors to list.
 - marker `Optional[str]`
   - Defines the position marker at which to begin returning results. This is used when paginating using marker-based pagination. This requires `usemarker` to be set to `true`.
 - limit `Optional[int]`
@@ -1332,11 +1332,11 @@ client.shuttle.get_shuttle_mapping_errors_v2026_r0(resource_id)
 
 This function returns a value of type `ShuttleMappingErrorsV2026R0`.
 
-Returns a paginated list of shuttle mapping errors.
+Returns a paginated list of Shuttle mapping errors.
 
-## List shuttle reports
+## List Shuttle reports
 
-Returns a paginated list of reports generated for the shuttle run
+Returns a paginated list of reports generated for the Shuttle run
 identified by `run_id`.
 
 This operation is performed by calling function `get_shuttle_reports_v2026_r0`.
@@ -1353,7 +1353,7 @@ client.shuttle.get_shuttle_reports_v2026_r0(resource_id)
 ### Arguments
 
 - run_id `str`
-  - The unique identifier of the shuttle run whose reports to list.
+  - The unique identifier of the Shuttle run whose reports to list.
 - marker `Optional[str]`
   - Defines the position marker at which to begin returning results. This is used when paginating using marker-based pagination. This requires `usemarker` to be set to `true`.
 - limit `Optional[int]`
@@ -1367,11 +1367,11 @@ client.shuttle.get_shuttle_reports_v2026_r0(resource_id)
 
 This function returns a value of type `ShuttleReportsV2026R0`.
 
-Returns a paginated list of shuttle reports.
+Returns a paginated list of Shuttle reports.
 
-## Create shuttle report
+## Create Shuttle report
 
-Requests asynchronous generation of a report for a shuttle run. The
+Requests asynchronous generation of a report for a Shuttle run. The
 report is returned immediately in `pending` or `processing` status.
 Poll `GET /shuttle_reports/{shuttle_report_id}` while `status` is
 `pending` or `processing`. Stop when `status` is `complete`, `failed`,
@@ -1392,7 +1392,7 @@ client.shuttle.create_shuttle_report_v2026_r0(resource_id, CreateShuttleReportV2
 ### Arguments
 
 - run_id `str`
-  - The unique identifier of the shuttle run to generate a report for.
+  - The unique identifier of the Shuttle run to generate a report for.
 - format `CreateShuttleReportV2026R0Format`
   - The output file format of the report.
 - sections `List[str]`
@@ -1408,14 +1408,14 @@ client.shuttle.create_shuttle_report_v2026_r0(resource_id, CreateShuttleReportV2
 
 This function returns a value of type `ShuttleReportV2026R0`.
 
-The report was accepted for generation. Returns the shuttle report;
+The report was accepted for generation. Returns the Shuttle report;
 generation continues asynchronously. Repeating this request with the
 same parameters reuses the existing report instead of creating a
 duplicate.
 
-## Get shuttle report by ID
+## Get Shuttle report by ID
 
-Returns details for a single shuttle report identified by its ID,
+Returns details for a single Shuttle report identified by its ID,
 including generation status and, once generation finishes, the Box
 output reference.
 
@@ -1433,7 +1433,7 @@ client.shuttle.get_shuttle_report_by_id_v2026_r0(resource_id)
 ### Arguments
 
 - shuttle_report_id `str`
-  - The unique identifier for the shuttle report. Example: "6a3ba8d14f2c91e8370b4d12"
+  - The unique identifier for the Shuttle report. Example: "6a3ba8d14f2c91e8370b4d12"
 - box_version `BoxVersionHeaderV2026R0`
   - Version header.
 - extra_headers `Optional[Dict[str, Optional[str]]]`
@@ -1443,4 +1443,4 @@ client.shuttle.get_shuttle_report_by_id_v2026_r0(resource_id)
 
 This function returns a value of type `ShuttleReportV2026R0`.
 
-Returns the shuttle report.
+Returns the Shuttle report.

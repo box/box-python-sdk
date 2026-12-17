@@ -46,9 +46,9 @@ class ShuttleReportV2026R0(BaseObject):
         **kwargs
     ):
         """
-                :param id: The unique identifier for the shuttle report.
+                :param id: The unique identifier for the Shuttle report.
                 :type id: str
-                :param run_id: The unique identifier of the shuttle run this report was generated
+                :param run_id: The unique identifier of the Shuttle run this report was generated
         for.
                 :type run_id: str
                 :param status: The generation status of the report. This is an open string whose set
