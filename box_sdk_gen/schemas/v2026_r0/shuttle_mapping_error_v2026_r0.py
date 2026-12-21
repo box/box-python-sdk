@@ -29,7 +29,7 @@ class ShuttleMappingErrorV2026R0(BaseObject):
         """
                 :param id: The unique identifier for the mapping error.
                 :type id: str
-                :param job_id: The unique identifier of the shuttle job this error belongs to.
+                :param job_id: The unique identifier of the Shuttle job this error belongs to.
                 :type job_id: str
                 :param revision: The mapping revision this error belongs to.
                 :type revision: int
