@@ -19,7 +19,7 @@ class ShuttleSubjectMappingCreateRequestV2026R0(BaseObject):
         **kwargs
     ):
         """
-                :param job_id: The unique identifier of the shuttle job this mapping belongs to.
+                :param job_id: The unique identifier of the Shuttle job this mapping belongs to.
                 :type job_id: str
                 :param discovered_subject_id: The unique identifier of the discovered subject to map.
                 :type discovered_subject_id: str

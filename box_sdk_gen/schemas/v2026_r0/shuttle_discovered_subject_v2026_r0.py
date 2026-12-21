@@ -32,7 +32,7 @@ class ShuttleDiscoveredSubjectV2026R0(BaseObject):
         """
                 :param id: The unique identifier for the discovered subject.
                 :type id: str
-                :param job_id: The unique identifier of the shuttle job this subject belongs to.
+                :param job_id: The unique identifier of the Shuttle job this subject belongs to.
                 :type job_id: str
                 :param revision: The scan revision this discovered subject belongs to.
                 :type revision: int

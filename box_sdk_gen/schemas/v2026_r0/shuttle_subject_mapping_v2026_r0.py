@@ -32,9 +32,9 @@ class ShuttleSubjectMappingV2026R0(BaseObject):
         **kwargs
     ):
         """
-                :param id: The unique identifier for the shuttle subject mapping.
+                :param id: The unique identifier for the Shuttle subject mapping.
                 :type id: str
-                :param job_id: The unique identifier of the shuttle job this mapping belongs to.
+                :param job_id: The unique identifier of the Shuttle job this mapping belongs to.
                 :type job_id: str
                 :param is_subject_skipped: Whether this subject is skipped during the migration.
                 :type is_subject_skipped: bool

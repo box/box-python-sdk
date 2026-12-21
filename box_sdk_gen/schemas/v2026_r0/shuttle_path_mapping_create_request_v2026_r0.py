@@ -28,7 +28,7 @@ class ShuttlePathMappingCreateRequestV2026R0(BaseObject):
         **kwargs
     ):
         """
-                :param job_id: The unique identifier of the shuttle job this mapping belongs to.
+                :param job_id: The unique identifier of the Shuttle job this mapping belongs to.
                 :type job_id: str
                 :param is_path_skipped: Whether this source path should be skipped during the migration.
         Defaults to `false`., defaults to None
